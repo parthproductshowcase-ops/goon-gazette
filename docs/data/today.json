@@ -2,9 +2,9 @@
  "date": "2026-11-28",
  "week": 6,
  "sample": false,
- "generated_at": "2026-11-28T22:23-05:00",
- "as_of": "10:23pm",
- "update": 9,
+ "generated_at": "2026-11-28T22:35-05:00",
+ "as_of": "10:35pm",
+ "update": 10,
  "updates": 15,
  "final": false,
  "cats": [
@@ -232,14 +232,14 @@
     {
      "cat": "5",
      "a": 0.458,
-     "b": 0.486,
+     "b": 0.487,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
      "a": 0.762,
-     "b": 0.734,
+     "b": 0.741,
      "lead": "a",
      "swing": false
     },
@@ -253,14 +253,14 @@
     {
      "cat": "11",
      "a": 0.36,
-     "b": 0.373,
+     "b": 0.37,
      "lead": "b",
      "swing": true
     },
     {
      "cat": "12",
      "a": 537.0,
-     "b": 511.0,
+     "b": 515.0,
      "lead": "a",
      "swing": true
     },
@@ -281,7 +281,7 @@
     {
      "cat": "16",
      "a": 106.0,
-     "b": 160.0,
+     "b": 164.0,
      "lead": "b",
      "swing": false
     },
@@ -422,8 +422,7 @@
      "a": 0.476,
      "b": 0.481,
      "lead": "b",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     },
     {
      "cat": "8",
@@ -499,8 +498,8 @@
    "swings": 2,
    "prev_score": [
     1,
-    9,
-    1
+    10,
+    0
    ]
   },
   {
@@ -609,14 +608,14 @@
     {
      "cat": "5",
      "a": 0.412,
-     "b": 0.519,
+     "b": 0.522,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
      "a": 0.814,
-     "b": 0.676,
+     "b": 0.67,
      "lead": "a",
      "swing": false
     },
@@ -637,9 +636,9 @@
     {
      "cat": "12",
      "a": 433.0,
-     "b": 457.0,
+     "b": 461.0,
      "lead": "b",
-     "swing": true
+     "swing": false
     },
     {
      "cat": "13",
@@ -684,7 +683,7 @@
      "swing": false
     }
    ],
-   "swings": 1,
+   "swings": 0,
    "prev_score": [
     4,
     7,
@@ -692,17 +691,7 @@
    ]
   }
  ],
- "flips": [
-  {
-   "a": "478.l.39751.t.5",
-   "b": "478.l.39751.t.9",
-   "cat": "5",
-   "was": "tie",
-   "now": "b",
-   "a_val": 0.476,
-   "b_val": 0.481
-  }
- ],
+ "flips": [],
  "games": [
   {
    "teams": [
@@ -766,13 +755,13 @@
     "HOU"
    ],
    "score": [
-    77,
-    105
+    85,
+    121
    ],
    "state": "in",
-   "clock": "9:34",
+   "clock": "4:28",
    "period": 4,
-   "detail": "9:34 - 4th"
+   "detail": "4:28 - 4th"
   }
  ],
  "lines": [
@@ -782,7 +771,7 @@
    "slot": "C",
    "nba": "MIL",
    "benched": false,
-   "value": 6.91,
+   "value": 6.9,
    "z": {
     "5": 2.52,
     "8": -1.69,
@@ -828,10 +817,10 @@
    "slot": "C",
    "nba": "BKN",
    "benched": false,
-   "value": 5.13,
+   "value": 5.12,
    "z": {
     "5": 1.59,
-    "8": -0.4,
+    "8": -0.39,
     "10": -0.39,
     "12": 0.42,
     "13": 0.36,
@@ -874,7 +863,7 @@
    "slot": "PF",
    "nba": "IND",
    "benched": false,
-   "value": 4.14,
+   "value": 4.13,
    "z": {
     "5": 1.26,
     "8": 1.27,
@@ -971,7 +960,7 @@
     "5": 0.56,
     "8": -0.14,
     "10": 3.36,
-    "12": 1.48,
+    "12": 1.47,
     "13": -0.91,
     "14": -0.06,
     "16": 0.8,
@@ -1004,6 +993,52 @@
     "10",
     "12",
     "16"
+   ]
+  },
+  {
+   "name": "Tari Eason",
+   "team": "478.l.39751.t.12",
+   "slot": "SF",
+   "nba": "HOU",
+   "benched": false,
+   "value": 3.36,
+   "z": {
+    "5": 0.69,
+    "8": 0.51,
+    "10": 0.86,
+    "12": -0.05,
+    "13": -0.28,
+    "14": -0.42,
+    "16": 0.1,
+    "17": -0.91,
+    "18": 1.6,
+    "19": 1.25
+   },
+   "line": {
+    "5": [
+     0.625,
+     5,
+     8
+    ],
+    "8": [
+     1.0,
+     2,
+     2
+    ],
+    "10": 3.0,
+    "12": 15.0,
+    "13": 1.0,
+    "14": 3.0,
+    "16": 4.0,
+    "17": 0,
+    "18": 2.0,
+    "19": 0
+   },
+   "desc": "15 PTS, 3 3PTM, 5-8 FG",
+   "best": [
+    "18",
+    "10",
+    "5"
    ]
   },
   {
@@ -1050,52 +1085,6 @@
     "10",
     "12",
     "5"
-   ]
-  },
-  {
-   "name": "Tari Eason",
-   "team": "478.l.39751.t.12",
-   "slot": "SF",
-   "nba": "HOU",
-   "benched": false,
-   "value": 2.93,
-   "z": {
-    "5": 0.96,
-    "8": 0.51,
-    "10": 0.86,
-    "12": -0.05,
-    "13": -0.28,
-    "14": -0.42,
-    "16": -0.6,
-    "17": -0.91,
-    "18": 1.6,
-    "19": 1.25
-   },
-   "line": {
-    "5": [
-     0.714,
-     5,
-     7
-    ],
-    "8": [
-     1.0,
-     2,
-     2
-    ],
-    "10": 3.0,
-    "12": 15.0,
-    "13": 1.0,
-    "14": 3.0,
-    "16": 2.0,
-    "17": 0,
-    "18": 2.0,
-    "19": 0
-   },
-   "desc": "15 PTS, 3 3PTM, 5-7 FG",
-   "best": [
-    "18",
-    "5",
-    "10"
    ]
   },
   {
@@ -1196,7 +1185,7 @@
    "slot": "PG",
    "nba": "OKC",
    "benched": false,
-   "value": 2.1,
+   "value": 2.09,
    "z": {
     "5": 1.36,
     "8": 0.11,
@@ -1241,14 +1230,14 @@
  "team_nights": [
   {
    "team": "478.l.39751.t.12",
-   "value": 10.6,
+   "value": 13.0,
    "played": 9,
    "with_game": 9,
    "bench_value": 0,
    "top": [
     "Ivica Zubac",
-    "Tristan da Silva",
-    "Tari Eason"
+    "Tari Eason",
+    "Tristan da Silva"
    ],
    "rank": 1
   },
@@ -1280,7 +1269,7 @@
   },
   {
    "team": "478.l.39751.t.7",
-   "value": 2.5,
+   "value": 2.6,
    "played": 3,
    "with_game": 3,
    "bench_value": 0,
@@ -1392,13 +1381,13 @@
    "rank": 12
   }
  ],
- "headline": "Thug Life Is Burying MONSTARS Alive",
+ "headline": "Thug Life Is Bullying MONSTARS Tonight",
  "notes": [
-  "Kel'el Ware has 30 points, 13 boards and 12-of-16 shooting for Thug Life, and MONSTARS own exactly one player with a stat tonight.",
-  "The FG% lead flipped on MONSTARS and Thug Life, and the lead is now Thug Life's, which is the least surprising development of the evening.",
-  "Ryan Rollins dropped 28 points and seven threes for White Mambas, and Adam Silver Dez Nuts still lead by one because nine of their guys showed up.",
-  "Brandon Miller is 1-of-14 for Suggs to be you, and Andrew Nembhard is 3-of-15, so that lead is currently being set on fire.",
-  "Da Don Da Beard & Da Klaw have zero players with a stat tonight and trail BrookynDynasty 8-3, which is what abandoning your own lineup looks like."
+  "Kel'el Ware has 30 points, 13 rebounds and 12-16 shooting for Thug Life, and MONSTARS are trailing 10-1 with one player producing.",
+  "Ryan Rollins dropped 28 points and seven threes for White Mambas, who are still behind Adam Silver Dez Nuts 6-5 anyway.",
+  "No lead flips since the last update. Gopher Gold and theInfamous are still locked at 5-5 and nobody has blinked.",
+  "Brandon Miller shot 1-for-14 for 4 points, and Andrew Nembhard went 3-for-15, so Suggs to be you is somehow still up 7-3.",
+  "Nobody is sitting on a productive bench tonight, so every manager's lineup crime is hiding in the starting five."
  ],
  "gauntlet": {
   "week": 6,
@@ -1497,11 +1486,11 @@
     "19": 58.0
    },
    "478.l.39751.t.7": {
-    "5": 0.519,
-    "8": 0.676,
+    "5": 0.522,
+    "8": 0.67,
     "10": 38.0,
     "11": 0.352,
-    "12": 457.0,
+    "12": 461.0,
     "13": 44.0,
     "14": 123.0,
     "16": 78.0,
@@ -1549,14 +1538,14 @@
     "19": 81.0
    },
    "478.l.39751.t.12": {
-    "5": 0.486,
-    "8": 0.734,
+    "5": 0.487,
+    "8": 0.741,
     "10": 57.0,
-    "11": 0.373,
-    "12": 511.0,
+    "11": 0.37,
+    "12": 515.0,
     "13": 62.0,
     "14": 169.0,
-    "16": 160.0,
+    "16": 164.0,
     "17": 26.0,
     "18": 21.0,
     "19": 58.0
@@ -1589,7 +1578,7 @@
     "name": "Day'Ron Sharpe",
     "team": "478.l.39751.t.1",
     "games": 4,
-    "value": 14.13,
+    "value": 14.11,
     "line": {
      "5": [
       0.586,
@@ -1621,7 +1610,7 @@
     "name": "Jaden McDaniels",
     "team": "478.l.39751.t.9",
     "games": 3,
-    "value": 13.3,
+    "value": 13.26,
     "line": {
      "5": [
       0.651,
@@ -1653,7 +1642,7 @@
     "name": "Myles Turner",
     "team": "478.l.39751.t.11",
     "games": 4,
-    "value": 9.39,
+    "value": 9.38,
     "line": {
      "5": [
       0.625,
@@ -1685,7 +1674,7 @@
     "name": "LeBron James",
     "team": "478.l.39751.t.4",
     "games": 3,
-    "value": 8.77,
+    "value": 8.74,
     "line": {
      "5": [
       0.61,
@@ -1717,7 +1706,7 @@
     "name": "Kel'el Ware",
     "team": "478.l.39751.t.9",
     "games": 3,
-    "value": 8.52,
+    "value": 8.51,
     "line": {
      "5": [
       0.688,
@@ -1749,7 +1738,7 @@
     "name": "Tyler Herro",
     "team": "478.l.39751.t.5",
     "games": 3,
-    "value": 8.05,
+    "value": 8.02,
     "line": {
      "5": [
       0.529,
@@ -1781,7 +1770,7 @@
     "name": "Stephon Castle",
     "team": "478.l.39751.t.6",
     "games": 3,
-    "value": 7.43,
+    "value": 7.4,
     "line": {
      "5": [
       0.446,
@@ -1813,7 +1802,7 @@
     "name": "Deni Avdija",
     "team": "478.l.39751.t.6",
     "games": 3,
-    "value": 7.31,
+    "value": 7.28,
     "line": {
      "5": [
       0.525,
@@ -1841,43 +1830,11 @@
     ]
    },
    {
-    "pk": "478.p.5318",
-    "name": "Julius Randle",
-    "team": "478.l.39751.t.3",
-    "games": 4,
-    "value": 7.27,
-    "line": {
-     "5": [
-      0.582,
-      39,
-      67
-     ],
-     "8": [
-      0.875,
-      21,
-      24
-     ],
-     "10": 7.0,
-     "12": 106.0,
-     "13": 5.0,
-     "14": 19.0,
-     "16": 15.0,
-     "17": 1.0,
-     "18": 0,
-     "19": 16.0
-    },
-    "best": [
-     "12",
-     "5",
-     "14"
-    ]
-   },
-   {
     "pk": "478.p.10454",
     "name": "VJ Edgecombe",
     "team": "478.l.39751.t.12",
     "games": 4,
-    "value": 7.26,
+    "value": 7.23,
     "line": {
      "5": [
       0.477,
@@ -1902,6 +1859,38 @@
      "16",
      "14",
      "17"
+    ]
+   },
+   {
+    "pk": "478.p.5318",
+    "name": "Julius Randle",
+    "team": "478.l.39751.t.3",
+    "games": 4,
+    "value": 7.23,
+    "line": {
+     "5": [
+      0.582,
+      39,
+      67
+     ],
+     "8": [
+      0.875,
+      21,
+      24
+     ],
+     "10": 7.0,
+     "12": 106.0,
+     "13": 5.0,
+     "14": 19.0,
+     "16": 15.0,
+     "17": 1.0,
+     "18": 0,
+     "19": 16.0
+    },
+    "best": [
+     "12",
+     "5",
+     "14"
     ]
    }
   ],
@@ -1934,7 +1923,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": -2.2,
+    "value": -2.21,
     "line": {
      "5": [
       0.452,
@@ -1978,7 +1967,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 5.93,
+    "value": 5.9,
     "line": {
      "5": [
       0.613,
@@ -2028,7 +2017,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 2.98,
+    "value": 2.97,
     "line": {
      "5": [
       0.536,
@@ -2047,6 +2036,55 @@
      "16": 8.0,
      "17": 4.0,
      "18": 0,
+     "19": 4.0
+    }
+   },
+   {
+    "pk": "478.p.6707",
+    "name": "Tari Eason",
+    "team": "478.l.39751.t.12",
+    "opp": "478.l.39751.t.10",
+    "games": 3,
+    "net": 1,
+    "acquired": {
+     "date": "2026-11-10",
+     "source": "waivers",
+     "faab": null
+    },
+    "swung": [
+     "14"
+    ],
+    "score": [
+     5,
+     5,
+     1
+    ],
+    "without": [
+     4,
+     5,
+     2
+    ],
+    "flipped": true,
+    "decided": false,
+    "value": 2.71,
+    "line": {
+     "5": [
+      0.632,
+      12,
+      19
+     ],
+     "8": [
+      1.0,
+      2,
+      2
+     ],
+     "10": 6.0,
+     "12": 32.0,
+     "13": 2.0,
+     "14": 8.0,
+     "16": 8.0,
+     "17": 3.0,
+     "18": 2.0,
      "19": 4.0
     }
    },
@@ -2078,7 +2116,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 2.66,
+    "value": 2.65,
     "line": {
      "5": [
       0.545,
@@ -2098,55 +2136,6 @@
      "17": 4.0,
      "18": 1.0,
      "19": 2.0
-    }
-   },
-   {
-    "pk": "478.p.6707",
-    "name": "Tari Eason",
-    "team": "478.l.39751.t.12",
-    "opp": "478.l.39751.t.10",
-    "games": 3,
-    "net": 1,
-    "acquired": {
-     "date": "2026-11-10",
-     "source": "waivers",
-     "faab": null
-    },
-    "swung": [
-     "14"
-    ],
-    "score": [
-     5,
-     5,
-     1
-    ],
-    "without": [
-     4,
-     5,
-     2
-    ],
-    "flipped": true,
-    "decided": false,
-    "value": 2.58,
-    "line": {
-     "5": [
-      0.667,
-      12,
-      18
-     ],
-     "8": [
-      1.0,
-      2,
-      2
-     ],
-     "10": 6.0,
-     "12": 32.0,
-     "13": 2.0,
-     "14": 8.0,
-     "16": 6.0,
-     "17": 3.0,
-     "18": 2.0,
-     "19": 4.0
     }
    }
   ],
@@ -2316,7 +2305,7 @@
       "desc": "2 games: 19 PTS, 3 OREB, 2 DREB, 4 AST, 2 3PTM, 1 ST",
       "added": "2026-11-24",
       "dropped": "Adem Bona",
-      "dropped_desc": "3 games: 8 PTS, 3 OREB, 12 DREB, 2 AST, 3 BLK, 4-10 FG"
+      "dropped_desc": "3 games: 8 PTS, 3 OREB, 13 DREB, 2 AST, 3 BLK, 4-10 FG"
      },
      {
       "name": "Charles Bassey",
@@ -2596,36 +2585,36 @@
   ]
  },
  "week_copy": {
-  "headline": "Thug Life Is Lapping The Whole League",
-  "subhead": "Thug Life lead MONSTARS 10-1 and their pickups barely matter, because the roster was already a hostage situation.",
+  "headline": "Vassell And Nesmith Are Swinging Matchups",
+  "subhead": "Two cheap pickups are the only reason Gopher Gold and White Mambas are still alive this week.",
   "zingers": [
    {
-    "team": "Thug Life",
-    "line": "Thug Life lead 10-1 with Kel'el Ware at 30 and 12-of-16 tonight, and MONSTARS are just furniture in this matchup."
-   },
-   {
     "team": "Gopher Gold",
-    "line": "Devin Vassell's 39 points and 12 defensive boards since the Dean Wade drop flipped OREB and DREB, so Gopher Gold's manager actually earned this tie."
+    "line": "Devin Vassell's 39 points over three games flipped OREB and DREB, and without the Dean Wade drop Gopher Gold would be losing 6-4 to theInfamous."
    },
    {
     "team": "White Mambas",
-    "line": "Aaron Nesmith's 19 points and three threes since the pickup are the only reason White Mambas are not already down 6-4."
+    "line": "Aaron Nesmith's 19 points and three threes into an open spot are the only reason White Mambas aren't losing 6-4."
    },
    {
-    "team": "theInfamous",
-    "line": "theInfamous have Day'Ron Sharpe on a tear and still sit tied 5-5, because the Jaime Jaquez and Alex Caruso swaps changed nothing."
+    "team": "BrookynDynasty",
+    "line": "BrookynDynasty lead Da Don Da Beard & Da Klaw 8-3 and have five fewer starts left, so that lead is smaller than it looks."
    },
    {
-    "team": "Da Don Da Beard & Da Klaw",
-    "line": "Da Don Da Beard & Da Klaw trail 8-3 despite 10 starts left to BrookynDynasty's 5, so the comeback math is the only thing keeping them upright."
+    "team": "Thug Life",
+    "line": "Thug Life lead MONSTARS 10-1 on Kel'el Ware's 30 points and 12-16 shooting, and keeping the dropped players would only have cost them one category."
    },
    {
     "team": "Suggs to be you",
-    "line": "Suggs to be you lead 7-3 while Brandon Miller goes 1-of-14, which is a lead on borrowed time."
+    "line": "Suggs to be you lead Zero Fox Given 7-3 despite Brandon Miller's 1-for-14 and Andrew Nembhard's 3-for-15, and that's fortunate for them."
    },
    {
-    "team": "MONSTARS \u2604\ufe0f",
-    "line": "MONSTARS are down 10-1 with one player producing tonight, and that is less a lineup than a missing persons report."
+    "team": "theInfamous",
+    "line": "Day'Ron Sharpe has 19 points, 12 rebounds and three steals tonight, yet theInfamous are tied 5-5 with Gopher Gold and two fewer starts left."
+   },
+   {
+    "team": "Nova Knicks",
+    "line": "Nova Knicks lead LeParth James 7-4, and with LeParth James having one starter produce tonight, Cam Spencer is quietly swinging the matchup."
    }
   ]
  },
