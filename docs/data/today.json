@@ -2,9 +2,9 @@
  "date": "2026-12-03",
  "week": 7,
  "sample": false,
- "generated_at": "2026-12-03T21:35-05:00",
- "as_of": "9:35pm",
- "update": 9,
+ "generated_at": "2026-12-03T21:40-05:00",
+ "as_of": "9:40pm",
+ "update": 10,
  "updates": 15,
  "final": false,
  "cats": [
@@ -137,14 +137,14 @@
    "cats": [
     {
      "cat": "5",
-     "a": 0.398,
+     "a": 0.396,
      "b": 0.463,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": 0.852,
+     "a": 0.856,
      "b": 0.759,
      "lead": "a",
      "swing": false
@@ -158,14 +158,14 @@
     },
     {
      "cat": "11",
-     "a": 0.339,
+     "a": 0.336,
      "b": 0.349,
      "lead": "b",
      "swing": true
     },
     {
      "cat": "12",
-     "a": 329.0,
+     "a": 331.0,
      "b": 309.0,
      "lead": "a",
      "swing": false
@@ -274,7 +274,7 @@
     {
      "cat": "14",
      "a": 104.0,
-     "b": 109.0,
+     "b": 110.0,
      "lead": "b",
      "swing": true
     },
@@ -347,14 +347,14 @@
     {
      "cat": "11",
      "a": 0.296,
-     "b": 0.378,
+     "b": 0.375,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
      "a": 286.0,
-     "b": 477.0,
+     "b": 479.0,
      "lead": "b",
      "swing": false
     },
@@ -367,7 +367,7 @@
     },
     {
      "cat": "14",
-     "a": 91.0,
+     "a": 92.0,
      "b": 112.0,
      "lead": "b",
      "swing": false
@@ -375,7 +375,7 @@
     {
      "cat": "16",
      "a": 85.0,
-     "b": 97.0,
+     "b": 98.0,
      "lead": "b",
      "swing": false
     },
@@ -422,8 +422,7 @@
      "a": 0.5,
      "b": 0.502,
      "lead": "b",
-     "swing": true,
-     "flip": "a"
+     "swing": true
     },
     {
      "cat": "8",
@@ -498,8 +497,8 @@
    ],
    "swings": 2,
    "prev_score": [
-    6,
     5,
+    6,
     0
    ]
   },
@@ -517,8 +516,7 @@
      "a": 0.452,
      "b": 0.449,
      "lead": "a",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     },
     {
      "cat": "8",
@@ -593,9 +591,9 @@
    ],
    "swings": 1,
    "prev_score": [
-    8,
+    9,
     2,
-    1
+    0
    ]
   },
   {
@@ -617,7 +615,7 @@
     {
      "cat": "8",
      "a": 0.663,
-     "b": 0.745,
+     "b": 0.737,
      "lead": "b",
      "swing": false
     },
@@ -638,7 +636,7 @@
     {
      "cat": "12",
      "a": 336.0,
-     "b": 249.0,
+     "b": 250.0,
      "lead": "a",
      "swing": false
     },
@@ -659,7 +657,7 @@
     {
      "cat": "16",
      "a": 77.0,
-     "b": 58.0,
+     "b": 59.0,
      "lead": "a",
      "swing": false
     },
@@ -693,26 +691,7 @@
    ]
   }
  ],
- "flips": [
-  {
-   "a": "478.l.39751.t.7",
-   "b": "478.l.39751.t.12",
-   "cat": "5",
-   "was": "a",
-   "now": "b",
-   "a_val": 0.5,
-   "b_val": 0.502
-  },
-  {
-   "a": "478.l.39751.t.6",
-   "b": "478.l.39751.t.8",
-   "cat": "5",
-   "was": "tie",
-   "now": "a",
-   "a_val": 0.452,
-   "b_val": 0.449
-  }
- ],
+ "flips": [],
  "games": [
   {
    "teams": [
@@ -720,13 +699,13 @@
     "MIA"
    ],
    "score": [
-    95,
-    92
+    98,
+    97
    ],
    "state": "in",
-   "clock": "7:46",
+   "clock": "6:34",
    "period": 4,
-   "detail": "7:46 - 4th"
+   "detail": "6:34 - 4th"
   },
   {
    "teams": [
@@ -734,13 +713,13 @@
     "CHI"
    ],
    "score": [
-    73,
-    61
+    78,
+    62
    ],
    "state": "in",
-   "clock": "6:26",
+   "clock": "5:00",
    "period": 3,
-   "detail": "6:26 - 3rd"
+   "detail": "5:00 - 3rd"
   },
   {
    "teams": [
@@ -758,47 +737,6 @@
   }
  ],
  "lines": [
-  {
-   "name": "AJ Dybantsa",
-   "team": "478.l.39751.t.3",
-   "slot": "F",
-   "nba": "WAS",
-   "benched": false,
-   "value": 3.21,
-   "z": {
-    "5": 0.82,
-    "8": 0.0,
-    "10": -0.99,
-    "12": 0.32,
-    "13": 1.68,
-    "14": 1.72,
-    "16": -0.26,
-    "17": 0.01,
-    "18": -0.68,
-    "19": 0.6
-   },
-   "line": {
-    "5": [
-     0.562,
-     9,
-     16
-    ],
-    "10": 0,
-    "12": 18.0,
-    "13": 4.0,
-    "14": 9.0,
-    "16": 3.0,
-    "17": 1.0,
-    "18": 0,
-    "19": 1.0
-   },
-   "desc": "18 PTS, 13 REB, 9-16 FG",
-   "best": [
-    "14",
-    "13",
-    "5"
-   ]
-  },
   {
    "name": "Anthony Davis",
    "team": "478.l.39751.t.6",
@@ -845,14 +783,55 @@
    ]
   },
   {
+   "name": "AJ Dybantsa",
+   "team": "478.l.39751.t.3",
+   "slot": "F",
+   "nba": "WAS",
+   "benched": false,
+   "value": 2.94,
+   "z": {
+    "5": 0.56,
+    "8": 0.0,
+    "10": -0.99,
+    "12": 0.31,
+    "13": 1.68,
+    "14": 1.72,
+    "16": -0.26,
+    "17": 0.01,
+    "18": -0.68,
+    "19": 0.6
+   },
+   "line": {
+    "5": [
+     0.529,
+     9,
+     17
+    ],
+    "10": 0,
+    "12": 18.0,
+    "13": 4.0,
+    "14": 9.0,
+    "16": 3.0,
+    "17": 1.0,
+    "18": 0,
+    "19": 1.0
+   },
+   "desc": "18 PTS, 13 REB, 9-17 FG",
+   "best": [
+    "14",
+    "13",
+    "5"
+   ]
+  },
+  {
    "name": "Jarrett Allen",
    "team": "478.l.39751.t.1",
    "slot": "C",
    "nba": "CLE",
    "benched": false,
-   "value": 1.82,
+   "value": 1.55,
    "z": {
-    "5": 1.54,
+    "5": 1.27,
     "8": 0.0,
     "10": -0.99,
     "12": -0.4,
@@ -865,9 +844,9 @@
    },
    "line": {
     "5": [
-     0.857,
+     0.75,
      6,
-     7
+     8
     ],
     "10": 0,
     "12": 12.0,
@@ -878,7 +857,7 @@
     "18": 2.0,
     "19": 0
    },
-   "desc": "12 PTS, 8 REB, 6-7 FG",
+   "desc": "12 PTS, 8 REB, 6-8 FG",
    "best": [
     "18",
     "5",
@@ -941,7 +920,7 @@
     "5": 0.22,
     "8": 0.51,
     "10": 0.25,
-    "12": 0.32,
+    "12": 0.31,
     "13": -0.26,
     "14": -0.05,
     "16": -0.6,
@@ -973,6 +952,51 @@
    "best": [
     "17",
     "8"
+   ]
+  },
+  {
+   "name": "Trae Young",
+   "team": "478.l.39751.t.1",
+   "slot": "PG",
+   "nba": "WAS",
+   "benched": false,
+   "value": 0.31,
+   "z": {
+    "5": 0.4,
+    "8": 0.26,
+    "10": 0.88,
+    "12": -0.4,
+    "13": -0.91,
+    "14": -0.75,
+    "16": 1.82,
+    "17": -0.88,
+    "18": -0.68,
+    "19": 0.6
+   },
+   "line": {
+    "5": [
+     0.571,
+     4,
+     7
+    ],
+    "8": [
+     1.0,
+     1,
+     1
+    ],
+    "10": 3.0,
+    "12": 12.0,
+    "13": 0,
+    "14": 2.0,
+    "16": 9.0,
+    "17": 0,
+    "18": 0,
+    "19": 1.0
+   },
+   "desc": "12 PTS, 9 AST, 3 3PTM, 4-7 FG",
+   "best": [
+    "16",
+    "10"
    ]
   },
   {
@@ -1022,48 +1046,48 @@
    ]
   },
   {
-   "name": "Trae Young",
-   "team": "478.l.39751.t.1",
+   "name": "Davion Mitchell",
+   "team": "478.l.39751.t.3",
    "slot": "PG",
-   "nba": "WAS",
+   "nba": "MIA",
    "benched": false,
-   "value": -0.38,
+   "value": -0.52,
    "z": {
-    "5": 0.4,
-    "8": 0.26,
-    "10": 0.88,
-    "12": -0.4,
+    "5": 0.67,
+    "8": -0.91,
+    "10": -0.99,
+    "12": -0.88,
     "13": -0.91,
-    "14": -1.11,
-    "16": 1.47,
-    "17": -0.88,
-    "18": -0.68,
-    "19": 0.6
+    "14": -0.75,
+    "16": 2.85,
+    "17": 0.01,
+    "18": 0.44,
+    "19": -0.05
    },
    "line": {
     "5": [
-     0.571,
+     0.667,
      4,
-     7
+     6
     ],
     "8": [
-     1.0,
-     1,
+     0.0,
+     0,
      1
     ],
-    "10": 3.0,
-    "12": 12.0,
+    "10": 0,
+    "12": 8.0,
     "13": 0,
-    "14": 1.0,
-    "16": 8.0,
-    "17": 0,
-    "18": 0,
-    "19": 1.0
+    "14": 2.0,
+    "16": 12.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 2.0
    },
-   "desc": "12 PTS, 8 AST, 3 3PTM, 4-7 FG",
+   "desc": "8 PTS, 12 AST, 4-6 FG",
    "best": [
     "16",
-    "10"
+    "5"
    ]
   },
   {
@@ -1109,15 +1133,15 @@
    "slot": "PF",
    "nba": "MIA",
    "benched": false,
-   "value": -0.98,
+   "value": -0.63,
    "z": {
     "5": -0.35,
     "8": -4.3,
     "10": 0.25,
     "12": -0.04,
     "13": 0.38,
-    "14": 2.07,
-    "16": 0.44,
+    "14": 2.42,
+    "16": 0.43,
     "17": 0.01,
     "18": -0.68,
     "19": 1.24
@@ -1136,59 +1160,15 @@
     "10": 2.0,
     "12": 15.0,
     "13": 2.0,
-    "14": 10.0,
+    "14": 11.0,
     "16": 5.0,
     "17": 1.0,
     "18": 0,
     "19": 0
    },
-   "desc": "15 PTS, 12 REB, 6-14 FG",
+   "desc": "15 PTS, 13 REB, 6-14 FG",
    "best": [
     "14"
-   ]
-  },
-  {
-   "name": "Peyton Watson",
-   "team": "478.l.39751.t.12",
-   "slot": "PF",
-   "nba": "CLE",
-   "benched": false,
-   "value": -1.35,
-   "z": {
-    "5": -0.68,
-    "8": 0.77,
-    "10": -0.99,
-    "12": -0.52,
-    "13": -0.26,
-    "14": -0.75,
-    "16": -0.6,
-    "17": 0.01,
-    "18": 0.44,
-    "19": 1.24
-   },
-   "line": {
-    "5": [
-     0.364,
-     4,
-     11
-    ],
-    "8": [
-     1.0,
-     3,
-     3
-    ],
-    "10": 0,
-    "12": 11.0,
-    "13": 1.0,
-    "14": 2.0,
-    "16": 2.0,
-    "17": 1.0,
-    "18": 1.0,
-    "19": 0
-   },
-   "desc": "11 PTS, 4-11 FG",
-   "best": [
-    "8"
    ]
   }
  ],
@@ -1239,7 +1219,7 @@
   },
   {
    "team": "478.l.39751.t.1",
-   "value": -0.6,
+   "value": -0.2,
    "played": 3,
    "with_game": 5,
    "bench_value": 0,
@@ -1263,6 +1243,19 @@
    "rank": 6
   },
   {
+   "team": "478.l.39751.t.3",
+   "value": -0.9,
+   "played": 3,
+   "with_game": 4,
+   "bench_value": 0,
+   "top": [
+    "AJ Dybantsa",
+    "Davion Mitchell",
+    "Tre Jones"
+   ],
+   "rank": 7
+  },
+  {
    "team": "478.l.39751.t.6",
    "value": -1.0,
    "played": 2,
@@ -1273,7 +1266,7 @@
     "Klay Thompson",
     "Brice Sensabaugh"
    ],
-   "rank": 7
+   "rank": 8
   },
   {
    "team": "478.l.39751.t.12",
@@ -1285,24 +1278,11 @@
     "Peyton Watson",
     "Scoot Henderson"
    ],
-   "rank": 8
-  },
-  {
-   "team": "478.l.39751.t.3",
-   "value": -1.5,
-   "played": 3,
-   "with_game": 4,
-   "bench_value": 0,
-   "top": [
-    "AJ Dybantsa",
-    "Davion Mitchell",
-    "Tre Jones"
-   ],
    "rank": 9
   },
   {
    "team": "478.l.39751.t.2",
-   "value": -2.9,
+   "value": -2.7,
    "played": 1,
    "with_game": 1,
    "bench_value": 0,
@@ -1313,7 +1293,7 @@
   },
   {
    "team": "478.l.39751.t.10",
-   "value": -8.1,
+   "value": -7.7,
    "played": 2,
    "with_game": 3,
    "bench_value": 0,
@@ -1326,7 +1306,7 @@
   },
   {
    "team": "478.l.39751.t.11",
-   "value": -9.0,
+   "value": -9.2,
    "played": 4,
    "with_game": 5,
    "bench_value": 0,
@@ -1338,13 +1318,13 @@
    "rank": 12
   }
  ],
- "headline": "Giannis Buries Zero Fox Given's Own Roster",
+ "headline": "Isaiah Joe Is Carrying Thug Life",
  "notes": [
-  "Adam Silver Dez Nuts just stole FG% from Nova Knicks. Matas Buzelis hit 2-of-9 tonight, and he is the lone Knick with a stat line.",
-  "LeParth James took FG% from Suggs to be you and now leads 9-2. Anthony Davis went 6-of-14 with 3 blocks doing it.",
-  "AJ Dybantsa has 18 points, 13 boards and 9-16 shooting for BrookynDynasty, so far the best line of the night. The scoreboard already agrees at 8-2.",
-  "Zero Fox Given has Giannis at 29 points on 13-of-19 and still trails Gopher Gold 9-2. Four players with stats and nothing to show.",
-  "Nova Knicks lead the night's rankings with one player scoring, and Matas Buzelis shot 2-of-9. That is the best they have, and they trail 6-5."
+  "Anthony Davis has 15 points, 12 boards and 3 blocks for LeParth James, and Klay Thompson is still hoisting 4-12 to spoil it.",
+  "AJ Dybantsa dropped 18 and 13 on 9-17 shooting for BrookynDynasty, while theInfamous sits 2-8 and watches it happen.",
+  "Matas Buzelis has 12 points on 2-9 shooting for Nova Knicks, who trail by one category and are bleeding FG% so far.",
+  "Giannis has 29 points on 13-19 for Zero Fox Given, who still trail Gopher Gold 9-2 and can't convert it.",
+  "Nic Claxton has 4 points on 0-3 for Zero Fox Given, a fitting bookend to a manager whose best player can't outrun his worst."
  ],
  "gauntlet": {
   "week": 7,
@@ -1358,7 +1338,7 @@
     "11": 0.296,
     "12": 286.0,
     "13": 31.0,
-    "14": 91.0,
+    "14": 92.0,
     "16": 85.0,
     "17": 20.0,
     "18": 10.0,
@@ -1368,21 +1348,21 @@
     "5": 0.518,
     "8": 0.806,
     "10": 51.0,
-    "11": 0.378,
-    "12": 477.0,
+    "11": 0.375,
+    "12": 479.0,
     "13": 29.0,
     "14": 112.0,
-    "16": 97.0,
+    "16": 98.0,
     "17": 26.0,
     "18": 10.0,
     "19": 46.0
    },
    "478.l.39751.t.2": {
-    "5": 0.398,
-    "8": 0.852,
+    "5": 0.396,
+    "8": 0.856,
     "10": 42.0,
-    "11": 0.339,
-    "12": 329.0,
+    "11": 0.336,
+    "12": 331.0,
     "13": 19.0,
     "14": 70.0,
     "16": 80.0,
@@ -1418,13 +1398,13 @@
    },
    "478.l.39751.t.11": {
     "5": 0.465,
-    "8": 0.745,
+    "8": 0.737,
     "10": 20.0,
     "11": 0.312,
-    "12": 249.0,
+    "12": 250.0,
     "13": 14.0,
     "14": 56.0,
-    "16": 58.0,
+    "16": 59.0,
     "17": 20.0,
     "18": 8.0,
     "19": 36.0
@@ -1501,7 +1481,7 @@
     "11": 0.423,
     "12": 354.0,
     "13": 25.0,
-    "14": 109.0,
+    "14": 110.0,
     "16": 81.0,
     "17": 20.0,
     "18": 9.0,
@@ -1567,7 +1547,7 @@
     "name": "Cooper Flagg",
     "team": "478.l.39751.t.8",
     "games": 2,
-    "value": 10.81,
+    "value": 10.79,
     "line": {
      "5": [
       0.405,
@@ -1627,38 +1607,6 @@
     ]
    },
    {
-    "pk": "478.p.6403",
-    "name": "Devin Vassell",
-    "team": "478.l.39751.t.4",
-    "games": 2,
-    "value": 9.82,
-    "line": {
-     "5": [
-      0.571,
-      12,
-      21
-     ],
-     "8": [
-      1.0,
-      3,
-      3
-     ],
-     "10": 7.0,
-     "12": 34.0,
-     "13": 0,
-     "14": 7.0,
-     "16": 12.0,
-     "17": 7.0,
-     "18": 3.0,
-     "19": 1.0
-    },
-    "best": [
-     "17",
-     "10",
-     "18"
-    ]
-   },
-   {
     "pk": "478.p.6413",
     "name": "Tyrese Maxey",
     "team": "478.l.39751.t.4",
@@ -1691,11 +1639,43 @@
     ]
    },
    {
+    "pk": "478.p.6403",
+    "name": "Devin Vassell",
+    "team": "478.l.39751.t.4",
+    "games": 2,
+    "value": 9.8,
+    "line": {
+     "5": [
+      0.571,
+      12,
+      21
+     ],
+     "8": [
+      1.0,
+      3,
+      3
+     ],
+     "10": 7.0,
+     "12": 34.0,
+     "13": 0,
+     "14": 7.0,
+     "16": 12.0,
+     "17": 7.0,
+     "18": 3.0,
+     "19": 1.0
+    },
+    "best": [
+     "17",
+     "10",
+     "18"
+    ]
+   },
+   {
     "pk": "478.p.6014",
     "name": "Luka Don\u010di\u0107",
     "team": "478.l.39751.t.2",
     "games": 2,
-    "value": 8.13,
+    "value": 8.11,
     "line": {
      "5": [
       0.431,
@@ -1727,7 +1707,7 @@
     "name": "Anthony Davis",
     "team": "478.l.39751.t.6",
     "games": 2,
-    "value": 7.96,
+    "value": 7.95,
     "line": {
      "5": [
       0.433,
@@ -1759,7 +1739,7 @@
     "name": "Nikola Joki\u0107",
     "team": "478.l.39751.t.3",
     "games": 2,
-    "value": 7.89,
+    "value": 7.87,
     "line": {
      "5": [
       0.586,
@@ -1823,7 +1803,7 @@
     "name": "Shai Gilgeous-Alexander",
     "team": "478.l.39751.t.12",
     "games": 2,
-    "value": 7.65,
+    "value": 7.64,
     "line": {
      "5": [
       0.423,
@@ -1881,7 +1861,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 3.05,
+    "value": 3.06,
     "line": {
      "5": [
       0.889,
@@ -1927,7 +1907,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 0.81,
+    "value": 0.8,
     "line": {
      "5": [
       0.583,
@@ -1977,7 +1957,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 7.51,
+    "value": 7.49,
     "line": {
      "5": [
       0.417,
@@ -2027,7 +2007,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 5.62,
+    "value": 5.63,
     "line": {
      "5": [
       0.722,
@@ -2078,7 +2058,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 1.72,
+    "value": 1.73,
     "line": {
      "5": [
       0.37,
@@ -2634,36 +2614,36 @@
   ]
  },
  "week_copy": {
-  "headline": "Adam Silver Dez Nuts Run The Waiver Wire",
-  "subhead": "Three pickups are dragging Adam Silver Dez Nuts back into a matchup Nova Knicks should own.",
+  "headline": "Isaiah Joe Rescued Thug Life's Week",
+  "subhead": "Two pickups flipped assists and steals, turning a 5-5 draw into a 7-3 lead.",
   "zingers": [
    {
+    "team": "Thug Life",
+    "line": "Isaiah Joe and Jaylen Wells turned a 5-5 coin flip into a 7-3 lead, so the pickups get the credit."
+   },
+   {
     "team": "Adam Silver Dez Nuts",
-    "line": "Peyton Watson, Tristan da Silva and Scoot Henderson flipped FG% and put them level at 5-5; without those moves they trail 6-4."
+    "line": "Peyton Watson, Tristan da Silva and Scoot Henderson flipped FG% and moved this one from 4-6 to 5-5, so credit the churn."
    },
    {
     "team": "Nova Knicks",
-    "line": "Matas Buzelis dropped 26 points, 4 rebounds and 2 blocks from the bench, and starting him would have made this 7-3 instead of a coin flip."
-   },
-   {
-    "team": "Thug Life",
-    "line": "Isaiah Joe's 8 threes and 7 steals and Jaylen Wells' 2 blocks turned a 5-5 tie into 7-3 over White Mambas."
-   },
-   {
-    "team": "White Mambas",
-    "line": "They trail 7-4 to Thug Life and have 36 starts left to Thug Life's 31, so there's time, but Josh Giddey's 6 points tonight won't help."
+    "line": "Matas Buzelis dropped 26 on the bench, and starting him would have made this 7-3 instead of 5-5."
    },
    {
     "team": "theInfamous",
-    "line": "Alex Caruso put up 35 points and 3 steals after the Mo Bamba drop, and theInfamous still sit at 2-7 against BrookynDynasty."
-   },
-   {
-    "team": "Suggs to be you",
-    "line": "Cooper Flagg is a top player this week, and Suggs to be you still trail LeParth James 9-2 after losing FG% tonight."
+    "line": "Alex Caruso has 35 points since arriving and it still isn't enough, because theInfamous trail BrookynDynasty 2-8 with nothing left to swing."
    },
    {
     "team": "Da Don Da Beard & Da Klaw",
-    "line": "Coby White's 57 points and 11 threes are the reason they lead MONSTARS 7-3, and the Pelle Larsson drop looks smart."
+    "line": "Coby White's 57 points and 11 threes in two games are why this is 7-3 instead of a fight."
+   },
+   {
+    "team": "LeParth James",
+    "line": "Joan Beringer's 29 points, 19 boards and 5 blocks from the waiver wire are doing real work in a 9-2 lead."
+   },
+   {
+    "team": "Gopher Gold",
+    "line": "Gopher Gold lead Zero Fox Given 9-2 with three more starts left, and Giannis's 29 tonight can't change that."
    }
   ]
  },
