@@ -2,9 +2,9 @@
  "date": "2026-12-04",
  "week": 7,
  "sample": false,
- "generated_at": "2026-12-04T22:56-05:00",
- "as_of": "10:56pm",
- "update": 10,
+ "generated_at": "2026-12-04T23:05-05:00",
+ "as_of": "11:05pm",
+ "update": 11,
  "updates": 15,
  "final": false,
  "cats": [
@@ -234,8 +234,7 @@
      "a": 0.453,
      "b": 0.459,
      "lead": "b",
-     "swing": true,
-     "flip": "a"
+     "swing": true
     },
     {
      "cat": "8",
@@ -305,15 +304,14 @@
      "a": 48.0,
      "b": 50.0,
      "lead": "a",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     }
    ],
    "swings": 3,
    "prev_score": [
     9,
-    1,
-    1
+    2,
+    0
    ]
   },
   {
@@ -693,26 +691,7 @@
    ]
   }
  ],
- "flips": [
-  {
-   "a": "478.l.39751.t.6",
-   "b": "478.l.39751.t.8",
-   "cat": "5",
-   "was": "a",
-   "now": "b",
-   "a_val": 0.453,
-   "b_val": 0.459
-  },
-  {
-   "a": "478.l.39751.t.6",
-   "b": "478.l.39751.t.8",
-   "cat": "19",
-   "was": "tie",
-   "now": "a",
-   "a_val": 48.0,
-   "b_val": 50.0
-  }
- ],
+ "flips": [],
  "games": [
   {
    "teams": [
@@ -1328,13 +1307,11 @@
    "rank": 12
   }
  ],
- "headline": "Embiid Torches Suggs While Gophers Cruise",
+ "headline": "Tonight, So Far",
  "notes": [
-  "Suggs to be you grabbed FG% from LeParth James, then watched LeParth win turnovers back. Embiid's 7-14 shooting is not a shield.",
-  "LeParth James got 24 points, 9 assists and 3 steals from Joel Embiid tonight, which is why Suggs to be you is reading about it.",
-  "Gopher Gold has LeBron James at 28 points on 10-16, and Devin Vassell at 3 points on 1-4 is the only thing dragging the roster.",
-  "Adam Silver Dez Nuts needed VJ Edgecombe's 15 points and went 6-16 doing it. Nova Knicks are still level at 6-5.",
-  "Zero Fox Given started Zaccharie Risacher for 2 points on 1-3 shooting, and Gopher Gold is up 9-2, so the feeling is mutual."
+  "Joel Embiid has the line of the night so far for LeParth James: 24 PTS, 9 AST, 3 STL, 7-14 FG.",
+  "Nova Knicks and Adam Silver Dez Nuts are 6-5 with 3 categories inside a possession.",
+  "P.J. Washington is actively hurting BrookynDynasty: 2 PTS, 1-4 FG."
  ],
  "gauntlet": {
   "week": 7,
@@ -2598,39 +2575,6 @@
    "TOR"
   ]
  },
- "week_copy": {
-  "headline": "Nova Knicks Bench Their Own Comeback",
-  "subhead": "Matas Buzelis hung 26 on the Knicks' bench while Adam Silver Dez Nuts hang around at 6-5.",
-  "zingers": [
-   {
-    "team": "Nova Knicks",
-    "line": "Matas Buzelis scored 26 on their bench, enough to flip assists, and the Knicks lead 6-4 instead of 7-3."
-   },
-   {
-    "team": "BrookynDynasty",
-    "line": "He dropped Jamal Shead, who has 33 points and 12 assists since, and grabbed Mikel Brown Jr. instead. Shead is not on theInfamous."
-   },
-   {
-    "team": "theInfamous",
-    "line": "Alex Caruso's 35 points in 2 games and Dominick Barlow's 2 blocks changed exactly one category and still left theInfamous down 3-8."
-   },
-   {
-    "team": "Da Don Da Beard & Da Klaw",
-    "line": "Coby White dropped 57 points and 11 threes in 2 games, a pickup swap that is already crushing MONSTARS 9-2."
-   },
-   {
-    "team": "Gopher Gold",
-    "line": "Gopher Gold leads 9-2, and with Tyrese Maxey and Devin Vassell among the week's top players, Zero Fox Given should stop checking."
-   },
-   {
-    "team": "LeParth James",
-    "line": "Joan Beringer's 8 offensive rebounds and 5 blocks since replacing Jalen Slawson are quietly burying Suggs to be you at 9-2."
-   },
-   {
-    "team": "Adam Silver Dez Nuts",
-    "line": "Adam Silver Dez Nuts trail 5-6 with 3 fewer starts left than... wait, Nova Knicks have 32 starts left against their 35."
-   }
-  ]
- },
- "by": "claude"
+ "week_copy": null,
+ "by": "template"
 }
