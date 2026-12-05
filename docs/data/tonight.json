@@ -1,94 +1,94 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "week": 7,
  "sample": false,
- "generated_at": "2026-12-04T18:55-05:00",
+ "generated_at": "2026-12-05T18:55-05:00",
  "matchups": [
   {
-   "a": "478.l.39751.t.2",
-   "b": "478.l.39751.t.5",
+   "a": "478.l.39751.t.6",
+   "b": "478.l.39751.t.8",
    "score": [
-    6,
-    4,
+    9,
+    1,
     1
    ],
    "cats": [
     {
      "cat": "5",
-     "a": 0.4,
-     "b": 0.462,
+     "a": 0.455,
+     "b": 0.464,
      "lead": "b",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "8",
-     "a": 0.849,
-     "b": 0.75,
+     "a": 0.807,
+     "b": 0.806,
      "lead": "a",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "10",
-     "a": 44.0,
-     "b": 33.0,
+     "a": 45.0,
+     "b": 32.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "11",
-     "a": 0.346,
-     "b": 0.347,
-     "lead": "b",
-     "swing": true
+     "a": 0.349,
+     "b": 0.288,
+     "lead": "a",
+     "swing": false
     },
     {
      "cat": "12",
-     "a": 339.0,
-     "b": 333.0,
+     "a": 427.0,
+     "b": 379.0,
      "lead": "a",
-     "swing": true
+     "swing": false
     },
     {
      "cat": "13",
-     "a": 19.0,
-     "b": 21.0,
-     "lead": "b",
-     "swing": true
+     "a": 34.0,
+     "b": 28.0,
+     "lead": "a",
+     "swing": false
     },
     {
      "cat": "14",
-     "a": 72.0,
-     "b": 62.0,
+     "a": 133.0,
+     "b": 91.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "16",
-     "a": 81.0,
-     "b": 88.0,
-     "lead": "b",
-     "swing": false
+     "a": 106.0,
+     "b": 101.0,
+     "lead": "a",
+     "swing": true
     },
     {
      "cat": "17",
-     "a": 21.0,
-     "b": 21.0,
+     "a": 28.0,
+     "b": 28.0,
      "lead": "tie",
      "swing": true
     },
     {
      "cat": "18",
-     "a": 9.0,
-     "b": 7.0,
+     "a": 36.0,
+     "b": 21.0,
      "lead": "a",
-     "swing": true
+     "swing": false
     },
     {
      "cat": "19",
-     "a": 42.0,
-     "b": 55.0,
+     "a": 49.0,
+     "b": 52.0,
      "lead": "a",
-     "swing": false
+     "swing": true
     }
    ],
    "swings": 5
@@ -97,264 +97,86 @@
    "a": "478.l.39751.t.7",
    "b": "478.l.39751.t.12",
    "score": [
-    4,
-    7,
+    8,
+    3,
     0
    ],
    "cats": [
     {
      "cat": "5",
-     "a": 0.496,
-     "b": 0.511,
-     "lead": "b",
-     "swing": false
+     "a": 0.516,
+     "b": 0.503,
+     "lead": "a",
+     "swing": true
     },
     {
      "cat": "8",
-     "a": 0.819,
-     "b": 0.8,
+     "a": 0.817,
+     "b": 0.793,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "10",
-     "a": 36.0,
-     "b": 45.0,
+     "a": 41.0,
+     "b": 47.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "11",
-     "a": 0.343,
-     "b": 0.421,
+     "a": 0.345,
+     "b": 0.412,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
-     "a": 382.0,
-     "b": 387.0,
-     "lead": "b",
-     "swing": true
+     "a": 458.0,
+     "b": 402.0,
+     "lead": "a",
+     "swing": false
     },
     {
      "cat": "13",
-     "a": 31.0,
-     "b": 21.0,
+     "a": 34.0,
+     "b": 23.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "14",
-     "a": 88.0,
-     "b": 104.0,
-     "lead": "b",
-     "swing": false
-    },
-    {
-     "cat": "16",
-     "a": 90.0,
-     "b": 93.0,
-     "lead": "b",
+     "a": 111.0,
+     "b": 108.0,
+     "lead": "a",
      "swing": true
     },
     {
+     "cat": "16",
+     "a": 108.0,
+     "b": 99.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
      "cat": "17",
-     "a": 26.0,
-     "b": 21.0,
+     "a": 27.0,
+     "b": 22.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "18",
-     "a": 19.0,
+     "a": 21.0,
      "b": 17.0,
      "lead": "a",
-     "swing": true
+     "swing": false
     },
     {
      "cat": "19",
-     "a": 43.0,
+     "a": 48.0,
      "b": 41.0,
      "lead": "b",
-     "swing": true
-    }
-   ],
-   "swings": 4
-  },
-  {
-   "a": "478.l.39751.t.4",
-   "b": "478.l.39751.t.11",
-   "score": [
-    9,
-    2,
-    0
-   ],
-   "cats": [
-    {
-     "cat": "5",
-     "a": 0.553,
-     "b": 0.456,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "8",
-     "a": 0.663,
-     "b": 0.746,
-     "lead": "b",
-     "swing": false
-    },
-    {
-     "cat": "10",
-     "a": 29.0,
-     "b": 25.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "11",
-     "a": 0.414,
-     "b": 0.329,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "12",
-     "a": 336.0,
-     "b": 277.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "13",
-     "a": 44.0,
-     "b": 16.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "14",
-     "a": 77.0,
-     "b": 66.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "16",
-     "a": 77.0,
-     "b": 70.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "17",
-     "a": 23.0,
-     "b": 21.0,
-     "lead": "a",
-     "swing": true
-    },
-    {
-     "cat": "18",
-     "a": 15.0,
-     "b": 9.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "19",
-     "a": 42.0,
-     "b": 41.0,
-     "lead": "b",
-     "swing": true
-    }
-   ],
-   "swings": 2
-  },
-  {
-   "a": "478.l.39751.t.6",
-   "b": "478.l.39751.t.8",
-   "score": [
-    10,
-    1,
-    0
-   ],
-   "cats": [
-    {
-     "cat": "5",
-     "a": 0.456,
-     "b": 0.448,
-     "lead": "a",
-     "swing": true
-    },
-    {
-     "cat": "8",
-     "a": 0.823,
-     "b": 0.789,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "10",
-     "a": 40.0,
-     "b": 26.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "11",
-     "a": 0.342,
-     "b": 0.283,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "12",
-     "a": 379.0,
-     "b": 292.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "13",
-     "a": 31.0,
-     "b": 25.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "14",
-     "a": 116.0,
-     "b": 77.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "16",
-     "a": 91.0,
-     "b": 86.0,
-     "lead": "a",
-     "swing": true
-    },
-    {
-     "cat": "17",
-     "a": 23.0,
-     "b": 27.0,
-     "lead": "b",
-     "swing": false
-    },
-    {
-     "cat": "18",
-     "a": 31.0,
-     "b": 19.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "19",
-     "a": 41.0,
-     "b": 44.0,
-     "lead": "a",
      "swing": false
     }
    ],
@@ -364,15 +186,15 @@
    "a": "478.l.39751.t.1",
    "b": "478.l.39751.t.3",
    "score": [
-    2,
+    3,
     8,
-    1
+    0
    ],
    "cats": [
     {
      "cat": "5",
-     "a": 0.469,
-     "b": 0.524,
+     "a": 0.474,
+     "b": 0.527,
      "lead": "b",
      "swing": false
     },
@@ -386,42 +208,42 @@
     {
      "cat": "10",
      "a": 24.0,
-     "b": 55.0,
+     "b": 60.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "11",
      "a": 0.286,
-     "b": 0.385,
+     "b": 0.392,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
-     "a": 318.0,
-     "b": 510.0,
+     "a": 326.0,
+     "b": 531.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "13",
-     "a": 36.0,
-     "b": 31.0,
+     "a": 39.0,
+     "b": 33.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "14",
-     "a": 105.0,
-     "b": 120.0,
+     "a": 107.0,
+     "b": 126.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "16",
      "a": 92.0,
-     "b": 103.0,
+     "b": 105.0,
      "lead": "b",
      "swing": false
     },
@@ -434,17 +256,106 @@
     },
     {
      "cat": "18",
-     "a": 11.0,
+     "a": 13.0,
      "b": 11.0,
-     "lead": "tie",
+     "lead": "a",
      "swing": true
     },
     {
      "cat": "19",
      "a": 32.0,
-     "b": 50.0,
+     "b": 52.0,
      "lead": "a",
      "swing": false
+    }
+   ],
+   "swings": 1
+  },
+  {
+   "a": "478.l.39751.t.4",
+   "b": "478.l.39751.t.11",
+   "score": [
+    9,
+    1,
+    1
+   ],
+   "cats": [
+    {
+     "cat": "5",
+     "a": 0.526,
+     "b": 0.444,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "8",
+     "a": 0.691,
+     "b": 0.762,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "10",
+     "a": 35.0,
+     "b": 27.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "11",
+     "a": 0.389,
+     "b": 0.303,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "12",
+     "a": 386.0,
+     "b": 299.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "13",
+     "a": 45.0,
+     "b": 18.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "14",
+     "a": 86.0,
+     "b": 72.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "16",
+     "a": 87.0,
+     "b": 80.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "17",
+     "a": 28.0,
+     "b": 22.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "18",
+     "a": 15.0,
+     "b": 9.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "19",
+     "a": 43.0,
+     "b": 43.0,
+     "lead": "tie",
+     "swing": true
     }
    ],
    "swings": 1
@@ -461,7 +372,7 @@
     {
      "cat": "5",
      "a": 0.476,
-     "b": 0.458,
+     "b": 0.457,
      "lead": "a",
      "swing": false
     },
@@ -475,7 +386,7 @@
     {
      "cat": "10",
      "a": 40.0,
-     "b": 58.0,
+     "b": 60.0,
      "lead": "b",
      "swing": false
     },
@@ -489,7 +400,7 @@
     {
      "cat": "12",
      "a": 357.0,
-     "b": 387.0,
+     "b": 393.0,
      "lead": "b",
      "swing": false
     },
@@ -503,40 +414,129 @@
     {
      "cat": "14",
      "a": 114.0,
-     "b": 116.0,
+     "b": 118.0,
      "lead": "b",
      "swing": true
     },
     {
      "cat": "16",
      "a": 84.0,
-     "b": 91.0,
+     "b": 93.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "17",
      "a": 27.0,
-     "b": 20.0,
+     "b": 23.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "18",
      "a": 22.0,
-     "b": 11.0,
+     "b": 14.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "19",
      "a": 33.0,
-     "b": 58.0,
+     "b": 59.0,
      "lead": "a",
      "swing": false
     }
    ],
    "swings": 1
+  },
+  {
+   "a": "478.l.39751.t.2",
+   "b": "478.l.39751.t.5",
+   "score": [
+    9,
+    2,
+    0
+   ],
+   "cats": [
+    {
+     "cat": "5",
+     "a": 0.426,
+     "b": 0.469,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "8",
+     "a": 0.838,
+     "b": 0.766,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "10",
+     "a": 50.0,
+     "b": 33.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "11",
+     "a": 0.368,
+     "b": 0.34,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "12",
+     "a": 392.0,
+     "b": 356.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "13",
+     "a": 27.0,
+     "b": 22.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "14",
+     "a": 78.0,
+     "b": 70.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "16",
+     "a": 88.0,
+     "b": 94.0,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "17",
+     "a": 24.0,
+     "b": 21.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "18",
+     "a": 11.0,
+     "b": 7.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "19",
+     "a": 45.0,
+     "b": 58.0,
+     "lead": "a",
+     "swing": false
+    }
+   ],
+   "swings": 0
   }
  ],
  "lineups": {
@@ -596,7 +596,7 @@
   "478.l.39751.t.12": {
    "benched_with_game": [],
    "starting_out": [],
-   "empty_slots": 0,
+   "empty_slots": 1,
    "schedule_known": true
   },
   "478.l.39751.t.2": {
@@ -620,6 +620,10 @@
    "benched_with_game": [],
    "starting_out": [
     {
+     "player": "Jrue Holiday",
+     "status": "O"
+    },
+    {
      "player": "CJ McCollum",
      "status": "O"
     }
@@ -630,64 +634,34 @@
  },
  "moves_today": [
   {
-   "id": "478.l.39751.tr.295",
-   "ts": 1796399894,
-   "kind": "add",
-   "team": "478.l.39751.t.1",
-   "source": "freeagents",
-   "faab": null,
-   "pk": "478.p.6791",
-   "player": "Dominick Barlow"
-  },
-  {
-   "id": "478.l.39751.tr.295",
-   "ts": 1796399894,
+   "id": "478.l.39751.tr.296",
+   "ts": 1796504142,
    "kind": "drop",
-   "team": "478.l.39751.t.1",
+   "team": "478.l.39751.t.12",
    "source": "team",
    "faab": null,
-   "pk": "478.p.6170",
-   "player": "Jaxson Hayes"
-  },
-  {
-   "id": "478.l.39751.tr.294",
-   "ts": 1796368037,
-   "kind": "add",
-   "team": "478.l.39751.t.6",
-   "source": "freeagents",
-   "faab": null,
-   "pk": "478.p.5475",
-   "player": "Kelly Oubre Jr."
-  },
-  {
-   "id": "478.l.39751.tr.294",
-   "ts": 1796368037,
-   "kind": "drop",
-   "team": "478.l.39751.t.6",
-   "source": "team",
-   "faab": null,
-   "pk": "478.p.10278",
-   "player": "Ja'Kobe Walter"
+   "pk": "478.p.6720",
+   "player": "Peyton Watson"
   }
  ],
- "headline": "Three Managers Start Injured Guys Tonight",
+ "headline": "Tonight's Lineup Card",
  "zingers": [
   {
    "team": "Gopher Gold",
-   "line": "Gopher Gold leads Zero Fox Given 9-2 and still starts Jaylen Brown, listed out, into a lineup slot."
+   "line": "Jaylen Brown is listed O and still in your starting lineup. That is a zero you chose."
+  },
+  {
+   "team": "Adam Silver Dez Nuts",
+   "line": "1 empty starting slot tonight. You are forfeiting minutes on purpose."
   },
   {
    "team": "MONSTARS \u2604\ufe0f",
-   "line": "MONSTARS trail 6-4 and start Zach LaVine, who is out tonight, in a matchup decided on the margins."
+   "line": "Zach LaVine is listed O and still in your starting lineup. That is a zero you chose."
   },
   {
    "team": "Zero Fox Given",
-   "line": "Zero Fox Given sits down 9-2 and starts CJ McCollum, out tonight, so the lone TO lead is all they have."
-  },
-  {
-   "team": "theInfamous",
-   "line": "theInfamous trail 8-2 and answered by swapping Jaxson Hayes for Dominick Barlow, a panic add against a BLK deficit."
+   "line": "Jrue Holiday is listed O and still in your starting lineup. That is a zero you chose."
   }
  ],
- "by": "claude"
+ "by": "template"
 }
