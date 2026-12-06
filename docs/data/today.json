@@ -2,9 +2,9 @@
  "date": "2026-12-05",
  "week": 7,
  "sample": false,
- "generated_at": "2026-12-05T22:35-05:00",
- "as_of": "10:35pm",
- "update": 9,
+ "generated_at": "2026-12-05T22:36-05:00",
+ "as_of": "10:36pm",
+ "update": 10,
  "updates": 15,
  "final": false,
  "cats": [
@@ -239,7 +239,7 @@
     {
      "cat": "8",
      "a": 0.817,
-     "b": 0.788,
+     "b": 0.793,
      "lead": "a",
      "swing": false
     },
@@ -260,7 +260,7 @@
     {
      "cat": "12",
      "a": 463.0,
-     "b": 413.0,
+     "b": 415.0,
      "lead": "a",
      "swing": false
     },
@@ -326,7 +326,7 @@
     {
      "cat": "5",
      "a": 0.44,
-     "b": 0.466,
+     "b": 0.468,
      "lead": "b",
      "swing": false
     },
@@ -354,7 +354,7 @@
     {
      "cat": "12",
      "a": 432.0,
-     "b": 371.0,
+     "b": 373.0,
      "lead": "a",
      "swing": false
     },
@@ -713,13 +713,13 @@
     "POR"
    ],
    "score": [
-    17,
-    21
+    18,
+    23
    ],
    "state": "in",
-   "clock": "38.4",
+   "clock": "17.4",
    "period": 1,
-   "detail": "38.4 - 1st"
+   "detail": "17.4 - 1st"
   }
  ],
  "lines": [
@@ -1044,7 +1044,7 @@
     "5": 0.1,
     "8": -0.0,
     "10": -0.36,
-    "12": -0.98,
+    "12": -0.99,
     "13": -0.27,
     "14": -0.42,
     "16": -0.59,
@@ -1076,7 +1076,7 @@
    "slot": "C",
    "nba": "BOS",
    "benched": false,
-   "value": -2.28,
+   "value": -2.29,
    "z": {
     "5": 0.4,
     "8": 0.26,
@@ -1250,7 +1250,7 @@
   },
   {
    "team": "478.l.39751.t.10",
-   "value": -6.5,
+   "value": -6.6,
    "played": 2,
    "with_game": 2,
    "bench_value": 0,
@@ -1262,7 +1262,7 @@
   },
   {
    "team": "478.l.39751.t.5",
-   "value": -14.7,
+   "value": -14.2,
    "played": 3,
    "with_game": 3,
    "bench_value": 0,
@@ -1288,14 +1288,14 @@
   },
   {
    "team": "478.l.39751.t.12",
-   "value": -20.0,
+   "value": -19.3,
    "played": 3,
    "with_game": 3,
    "bench_value": 0,
    "top": [
+    "Zach Edey",
     "Scoot Henderson",
-    "Cedric Coward",
-    "Zach Edey"
+    "Cedric Coward"
    ],
    "rank": 12
   }
@@ -1304,7 +1304,7 @@
  "notes": [
   "Ausar Thompson has the line of the night so far for Da Don Da Beard & Da Klaw: 18 PTS, 13 REB, 10 AST, 7-13 FG.",
   "Thug Life and White Mambas are 6-5 with 0 categories inside a possession.",
-  "Zach Edey is actively hurting Adam Silver Dez Nuts: 0-2 FG."
+  "Toumani Camara is actively hurting Thug Life: 0-3 FG."
  ],
  "gauntlet": {
   "week": 7,
@@ -1351,11 +1351,11 @@
     "19": 48.0
    },
    "478.l.39751.t.5": {
-    "5": 0.466,
+    "5": 0.468,
     "8": 0.769,
     "10": 35.0,
     "11": 0.337,
-    "12": 371.0,
+    "12": 373.0,
     "13": 22.0,
     "14": 71.0,
     "16": 98.0,
@@ -1430,10 +1430,10 @@
    },
    "478.l.39751.t.12": {
     "5": 0.5,
-    "8": 0.788,
+    "8": 0.793,
     "10": 48.0,
     "11": 0.414,
-    "12": 413.0,
+    "12": 415.0,
     "13": 23.0,
     "14": 109.0,
     "16": 101.0,
@@ -1495,7 +1495,7 @@
     "name": "Cooper Flagg",
     "team": "478.l.39751.t.8",
     "games": 3,
-    "value": 14.69,
+    "value": 14.68,
     "line": {
      "5": [
       0.452,
@@ -1559,7 +1559,7 @@
     "name": "Tyrese Maxey",
     "team": "478.l.39751.t.4",
     "games": 3,
-    "value": 10.31,
+    "value": 10.3,
     "line": {
      "5": [
       0.361,
@@ -1655,7 +1655,7 @@
     "name": "Ausar Thompson",
     "team": "478.l.39751.t.2",
     "games": 3,
-    "value": 8.92,
+    "value": 8.91,
     "line": {
      "5": [
       0.542,
@@ -1751,7 +1751,7 @@
     "name": "VJ Edgecombe",
     "team": "478.l.39751.t.12",
     "games": 3,
-    "value": 6.87,
+    "value": 6.86,
     "line": {
      "5": [
       0.426,
@@ -1939,7 +1939,7 @@
     ],
     "flipped": false,
     "decided": false,
-    "value": 5.11,
+    "value": 5.1,
     "line": {
      "5": [
       0.417,
