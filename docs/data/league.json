@@ -1652,7 +1652,7 @@
      "drops": [
       {
        "pk": "478.p.5482",
-       "player": "Bobby Portis",
+       "player": "Bobby Portis Jr.",
        "source": "team",
        "faab": null
       }
@@ -1807,8 +1807,8 @@
   "current": {
    "week": 7,
    "start": "2026-11-30",
-   "end": "2026-12-08",
-   "days": 9,
+   "end": "2026-12-09",
+   "days": 10,
    "top_players": [
     {
      "pk": "478.p.10094",
@@ -2446,14 +2446,6 @@
        "added": "2026-11-29",
        "dropped": "Egor D\u00ebmin",
        "dropped_desc": "3 games: 18 PTS, 1 OREB, 5 DREB, 12 AST, 2 3PTM, 2 ST"
-      },
-      {
-       "name": "Kyle Kuzma",
-       "games": 1,
-       "desc": "1 game: 4 PTS, 1 BLK, 1-4 FG",
-       "added": "2026-12-06",
-       "dropped": "Jaylen Wells",
-       "dropped_desc": "1 game: 7 PTS, 1 OREB, 3 DREB, 1 AST, 1 3PTM, 3-13 FG"
       }
      ]
     },
@@ -2482,7 +2474,7 @@
        "games": 3,
        "desc": "3 games: 10 PTS, 8 OREB, 3 DREB, 7 AST, 2 ST, 4 BLK",
        "added": "2026-11-30",
-       "dropped": "Bobby Portis",
+       "dropped": "Bobby Portis Jr.",
        "dropped_desc": "3 games: 21 PTS, 5 OREB, 15 DREB, 2 AST, 3 3PTM, 4 ST"
       }
      ]
@@ -2706,7 +2698,7 @@
        "games": 4,
        "desc": "4 games: 39 PTS, 2 OREB, 17 DREB, 10 AST, 11 3PTM, 4 ST",
        "added": "2026-11-30",
-       "dropped": "Bobby Portis",
+       "dropped": "Bobby Portis Jr.",
        "dropped_desc": "3 games: 21 PTS, 5 OREB, 15 DREB, 2 AST, 3 3PTM, 4 ST"
       }
      ]
@@ -2749,9 +2741,9 @@
     "478.l.39751.t.10": 25,
     "478.l.39751.t.3": 22,
     "478.l.39751.t.12": 22,
-    "478.l.39751.t.2": 19,
+    "478.l.39751.t.2": 20,
     "478.l.39751.t.5": 22,
-    "478.l.39751.t.11": 21
+    "478.l.39751.t.11": 20
    }
   }
  },
@@ -2765,10 +2757,10 @@
     "t": 1,
     "back": 0.0,
     "vs_line": -5.0,
-    "playoff_odds": 0.999,
-    "top_seed_odds": 0.676,
+    "playoff_odds": 1.0,
+    "top_seed_odds": 0.665,
     "proj_w": 118,
-    "odds_move": 0.0
+    "odds_move": 0.001
    },
    {
     "team": "478.l.39751.t.8",
@@ -2778,10 +2770,10 @@
     "t": 1,
     "back": 3.0,
     "vs_line": -2.0,
-    "playoff_odds": 0.268,
-    "top_seed_odds": 0.001,
+    "playoff_odds": 0.255,
+    "top_seed_odds": 0.0,
     "proj_w": 98,
-    "odds_move": -0.008
+    "odds_move": -0.014
    },
    {
     "team": "478.l.39751.t.4",
@@ -2791,10 +2783,10 @@
     "t": 1,
     "back": 4.0,
     "vs_line": -1.0,
-    "playoff_odds": 0.981,
-    "top_seed_odds": 0.214,
-    "proj_w": 112,
-    "odds_move": 0.004
+    "playoff_odds": 0.984,
+    "top_seed_odds": 0.234,
+    "proj_w": 113,
+    "odds_move": 0.003
    },
    {
     "team": "478.l.39751.t.1",
@@ -2804,10 +2796,10 @@
     "t": 0,
     "back": 4.5,
     "vs_line": -0.5,
-    "playoff_odds": 0.878,
-    "top_seed_odds": 0.043,
+    "playoff_odds": 0.868,
+    "top_seed_odds": 0.038,
     "proj_w": 108,
-    "odds_move": 0.001
+    "odds_move": -0.01
    },
    {
     "team": "478.l.39751.t.7",
@@ -2817,10 +2809,10 @@
     "t": 1,
     "back": 5.0,
     "vs_line": 0.0,
-    "playoff_odds": 0.259,
-    "top_seed_odds": 0.002,
+    "playoff_odds": 0.266,
+    "top_seed_odds": 0.001,
     "proj_w": 98,
-    "odds_move": 0.018
+    "odds_move": 0.007
    },
    {
     "team": "478.l.39751.t.6",
@@ -2830,10 +2822,10 @@
     "t": 1,
     "back": 5.0,
     "vs_line": 0.0,
-    "playoff_odds": 0.814,
-    "top_seed_odds": 0.028,
+    "playoff_odds": 0.822,
+    "top_seed_odds": 0.025,
     "proj_w": 106,
-    "odds_move": -0.004
+    "odds_move": 0.008
    },
    {
     "team": "478.l.39751.t.10",
@@ -2843,10 +2835,10 @@
     "t": 1,
     "back": 6.0,
     "vs_line": 1.0,
-    "playoff_odds": 0.802,
-    "top_seed_odds": 0.03,
+    "playoff_odds": 0.807,
+    "top_seed_odds": 0.029,
     "proj_w": 105,
-    "odds_move": 0.011
+    "odds_move": 0.005
    },
    {
     "team": "478.l.39751.t.3",
@@ -2856,10 +2848,10 @@
     "t": 0,
     "back": 7.5,
     "vs_line": 2.5,
-    "playoff_odds": 0.333,
+    "playoff_odds": 0.341,
     "top_seed_odds": 0.003,
     "proj_w": 99,
-    "odds_move": -0.005
+    "odds_move": 0.008
    },
    {
     "team": "478.l.39751.t.12",
@@ -2869,10 +2861,10 @@
     "t": 1,
     "back": 8.0,
     "vs_line": 3.0,
-    "playoff_odds": 0.627,
+    "playoff_odds": 0.616,
     "top_seed_odds": 0.004,
-    "proj_w": 103,
-    "odds_move": -0.024
+    "proj_w": 102,
+    "odds_move": -0.011
    },
    {
     "team": "478.l.39751.t.2",
@@ -2882,10 +2874,10 @@
     "t": 0,
     "back": 9.5,
     "vs_line": 4.5,
-    "playoff_odds": 0.04,
+    "playoff_odds": 0.043,
     "top_seed_odds": 0.0,
     "proj_w": 92,
-    "odds_move": 0.007
+    "odds_move": 0.003
    },
    {
     "team": "478.l.39751.t.5",
@@ -3374,7 +3366,7 @@
   "is_finished": false,
   "renew": "466_40764"
  },
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sample": false,
  "cats": [
   {
@@ -3450,7 +3442,7 @@
    "manager": "Arnav B",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/55340185564_eec1a0.jpg",
    "guid": "--hidden--",
-   "moves": 27,
+   "moves": 28,
    "trades": 0
   },
   "478.l.39751.t.8": {
@@ -4607,78 +4599,25 @@
   }
  ],
  "daily": {
-  "best": "478.l.39751.t.7",
-  "worst": "478.l.39751.t.3",
+  "best": "478.l.39751.t.9",
+  "worst": "478.l.39751.t.11",
   "z": {
    "478.l.39751.t.9": 0.0,
    "478.l.39751.t.8": 0.0,
-   "478.l.39751.t.4": 4.45,
-   "478.l.39751.t.1": 2.73,
-   "478.l.39751.t.7": 11.02,
-   "478.l.39751.t.6": 6.92,
-   "478.l.39751.t.10": -4.42,
-   "478.l.39751.t.3": -6.48,
-   "478.l.39751.t.12": -1.85,
-   "478.l.39751.t.2": -6.03,
-   "478.l.39751.t.5": -6.33,
+   "478.l.39751.t.4": 0.0,
+   "478.l.39751.t.1": 0.0,
+   "478.l.39751.t.7": 0.0,
+   "478.l.39751.t.6": 0.0,
+   "478.l.39751.t.10": 0.0,
+   "478.l.39751.t.3": 0.0,
+   "478.l.39751.t.12": 0.0,
+   "478.l.39751.t.2": 0.0,
+   "478.l.39751.t.5": 0.0,
    "478.l.39751.t.11": 0.0
   },
-  "leaders": {
-   "5": {
-    "team": "478.l.39751.t.1",
-    "value": 0.588
-   },
-   "8": {
-    "team": "478.l.39751.t.4",
-    "value": 1.0
-   },
-   "10": {
-    "team": "478.l.39751.t.6",
-    "value": 9.0
-   },
-   "11": {
-    "team": "478.l.39751.t.1",
-    "value": 0.636
-   },
-   "12": {
-    "team": "478.l.39751.t.7",
-    "value": 74.0
-   },
-   "13": {
-    "team": "478.l.39751.t.7",
-    "value": 9.0
-   },
-   "14": {
-    "team": "478.l.39751.t.7",
-    "value": 25.0
-   },
-   "16": {
-    "team": "478.l.39751.t.7",
-    "value": 18.0
-   },
-   "17": {
-    "team": "478.l.39751.t.4",
-    "value": 4.0
-   },
-   "18": {
-    "team": "478.l.39751.t.4",
-    "value": 3.0
-   },
-   "19": {
-    "team": "478.l.39751.t.10",
-    "value": 2.0
-   }
-  }
+  "leaders": {}
  },
- "bench": [
-  {
-   "team": "478.l.39751.t.8",
-   "players": 2,
-   "wasted_pts": 21.0,
-   "top_player": "Aaron Wiggins",
-   "top_pts": 16.0
-  }
- ],
+ "bench": [],
  "weeks_played": 6,
  "gauntlet": {
   "weeks": [
@@ -5741,7 +5680,7 @@
    {
     "week": 7,
     "live": true,
-    "through": "2026-12-08",
+    "through": "2026-12-09",
     "lines": {
      "478.l.39751.t.1": {
       "5": 0.487,
@@ -6486,19 +6425,15 @@
  "picks": null,
  "recap": {
   "headline": "Thug Life Runs the Town",
-  "subhead": "Nova Knicks owned last night; BrookynDynasty would like it struck from the record.",
+  "subhead": "Thug Life owned last night; Zero Fox Given would like it struck from the record.",
   "body": [],
   "zingers": [
    {
-    "team": "Suggs to be you",
-    "line": "Benched Aaron Wiggins for 16.0 points. 21.0 points rotting on the pine while you lost a category."
-   },
-   {
-    "team": "BrookynDynasty",
+    "team": "Zero Fox Given",
     "line": "Worst box score in the league last night. Twelve teams, and you found the bottom."
    },
    {
-    "team": "Nova Knicks",
+    "team": "Thug Life",
     "line": "Best night in the league, which says more about the other eleven than about you."
    },
    {
@@ -6512,5 +6447,5 @@
   ],
   "by": "template"
  },
- "generated_at": "2026-12-09T05:05-05:00"
+ "generated_at": "2026-12-10T05:05-05:00"
 }
