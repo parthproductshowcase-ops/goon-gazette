@@ -1,8 +1,8 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "week": 7,
  "sample": false,
- "generated_at": "2026-12-09T18:55-05:00",
+ "generated_at": "2026-12-10T18:55-05:00",
  "matchups": [
   {
    "a": "478.l.39751.t.7",
@@ -542,120 +542,101 @@
  "lineups": {
   "478.l.39751.t.9": {
    "benched_with_game": [
-    "Toumani Camara",
-    "Donovan Clingan",
+    "Jeremiah Fears",
     "Terrence Shannon Jr."
    ],
+   "starting_out": [],
+   "empty_slots": 0,
+   "schedule_known": true
+  },
+  "478.l.39751.t.8": {
+   "benched_with_game": [
+    "Cooper Flagg"
+   ],
+   "starting_out": [],
+   "empty_slots": 0,
+   "schedule_known": true
+  },
+  "478.l.39751.t.4": {
+   "benched_with_game": [],
+   "starting_out": [],
+   "empty_slots": 0,
+   "schedule_known": true
+  },
+  "478.l.39751.t.1": {
+   "benched_with_game": [
+    "Khaman Maluach",
+    "Alex Sarr"
+   ],
+   "starting_out": [],
+   "empty_slots": 0,
+   "schedule_known": true
+  },
+  "478.l.39751.t.7": {
+   "benched_with_game": [],
    "starting_out": [
     {
-     "player": "LaMelo Ball",
+     "player": "OG Anunoby",
      "status": "O"
     }
    ],
    "empty_slots": 0,
-   "schedule_known": false
-  },
-  "478.l.39751.t.8": {
-   "benched_with_game": [
-    "Aaron Wiggins",
-    "Rudy Gobert"
-   ],
-   "starting_out": [],
-   "empty_slots": 0,
-   "schedule_known": false
-  },
-  "478.l.39751.t.4": {
-   "benched_with_game": [
-    "Payton Pritchard",
-    "LeBron James"
-   ],
-   "starting_out": [],
-   "empty_slots": 0,
-   "schedule_known": false
-  },
-  "478.l.39751.t.1": {
-   "benched_with_game": [
-    "Alex Caruso",
-    "Trae Young",
-    "Jarrett Allen"
-   ],
-   "starting_out": [],
-   "empty_slots": 0,
-   "schedule_known": false
-  },
-  "478.l.39751.t.7": {
-   "benched_with_game": [
-    "Brandin Podziemski",
-    "Amen Thompson",
-    "Jaime Jaquez Jr."
-   ],
-   "starting_out": [],
-   "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
   },
   "478.l.39751.t.6": {
-   "benched_with_game": [
-    "Brice Sensabaugh",
-    "Anthony Davis",
-    "Deni Avdija"
+   "benched_with_game": [],
+   "starting_out": [
+    {
+     "player": "Joan Beringer",
+     "status": "O"
+    }
    ],
-   "starting_out": [],
    "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
   },
   "478.l.39751.t.10": {
    "benched_with_game": [
-    "Isaiah Hartenstein",
-    "Julian Champagnie",
     "Trey Murphy III"
    ],
    "starting_out": [],
    "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
   },
   "478.l.39751.t.3": {
    "benched_with_game": [
-    "Nikola Joki\u0107",
-    "Paul George"
+    "P.J. Washington"
    ],
    "starting_out": [],
    "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
   },
   "478.l.39751.t.12": {
    "benched_with_game": [
-    "VJ Edgecombe",
-    "Jabari Smith Jr.",
-    "Fred VanVleet"
-   ],
-   "starting_out": [],
-   "empty_slots": 1,
-   "schedule_known": false
-  },
-  "478.l.39751.t.2": {
-   "benched_with_game": [
-    "Brook Lopez",
-    "Nickeil Alexander-Walker",
-    "Dejounte Murray"
+    "Jalen Suggs"
    ],
    "starting_out": [],
    "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
   },
-  "478.l.39751.t.5": {
+  "478.l.39751.t.2": {
    "benched_with_game": [
-    "Darius Garland",
-    "Duncan Robinson",
-    "Isaiah Jackson"
+    "Dejounte Murray",
+    "Daniel Gafford"
    ],
    "starting_out": [
     {
-     "player": "Zach LaVine",
+     "player": "Luka Don\u010di\u0107",
      "status": "O"
     }
    ],
    "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
+  },
+  "478.l.39751.t.5": {
+   "benched_with_game": [],
+   "starting_out": [],
+   "empty_slots": 0,
+   "schedule_known": true
   },
   "478.l.39751.t.11": {
    "benched_with_game": [
@@ -670,68 +651,48 @@
     }
    ],
    "empty_slots": 0,
-   "schedule_known": false
+   "schedule_known": true
   }
  },
  "moves_today": [
   {
-   "id": "478.l.39751.tr.305",
-   "ts": 1796828526,
+   "id": "478.l.39751.tr.306",
+   "ts": 1796914487,
    "kind": "add",
-   "team": "478.l.39751.t.9",
+   "team": "478.l.39751.t.7",
    "source": "freeagents",
    "faab": null,
-   "pk": "478.p.10280",
-   "player": "Terrence Shannon Jr."
+   "pk": "478.p.6791",
+   "player": "Dominick Barlow"
   },
   {
-   "id": "478.l.39751.tr.305",
-   "ts": 1796828526,
+   "id": "478.l.39751.tr.306",
+   "ts": 1796914487,
    "kind": "drop",
-   "team": "478.l.39751.t.9",
+   "team": "478.l.39751.t.7",
    "source": "team",
    "faab": null,
-   "pk": "478.p.5840",
-   "player": "Kyle Kuzma"
-  },
-  {
-   "id": "478.l.39751.tr.303",
-   "ts": 1796807442,
-   "kind": "add",
-   "team": "478.l.39751.t.6",
-   "source": "waivers",
-   "faab": null,
-   "pk": "478.p.10275",
-   "player": "Tristan da Silva"
-  },
-  {
-   "id": "478.l.39751.tr.303",
-   "ts": 1796807442,
-   "kind": "drop",
-   "team": "478.l.39751.t.6",
-   "source": "team",
-   "faab": null,
-   "pk": "478.p.4892",
-   "player": "Klay Thompson"
+   "pk": "478.p.10476",
+   "player": "Ryan Kalkbrenner"
   }
  ],
  "headline": "Tonight's Lineup Card",
  "zingers": [
   {
    "team": "Thug Life",
-   "line": "Toumani Camara is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
+   "line": "Jeremiah Fears is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
   },
   {
    "team": "Suggs to be you",
-   "line": "Aaron Wiggins is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
-  },
-  {
-   "team": "Gopher Gold",
-   "line": "Payton Pritchard is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
+   "line": "Cooper Flagg is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
   },
   {
    "team": "theInfamous",
-   "line": "Alex Caruso is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
+   "line": "Khaman Maluach is healthy, has a game tonight, and is on your bench. Explain that to the group chat."
+  },
+  {
+   "team": "Nova Knicks",
+   "line": "OG Anunoby is listed O and still in your starting lineup. That is a zero you chose."
   }
  ],
  "by": "template"
