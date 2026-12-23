@@ -825,56 +825,57 @@
  },
  "rosters": {
   "season": "2026-27",
-  "updated": "2026-12-22T05:05-05:00",
+  "updated": "2026-12-23T05:05-05:00",
   "source": "yahoo-api",
   "teams": {
    "johnj": {
     "team": "theInfamous",
     "team_id": 1,
     "players": [
-     "Stephen Curry",
-     "Ayo Dosunmu",
      "Trae Young",
+     "Ayo Dosunmu",
+     "Darius Acuff Jr.",
      "Anthony Black",
-     "Christian Braun",
+     "Lauri Markkanen",
      "Jayson Tatum",
-     "Jarrett Allen",
      "Khaman Maluach",
      "Alex Sarr",
      "Jusuf Nurkić",
-     "Darius Acuff Jr.",
-     "Keaton Wagler",
-     "Lauri Markkanen",
-     "Day'Ron Sharpe"
+     "Jarrett Allen",
+     "Christian Braun",
+     "Santi Aldama",
+     "Day'Ron Sharpe",
+     "Stephen Curry"
     ],
     "il": [
-     "Day'Ron Sharpe"
+     "Stephen Curry"
     ],
     "status": {
-     "Day'Ron Sharpe": "O"
+     "Day'Ron Sharpe": "Q",
+     "Stephen Curry": "O"
     },
     "slots": {
-     "Stephen Curry": "PG",
+     "Trae Young": "PG",
      "Ayo Dosunmu": "SG",
-     "Trae Young": "G",
+     "Darius Acuff Jr.": "G",
      "Anthony Black": "SF",
-     "Christian Braun": "PF",
+     "Lauri Markkanen": "PF",
      "Jayson Tatum": "F",
-     "Jarrett Allen": "C",
      "Khaman Maluach": "C",
-     "Alex Sarr": "Util",
+     "Alex Sarr": "C",
      "Jusuf Nurkić": "Util",
-     "Darius Acuff Jr.": "BN",
-     "Keaton Wagler": "BN",
-     "Lauri Markkanen": "BN",
-     "Day'Ron Sharpe": "IL"
+     "Jarrett Allen": "Util",
+     "Christian Braun": "BN",
+     "Santi Aldama": "BN",
+     "Day'Ron Sharpe": "BN",
+     "Stephen Curry": "IL"
     }
    },
    "eshanb": {
     "team": "Da Don Da Beard & Da Klaw",
     "team_id": 2,
     "players": [
-     "Coby White",
+     "Nickeil Alexander-Walker",
      "Luka Dončić",
      "Daniss Jenkins",
      "Norman Powell",
@@ -884,9 +885,9 @@
      "Daniel Gafford",
      "Dejounte Murray",
      "James Harden",
+     "Coby White",
      "Yves Missi",
      "Kingston Flemings",
-     "Nickeil Alexander-Walker",
      "Kawhi Leonard"
     ],
     "il": [
@@ -896,7 +897,7 @@
      "Kawhi Leonard": "O"
     },
     "slots": {
-     "Coby White": "PG",
+     "Nickeil Alexander-Walker": "PG",
      "Luka Dončić": "SG",
      "Daniss Jenkins": "G",
      "Norman Powell": "SF",
@@ -906,9 +907,9 @@
      "Daniel Gafford": "C",
      "Dejounte Murray": "Util",
      "James Harden": "Util",
+     "Coby White": "BN",
      "Yves Missi": "BN",
      "Kingston Flemings": "BN",
-     "Nickeil Alexander-Walker": "BN",
      "Kawhi Leonard": "IL"
     }
    },
@@ -916,19 +917,19 @@
     "team": "BrookynDynasty",
     "team_id": 3,
     "players": [
-     "Brayden Burries",
+     "Mikel Brown Jr.",
+     "Pelle Larsson",
      "Davion Mitchell",
      "AJ Dybantsa",
      "Pascal Siakam",
-     "Pelle Larsson",
-     "Nikola Jokić",
-     "Kenrich Williams",
-     "Julius Randle",
-     "Caleb Martin",
-     "Ace Bailey",
-     "Mikel Brown Jr.",
      "Paul George",
+     "Nikola Jokić",
      "Mitchell Robinson",
+     "Julius Randle",
+     "Ace Bailey",
+     "Brayden Burries",
+     "Kenrich Williams",
+     "Caleb Martin",
      "Anthony Edwards",
      "Jimmy Butler III"
     ],
@@ -937,24 +938,23 @@
      "Jimmy Butler III"
     ],
     "status": {
-     "Mikel Brown Jr.": "O",
      "Anthony Edwards": "O",
      "Jimmy Butler III": "O"
     },
     "slots": {
-     "Brayden Burries": "SG",
+     "Mikel Brown Jr.": "PG",
+     "Pelle Larsson": "SG",
      "Davion Mitchell": "G",
      "AJ Dybantsa": "SF",
      "Pascal Siakam": "PF",
-     "Pelle Larsson": "F",
+     "Paul George": "F",
      "Nikola Jokić": "C",
-     "Kenrich Williams": "C",
+     "Mitchell Robinson": "C",
      "Julius Randle": "Util",
-     "Caleb Martin": "Util",
-     "Ace Bailey": "BN",
-     "Mikel Brown Jr.": "BN",
-     "Paul George": "BN",
-     "Mitchell Robinson": "BN",
+     "Ace Bailey": "Util",
+     "Brayden Burries": "BN",
+     "Kenrich Williams": "BN",
+     "Caleb Martin": "BN",
      "Anthony Edwards": "IL",
      "Jimmy Butler III": "IL"
     }
@@ -963,19 +963,19 @@
     "team": "Gopher Gold",
     "team_id": 4,
     "players": [
-     "Bones Hyland",
+     "Payton Pritchard",
      "Devin Vassell",
      "Jaylen Brown",
      "Yaxel Lendeborg",
      "Evan Mobley",
      "Zion Williamson",
-     "Jakob Poeltl",
      "Aday Mara",
+     "Domantas Sabonis",
      "Tyrese Maxey",
      "Matisse Thybulle",
+     "Jakob Poeltl",
      "LeBron James",
-     "Domantas Sabonis",
-     "Payton Pritchard",
+     "Bones Hyland",
      "Chet Holmgren",
      "Franz Wagner"
     ],
@@ -984,26 +984,27 @@
      "Franz Wagner"
     ],
     "status": {
-     "Bones Hyland": "O",
-     "Devin Vassell": "O",
-     "Jakob Poeltl": "Q",
+     "Domantas Sabonis": "Q",
+     "Jakob Poeltl": "O",
+     "LeBron James": "O",
+     "Bones Hyland": "Q",
      "Chet Holmgren": "O",
      "Franz Wagner": "O"
     },
     "slots": {
-     "Bones Hyland": "PG",
+     "Payton Pritchard": "PG",
      "Devin Vassell": "SG",
      "Jaylen Brown": "G",
      "Yaxel Lendeborg": "SF",
      "Evan Mobley": "PF",
      "Zion Williamson": "F",
-     "Jakob Poeltl": "C",
      "Aday Mara": "C",
+     "Domantas Sabonis": "C",
      "Tyrese Maxey": "Util",
      "Matisse Thybulle": "Util",
+     "Jakob Poeltl": "BN",
      "LeBron James": "BN",
-     "Domantas Sabonis": "BN",
-     "Payton Pritchard": "BN",
+     "Bones Hyland": "BN",
      "Chet Holmgren": "IL",
      "Franz Wagner": "IL"
     }
@@ -1016,14 +1017,14 @@
      "Tyler Herro",
      "Duncan Robinson",
      "Zach LaVine",
-     "Scottie Barnes",
+     "Cameron Johnson",
      "Jalen Green",
-     "Jalen Smith",
      "Jalen Duren",
+     "Aaron Gordon",
      "De'Andre Hunter",
      "Ja Morant",
-     "Cameron Johnson",
-     "Aaron Gordon",
+     "Jalen Smith",
+     "Scottie Barnes",
      "Jaren Jackson Jr.",
      "Ty Jerome",
      "Jalen Johnson"
@@ -1033,12 +1034,11 @@
      "Jalen Johnson"
     ],
     "status": {
-     "Darius Garland": "O",
      "Tyler Herro": "O",
-     "Scottie Barnes": "O",
-     "Jalen Smith": "O",
      "Jalen Duren": "O",
-     "Ja Morant": "O",
+     "Ja Morant": "D",
+     "Jalen Smith": "O",
+     "Scottie Barnes": "O",
      "Ty Jerome": "O",
      "Jalen Johnson": "O"
     },
@@ -1047,14 +1047,14 @@
      "Tyler Herro": "SG",
      "Duncan Robinson": "G",
      "Zach LaVine": "SF",
-     "Scottie Barnes": "PF",
+     "Cameron Johnson": "PF",
      "Jalen Green": "F",
-     "Jalen Smith": "C",
      "Jalen Duren": "C",
+     "Aaron Gordon": "C",
      "De'Andre Hunter": "Util",
      "Ja Morant": "Util",
-     "Cameron Johnson": "BN",
-     "Aaron Gordon": "BN",
+     "Jalen Smith": "BN",
+     "Scottie Barnes": "BN",
      "Jaren Jackson Jr.": "BN",
      "Ty Jerome": "IL",
      "Jalen Johnson": "IL"
@@ -1071,22 +1071,22 @@
      "Anthony Davis",
      "Deni Avdija",
      "Onyeka Okongwu",
+     "Derik Queen",
+     "Jaxson Hayes",
      "Cameron Boozer",
      "Kris Murray",
-     "Jaxson Hayes",
-     "Derik Queen",
      "Brice Sensabaugh",
      "Derrick White",
-     "Joel Embiid",
-     "Damian Lillard"
+     "Damian Lillard",
+     "Joel Embiid"
     ],
     "il": [
-     "Joel Embiid",
-     "Damian Lillard"
+     "Damian Lillard",
+     "Joel Embiid"
     ],
     "status": {
-     "Joel Embiid": "O",
-     "Damian Lillard": "O"
+     "Damian Lillard": "O",
+     "Joel Embiid": "O"
     },
     "slots": {
      "Stephon Castle": "PG",
@@ -1096,14 +1096,14 @@
      "Anthony Davis": "PF",
      "Deni Avdija": "F",
      "Onyeka Okongwu": "C",
-     "Cameron Boozer": "C",
-     "Kris Murray": "Util",
+     "Derik Queen": "C",
      "Jaxson Hayes": "Util",
-     "Derik Queen": "BN",
+     "Cameron Boozer": "Util",
+     "Kris Murray": "BN",
      "Brice Sensabaugh": "BN",
      "Derrick White": "BN",
-     "Joel Embiid": "IL",
-     "Damian Lillard": "IL"
+     "Damian Lillard": "IL",
+     "Joel Embiid": "IL"
     }
    },
    "roshan": {
@@ -1112,15 +1112,15 @@
     "players": [
      "Brandin Podziemski",
      "Dyson Daniels",
-     "Amen Thompson",
-     "Ajay Mitchell",
+     "Jamal Shead",
+     "Matas Buzelis",
      "Jonathan Kuminga",
      "Mikal Bridges",
      "Victor Wembanyama",
      "Paul Reed",
      "Cam Spencer",
      "Jared McCain",
-     "Matas Buzelis",
+     "Amen Thompson",
      "OG Anunoby",
      "Ryan Kalkbrenner",
      "Caleb Wilson",
@@ -1131,23 +1131,21 @@
      "Paolo Banchero"
     ],
     "status": {
-     "Ajay Mitchell": "OFS",
-     "Victor Wembanyama": "O",
      "Caleb Wilson": "O",
      "Paolo Banchero": "O"
     },
     "slots": {
      "Brandin Podziemski": "PG",
      "Dyson Daniels": "SG",
-     "Amen Thompson": "G",
-     "Ajay Mitchell": "SF",
+     "Jamal Shead": "G",
+     "Matas Buzelis": "SF",
      "Jonathan Kuminga": "PF",
      "Mikal Bridges": "F",
      "Victor Wembanyama": "C",
      "Paul Reed": "C",
      "Cam Spencer": "Util",
      "Jared McCain": "Util",
-     "Matas Buzelis": "BN",
+     "Amen Thompson": "BN",
      "OG Anunoby": "BN",
      "Ryan Kalkbrenner": "BN",
      "Caleb Wilson": "IL",
@@ -1160,6 +1158,7 @@
     "players": [
      "Andrew Nembhard",
      "Cooper Flagg",
+     "Tre Jones",
      "Dylan Harper",
      "Brandon Miller",
      "Moussa Diabaté",
@@ -1167,7 +1166,6 @@
      "Collin Murray-Boyles",
      "Rudy Gobert",
      "Tristan da Silva",
-     "Tre Jones",
      "Brook Lopez",
      "Kevin Durant",
      "Grayson Allen",
@@ -1179,12 +1177,14 @@
      "Cade Cunningham"
     ],
     "status": {
+     "Moussa Diabaté": "O",
      "Darryn Peterson": "O",
      "Cade Cunningham": "O"
     },
     "slots": {
      "Andrew Nembhard": "PG",
      "Cooper Flagg": "SG",
+     "Tre Jones": "G",
      "Dylan Harper": "SF",
      "Brandon Miller": "PF",
      "Moussa Diabaté": "F",
@@ -1192,7 +1192,6 @@
      "Collin Murray-Boyles": "C",
      "Rudy Gobert": "Util",
      "Tristan da Silva": "Util",
-     "Tre Jones": "BN",
      "Brook Lopez": "BN",
      "Kevin Durant": "BN",
      "Grayson Allen": "BN",
@@ -1206,7 +1205,7 @@
     "players": [
      "LaMelo Ball",
      "RJ Barrett",
-     "Jalen Brunson",
+     "Kevin Huerter",
      "Peyton Watson",
      "Rui Hachimura",
      "Jaden McDaniels",
@@ -1217,20 +1216,22 @@
      "Jeremiah Fears",
      "Toumani Camara",
      "Karl-Anthony Towns",
+     "Jalen Brunson",
      "Kon Knueppel"
     ],
     "il": [
+     "Jalen Brunson",
      "Kon Knueppel"
     ],
     "status": {
-     "Jalen Brunson": "O",
-     "Peyton Watson": "O",
+     "Peyton Watson": "Q",
+     "Jalen Brunson": "Q",
      "Kon Knueppel": "O"
     },
     "slots": {
      "LaMelo Ball": "PG",
      "RJ Barrett": "SG",
-     "Jalen Brunson": "G",
+     "Kevin Huerter": "G",
      "Peyton Watson": "SF",
      "Rui Hachimura": "PF",
      "Jaden McDaniels": "F",
@@ -1241,6 +1242,7 @@
      "Jeremiah Fears": "BN",
      "Toumani Camara": "BN",
      "Karl-Anthony Towns": "BN",
+     "Jalen Brunson": "IL",
      "Kon Knueppel": "IL"
     }
    },
@@ -1249,17 +1251,17 @@
     "team_id": 10,
     "players": [
      "Josh Giddey",
-     "Ryan Rollins",
+     "Keyonte George",
      "Jamal Murray",
      "Michael Porter Jr.",
-     "John Collins",
+     "Bam Adebayo",
      "Desmond Bane",
      "Naz Reid",
      "Isaiah Hartenstein",
+     "John Collins",
+     "Ryan Rollins",
+     "Bennett Stirtz",
      "Julian Champagnie",
-     "Aaron Nesmith",
-     "Bam Adebayo",
-     "Keyonte George",
      "Neemias Queta",
      "Keegan Murray",
      "Trey Murphy III"
@@ -1269,23 +1271,22 @@
      "Trey Murphy III"
     ],
     "status": {
-     "Neemias Queta": "Q",
-     "Keegan Murray": "O",
-     "Trey Murphy III": "O"
+     "Neemias Queta": "P",
+     "Keegan Murray": "O"
     },
     "slots": {
      "Josh Giddey": "PG",
-     "Ryan Rollins": "SG",
+     "Keyonte George": "SG",
      "Jamal Murray": "G",
      "Michael Porter Jr.": "SF",
-     "John Collins": "PF",
+     "Bam Adebayo": "PF",
      "Desmond Bane": "F",
      "Naz Reid": "C",
      "Isaiah Hartenstein": "C",
-     "Julian Champagnie": "Util",
-     "Aaron Nesmith": "Util",
-     "Bam Adebayo": "BN",
-     "Keyonte George": "BN",
+     "John Collins": "Util",
+     "Ryan Rollins": "Util",
+     "Bennett Stirtz": "BN",
+     "Julian Champagnie": "BN",
      "Neemias Queta": "BN",
      "Keegan Murray": "IL",
      "Trey Murphy III": "IL"
@@ -1295,7 +1296,7 @@
     "team": "Zero Fox Given",
     "team_id": 11,
     "players": [
-     "Kyrie Irving",
+     "Donovan Mitchell",
      "Kyshawn George",
      "Jrue Holiday",
      "Zaccharie Risacher",
@@ -1304,10 +1305,10 @@
      "Giannis Antetokounmpo",
      "Draymond Green",
      "Nic Claxton",
-     "Tyrese Haliburton",
-     "Donovan Mitchell",
-     "Brandon Ingram",
      "DeMar DeRozan",
+     "Kyrie Irving",
+     "Tyrese Haliburton",
+     "Brandon Ingram",
      "CJ McCollum",
      "Myles Turner"
     ],
@@ -1316,14 +1317,14 @@
      "Myles Turner"
     ],
     "status": {
+     "Draymond Green": "O",
      "Kyrie Irving": "O",
-     "Draymond Green": "Q",
      "Tyrese Haliburton": "O",
      "CJ McCollum": "O",
      "Myles Turner": "O"
     },
     "slots": {
-     "Kyrie Irving": "PG",
+     "Donovan Mitchell": "PG",
      "Kyshawn George": "SG",
      "Jrue Holiday": "G",
      "Zaccharie Risacher": "SF",
@@ -1332,10 +1333,10 @@
      "Giannis Antetokounmpo": "C",
      "Draymond Green": "C",
      "Nic Claxton": "Util",
-     "Tyrese Haliburton": "Util",
-     "Donovan Mitchell": "BN",
+     "DeMar DeRozan": "Util",
+     "Kyrie Irving": "BN",
+     "Tyrese Haliburton": "BN",
      "Brandon Ingram": "BN",
-     "DeMar DeRozan": "BN",
      "CJ McCollum": "IL",
      "Myles Turner": "IL"
     }
@@ -1344,38 +1345,49 @@
     "team": "Adam Silver Dez Nuts",
     "team_id": 12,
     "players": [
-     "Jalen Suggs",
-     "Cedric Coward",
+     "Shai Gilgeous-Alexander",
+     "Immanuel Quickley",
      "VJ Edgecombe",
-     "Tari Eason",
      "Josh Hart",
      "Alperen Şengün",
+     "Isaiah Stewart",
      "Zach Edey",
      "Ivica Zubac",
+     "Jalen Suggs",
      "Fred VanVleet",
-     "Isaiah Stewart",
-     "Immanuel Quickley",
-     "Shai Gilgeous-Alexander",
+     "Cedric Coward",
+     "Tari Eason",
+     "Morez Johnson Jr.",
+     "De'Aaron Fox",
      "Jabari Smith Jr."
     ],
-    "il": [],
+    "il": [
+     "De'Aaron Fox",
+     "Jabari Smith Jr."
+    ],
     "status": {
-     "Jabari Smith Jr.": "Q"
+     "Ivica Zubac": "Q",
+     "Cedric Coward": "Q",
+     "Tari Eason": "Q",
+     "De'Aaron Fox": "O",
+     "Jabari Smith Jr.": "O"
     },
     "slots": {
-     "Jalen Suggs": "PG",
-     "Cedric Coward": "SG",
+     "Shai Gilgeous-Alexander": "PG",
+     "Immanuel Quickley": "SG",
      "VJ Edgecombe": "G",
-     "Tari Eason": "SF",
-     "Josh Hart": "PF",
-     "Alperen Şengün": "F",
+     "Josh Hart": "SF",
+     "Alperen Şengün": "PF",
+     "Isaiah Stewart": "F",
      "Zach Edey": "C",
      "Ivica Zubac": "C",
+     "Jalen Suggs": "Util",
      "Fred VanVleet": "Util",
-     "Isaiah Stewart": "Util",
-     "Immanuel Quickley": "BN",
-     "Shai Gilgeous-Alexander": "BN",
-     "Jabari Smith Jr.": "BN"
+     "Cedric Coward": "BN",
+     "Tari Eason": "BN",
+     "Morez Johnson Jr.": "BN",
+     "De'Aaron Fox": "IL",
+     "Jabari Smith Jr.": "IL"
     }
    }
   }
