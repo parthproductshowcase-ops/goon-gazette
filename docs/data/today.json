@@ -2,11 +2,11 @@
  "date": "2026-12-23",
  "week": 9,
  "sample": false,
- "generated_at": "2026-12-24T01:05-05:00",
- "as_of": "1:05am",
+ "generated_at": "2026-12-24T01:35-05:00",
+ "as_of": "1:35am",
  "update": 15,
  "updates": 15,
- "final": false,
+ "final": true,
  "cats": [
   {
    "id": "5",
@@ -131,13 +131,13 @@
    "b": "478.l.39751.t.12",
    "score": [
     1,
-    8,
-    2
+    7,
+    3
    ],
    "cats": [
     {
      "cat": "5",
-     "a": 0.447,
+     "a": 0.443,
      "b": 0.451,
      "lead": "b",
      "swing": true
@@ -158,7 +158,7 @@
     },
     {
      "cat": "11",
-     "a": 0.31,
+     "a": 0.301,
      "b": 0.384,
      "lead": "b",
      "swing": false
@@ -172,10 +172,11 @@
     },
     {
      "cat": "13",
-     "a": 31.0,
+     "a": 32.0,
      "b": 32.0,
-     "lead": "b",
-     "swing": true
+     "lead": "tie",
+     "swing": true,
+     "flip": "b"
     },
     {
      "cat": "14",
@@ -691,7 +692,17 @@
    ]
   }
  ],
- "flips": [],
+ "flips": [
+  {
+   "a": "478.l.39751.t.4",
+   "b": "478.l.39751.t.12",
+   "cat": "13",
+   "was": "b",
+   "now": "tie",
+   "a_val": 32.0,
+   "b_val": 32.0
+  }
+ ],
  "games": [
   {
    "teams": [
@@ -896,12 +907,12 @@
    ],
    "score": [
     109,
-    113
+    114
    ],
-   "state": "in",
-   "clock": "6.5",
+   "state": "post",
+   "clock": "12:00",
    "period": 4,
-   "detail": "6.5 - 4th"
+   "detail": "Final"
   }
  ],
  "lines": [
@@ -911,7 +922,7 @@
    "slot": "G",
    "nba": "DEN",
    "benched": false,
-   "value": 10.26,
+   "value": 10.25,
    "z": {
     "5": 2.59,
     "8": 1.63,
@@ -963,7 +974,7 @@
     "8": 0.47,
     "10": -0.41,
     "12": 0.41,
-    "13": 2.78,
+    "13": 2.77,
     "14": 3.26,
     "16": -0.58,
     "17": 0.96,
@@ -1193,7 +1204,7 @@
     "8": 1.4,
     "10": -0.41,
     "12": -0.08,
-    "13": 2.78,
+    "13": 2.77,
     "14": -0.4,
     "16": 0.81,
     "17": 2.84,
@@ -1574,7 +1585,7 @@
   },
   {
    "team": "478.l.39751.t.6",
-   "value": 0.5,
+   "value": 0.6,
    "played": 10,
    "with_game": 10,
    "bench_value": -6.7,
@@ -1664,7 +1675,7 @@
    "rank": 12
   }
  ],
- "headline": "Tonight, So Far",
+ "headline": "Tonight, Final",
  "notes": [
   "Jamal Murray has the line of the night so far for White Mambas: 39 PTS, 7 AST, 8 3PTM, 12-16 FG.",
   "Brook Lopez is putting up 18 PTS, 5 3PTM, 6-8 FG on Suggs to be you's bench. Someone check on that manager.",
@@ -1755,12 +1766,12 @@
     "19": 54.0
    },
    "478.l.39751.t.4": {
-    "5": 0.447,
+    "5": 0.443,
     "8": 0.706,
     "10": 22.0,
-    "11": 0.31,
+    "11": 0.301,
     "12": 266.0,
-    "13": 31.0,
+    "13": 32.0,
     "14": 71.0,
     "16": 69.0,
     "17": 20.0,
@@ -1848,7 +1859,174 @@
    "478.l.39751.t.9": "478.l.39751.t.8"
   }
  },
- "race": null,
+ "race": {
+  "rows": [
+   {
+    "team": "478.l.39751.t.7",
+    "rank": 1,
+    "w": 52,
+    "l": 35,
+    "t": 1,
+    "back": 0.0,
+    "vs_line": -6.0,
+    "playoff_odds": 0.923,
+    "top_seed_odds": 0.235,
+    "proj_w": 111,
+    "odds_move": 0.024
+   },
+   {
+    "team": "478.l.39751.t.6",
+    "rank": 2,
+    "w": 51,
+    "l": 35,
+    "t": 2,
+    "back": 0.5,
+    "vs_line": -5.5,
+    "playoff_odds": 0.922,
+    "top_seed_odds": 0.239,
+    "proj_w": 110,
+    "odds_move": 0.045
+   },
+   {
+    "team": "478.l.39751.t.1",
+    "rank": 3,
+    "w": 51,
+    "l": 37,
+    "t": 0,
+    "back": 1.5,
+    "vs_line": -4.5,
+    "playoff_odds": 0.916,
+    "top_seed_odds": 0.213,
+    "proj_w": 111,
+    "odds_move": 0.012
+   },
+   {
+    "team": "478.l.39751.t.10",
+    "rank": 4,
+    "w": 47,
+    "l": 40,
+    "t": 1,
+    "back": 5.0,
+    "vs_line": -1.0,
+    "playoff_odds": 0.848,
+    "top_seed_odds": 0.126,
+    "proj_w": 109,
+    "odds_move": -0.001
+   },
+   {
+    "team": "478.l.39751.t.4",
+    "rank": 5,
+    "w": 46,
+    "l": 40,
+    "t": 2,
+    "back": 5.5,
+    "vs_line": -0.5,
+    "playoff_odds": 0.558,
+    "top_seed_odds": 0.029,
+    "proj_w": 104,
+    "odds_move": -0.077
+   },
+   {
+    "team": "478.l.39751.t.9",
+    "rank": 6,
+    "w": 46,
+    "l": 41,
+    "t": 1,
+    "back": 6.0,
+    "vs_line": 0.0,
+    "playoff_odds": 0.826,
+    "top_seed_odds": 0.098,
+    "proj_w": 108,
+    "odds_move": -0.037
+   },
+   {
+    "team": "478.l.39751.t.3",
+    "rank": 7,
+    "w": 46,
+    "l": 42,
+    "t": 0,
+    "back": 6.5,
+    "vs_line": 0.5,
+    "playoff_odds": 0.227,
+    "top_seed_odds": 0.002,
+    "proj_w": 101,
+    "odds_move": -0.011
+   },
+   {
+    "team": "478.l.39751.t.12",
+    "rank": 8,
+    "w": 44,
+    "l": 43,
+    "t": 1,
+    "back": 8.0,
+    "vs_line": 2.0,
+    "playoff_odds": 0.722,
+    "top_seed_odds": 0.057,
+    "proj_w": 106,
+    "odds_move": 0.056
+   },
+   {
+    "team": "478.l.39751.t.2",
+    "rank": 9,
+    "w": 44,
+    "l": 44,
+    "t": 0,
+    "back": 8.5,
+    "vs_line": 2.5,
+    "playoff_odds": 0.037,
+    "top_seed_odds": 0.0,
+    "proj_w": 95,
+    "odds_move": -0.013
+   },
+   {
+    "team": "478.l.39751.t.8",
+    "rank": 10,
+    "w": 42,
+    "l": 45,
+    "t": 1,
+    "back": 10.0,
+    "vs_line": 4.0,
+    "playoff_odds": 0.019,
+    "top_seed_odds": 0.001,
+    "proj_w": 93,
+    "odds_move": 0.002
+   },
+   {
+    "team": "478.l.39751.t.5",
+    "rank": 11,
+    "w": 26,
+    "l": 58,
+    "t": 4,
+    "back": 24.5,
+    "vs_line": 18.5,
+    "playoff_odds": 0.0,
+    "top_seed_odds": 0.0,
+    "proj_w": 67,
+    "odds_move": 0.0
+   },
+   {
+    "team": "478.l.39751.t.11",
+    "rank": 12,
+    "w": 26,
+    "l": 61,
+    "t": 1,
+    "back": 26.0,
+    "vs_line": 20.0,
+    "playoff_odds": 0.0,
+    "top_seed_odds": 0.0,
+    "proj_w": 67,
+    "odds_move": 0.0
+   }
+  ],
+  "playoff_teams": 6,
+  "weeks_left": 10,
+  "reg_end": 18,
+  "sims": 2000,
+  "week": 9,
+  "coarse": false,
+  "through": "2026-12-23",
+  "after": "final"
+ },
  "players_current": {
   "week": 9,
   "start": "2026-12-21",
@@ -1860,7 +2038,7 @@
     "name": "Cooper Flagg",
     "team": "478.l.39751.t.8",
     "games": 2,
-    "value": 10.61,
+    "value": 10.6,
     "line": {
      "5": [
       0.514,
@@ -1892,7 +2070,7 @@
     "name": "Collin Murray-Boyles",
     "team": "478.l.39751.t.8",
     "games": 2,
-    "value": 8.55,
+    "value": 8.53,
     "line": {
      "5": [
       0.571,
@@ -1924,7 +2102,7 @@
     "name": "Kel'el Ware",
     "team": "478.l.39751.t.9",
     "games": 2,
-    "value": 7.75,
+    "value": 7.73,
     "line": {
      "5": [
       0.591,
@@ -1988,7 +2166,7 @@
     "name": "Jamal Murray",
     "team": "478.l.39751.t.10",
     "games": 2,
-    "value": 7.19,
+    "value": 7.18,
     "line": {
      "5": [
       0.6,
@@ -2020,7 +2198,7 @@
     "name": "Desmond Bane",
     "team": "478.l.39751.t.10",
     "games": 2,
-    "value": 6.98,
+    "value": 6.97,
     "line": {
      "5": [
       0.567,
@@ -2052,7 +2230,7 @@
     "name": "Nikola Joki\u0107",
     "team": "478.l.39751.t.3",
     "games": 2,
-    "value": 6.92,
+    "value": 6.91,
     "line": {
      "5": [
       0.55,
@@ -2084,7 +2262,7 @@
     "name": "Aday Mara",
     "team": "478.l.39751.t.4",
     "games": 2,
-    "value": 6.83,
+    "value": 6.8,
     "line": {
      "5": [
       0.792,
@@ -2143,7 +2321,7 @@
     "name": "Giannis Antetokounmpo",
     "team": "478.l.39751.t.11",
     "games": 2,
-    "value": 6.37,
+    "value": 6.36,
     "line": {
      "5": [
       0.543,
@@ -2302,7 +2480,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 2.46,
+    "value": 2.47,
     "line": {
      "5": [
       0.409,
@@ -2347,7 +2525,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 1.97,
+    "value": 1.98,
     "line": {
      "5": [
       0.444,
@@ -2614,45 +2792,6 @@
     ]
    },
    {
-    "team": "478.l.39751.t.12",
-    "opp": "478.l.39751.t.4",
-    "score": [
-     7,
-     1,
-     3
-    ],
-    "without": [
-     6,
-     4,
-     1
-    ],
-    "carried": false,
-    "net": 1,
-    "swung": [
-     "5",
-     "13",
-     "18"
-    ],
-    "pickups": [
-     {
-      "name": "Isaiah Stewart",
-      "games": 2,
-      "desc": "2 games: 21 PTS, 2 OREB, 8 DREB, 1 3PTM, 5 BLK, 9-15 FG",
-      "added": "2026-12-20",
-      "dropped": "Luguentz Dort",
-      "dropped_desc": "1 game: 27 PTS, 1 OREB, 8 DREB, 4 AST, 4 3PTM, 1 ST"
-     },
-     {
-      "name": "Morez Johnson Jr.",
-      "games": 1,
-      "desc": "1 game: 16 PTS, 5 OREB, 8 DREB, 2 AST, 1 BLK, 7-10 FG",
-      "added": "2026-12-22",
-      "dropped": null,
-      "dropped_desc": null
-     }
-    ]
-   },
-   {
     "team": "478.l.39751.t.9",
     "opp": "478.l.39751.t.8",
     "score": [
@@ -2713,6 +2852,45 @@
       "added": "2026-12-21",
       "dropped": "Isaiah Jackson",
       "dropped_desc": "0 games"
+     }
+    ]
+   },
+   {
+    "team": "478.l.39751.t.12",
+    "opp": "478.l.39751.t.4",
+    "score": [
+     6,
+     1,
+     4
+    ],
+    "without": [
+     6,
+     4,
+     1
+    ],
+    "carried": false,
+    "net": 0,
+    "swung": [
+     "5",
+     "13",
+     "18"
+    ],
+    "pickups": [
+     {
+      "name": "Isaiah Stewart",
+      "games": 2,
+      "desc": "2 games: 21 PTS, 2 OREB, 8 DREB, 1 3PTM, 5 BLK, 9-15 FG",
+      "added": "2026-12-20",
+      "dropped": "Luguentz Dort",
+      "dropped_desc": "1 game: 27 PTS, 1 OREB, 8 DREB, 4 AST, 4 3PTM, 1 ST"
+     },
+     {
+      "name": "Morez Johnson Jr.",
+      "games": 1,
+      "desc": "1 game: 16 PTS, 5 OREB, 8 DREB, 2 AST, 1 BLK, 7-10 FG",
+      "added": "2026-12-22",
+      "dropped": null,
+      "dropped_desc": null
      }
     ]
    },
