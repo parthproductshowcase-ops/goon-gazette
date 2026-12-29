@@ -2,9 +2,9 @@
  "date": "2026-12-28",
  "week": 10,
  "sample": false,
- "generated_at": "2026-12-28T23:29-05:00",
- "as_of": "11:29pm",
- "update": 11,
+ "generated_at": "2026-12-28T23:35-05:00",
+ "as_of": "11:35pm",
+ "update": 12,
  "updates": 15,
  "final": false,
  "cats": [
@@ -137,7 +137,7 @@
    "cats": [
     {
      "cat": "5",
-     "a": 0.404,
+     "a": 0.396,
      "b": 0.51,
      "lead": "b",
      "swing": false
@@ -175,12 +175,11 @@
      "a": 5.0,
      "b": 4.0,
      "lead": "a",
-     "swing": true,
-     "flip": "b"
+     "swing": true
     },
     {
      "cat": "14",
-     "a": 20.0,
+     "a": 21.0,
      "b": 15.0,
      "lead": "a",
      "swing": false
@@ -216,8 +215,8 @@
    ],
    "swings": 4,
    "prev_score": [
-    4,
-    7,
+    5,
+    6,
     0
    ]
   },
@@ -282,7 +281,7 @@
     {
      "cat": "16",
      "a": 2.0,
-     "b": 11.0,
+     "b": 12.0,
      "lead": "b",
      "swing": false
     },
@@ -399,15 +398,14 @@
      "a": 3.0,
      "b": 3.0,
      "lead": "tie",
-     "swing": true,
-     "flip": "a"
+     "swing": true
     }
    ],
    "swings": 4,
    "prev_score": [
-    7,
+    6,
     3,
-    1
+    2
    ]
   },
   {
@@ -421,7 +419,7 @@
    "cats": [
     {
      "cat": "5",
-     "a": 0.463,
+     "a": 0.455,
      "b": 0.5,
      "lead": "b",
      "swing": false
@@ -445,12 +443,11 @@
      "a": 0.438,
      "b": 0.429,
      "lead": "a",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     },
     {
      "cat": "12",
-     "a": 49.0,
+     "a": 51.0,
      "b": 15.0,
      "lead": "a",
      "swing": false
@@ -492,7 +489,7 @@
     },
     {
      "cat": "19",
-     "a": 4.0,
+     "a": 5.0,
      "b": 1.0,
      "lead": "b",
      "swing": false
@@ -500,9 +497,9 @@
    ],
    "swings": 2,
    "prev_score": [
-    7,
+    8,
     2,
-    2
+    1
    ]
   },
   {
@@ -517,14 +514,14 @@
     {
      "cat": "5",
      "a": 0.567,
-     "b": 0.444,
+     "b": 0.456,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "8",
      "a": 0.722,
-     "b": 0.579,
+     "b": 0.619,
      "lead": "a",
      "swing": false
     },
@@ -538,14 +535,14 @@
     {
      "cat": "11",
      "a": 0.407,
-     "b": 0.154,
+     "b": 0.143,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "12",
      "a": 100.0,
-     "b": 61.0,
+     "b": 67.0,
      "lead": "a",
      "swing": false
     },
@@ -558,8 +555,8 @@
     },
     {
      "cat": "14",
-     "a": 16.0,
-     "b": 11.0,
+     "a": 17.0,
+     "b": 12.0,
      "lead": "a",
      "swing": false
     },
@@ -589,15 +586,14 @@
      "a": 15.0,
      "b": 16.0,
      "lead": "a",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     }
    ],
    "swings": 2,
    "prev_score": [
-    8,
+    9,
     2,
-    1
+    0
    ]
   },
   {
@@ -647,7 +643,7 @@
     {
      "cat": "13",
      "a": 5.0,
-     "b": 8.0,
+     "b": 9.0,
      "lead": "b",
      "swing": false
     },
@@ -695,44 +691,7 @@
    ]
   }
  ],
- "flips": [
-  {
-   "a": "478.l.39751.t.1",
-   "b": "478.l.39751.t.6",
-   "cat": "13",
-   "was": "b",
-   "now": "a",
-   "a_val": 5.0,
-   "b_val": 4.0
-  },
-  {
-   "a": "478.l.39751.t.11",
-   "b": "478.l.39751.t.12",
-   "cat": "19",
-   "was": "a",
-   "now": "tie",
-   "a_val": 3.0,
-   "b_val": 3.0
-  },
-  {
-   "a": "478.l.39751.t.3",
-   "b": "478.l.39751.t.7",
-   "cat": "11",
-   "was": "tie",
-   "now": "a",
-   "a_val": 0.438,
-   "b_val": 0.429
-  },
-  {
-   "a": "478.l.39751.t.4",
-   "b": "478.l.39751.t.9",
-   "cat": "19",
-   "was": "tie",
-   "now": "a",
-   "a_val": 15.0,
-   "b_val": 16.0
-  }
- ],
+ "flips": [],
  "games": [
   {
    "teams": [
@@ -758,7 +717,7 @@
     134
    ],
    "state": "post",
-   "clock": "0.0",
+   "clock": "12:00",
    "period": 4,
    "detail": "Final"
   },
@@ -782,13 +741,13 @@
     "DEN"
    ],
    "score": [
-    49,
-    31
+    55,
+    34
    ],
    "state": "in",
-   "clock": "6:10",
+   "clock": "4:08",
    "period": 2,
-   "detail": "6:10 - 2nd"
+   "detail": "4:08 - 2nd"
   }
  ],
  "lines": [
@@ -839,7 +798,7 @@
    "slot": "G",
    "nba": "BOS",
    "benched": false,
-   "value": 4.56,
+   "value": 4.55,
    "z": {
     "5": 1.45,
     "8": 0.23,
@@ -1063,7 +1022,7 @@
     "5": 0.11,
     "8": -0.0,
     "10": -0.99,
-    "12": -1.09,
+    "12": -1.1,
     "13": 1.56,
     "14": 1.86,
     "16": -0.22,
@@ -1104,7 +1063,7 @@
     "5": 0.49,
     "8": -1.23,
     "10": -0.99,
-    "12": -0.16,
+    "12": -0.17,
     "13": 2.17,
     "14": 1.49,
     "16": -0.57,
@@ -1145,14 +1104,14 @@
    "slot": "C",
    "nba": "BOS",
    "benched": false,
-   "value": 2.09,
+   "value": 2.08,
    "z": {
     "5": 1.61,
     "8": 0.46,
     "10": -0.99,
     "12": 0.07,
     "13": 1.56,
-    "14": -0.39,
+    "14": -0.4,
     "16": -0.92,
     "17": -0.92,
     "18": 0.38,
@@ -1193,7 +1152,7 @@
    "value": 1.49,
    "z": {
     "5": -1.1,
-    "8": 1.01,
+    "8": 1.0,
     "10": 0.23,
     "12": 1.0,
     "13": -0.26,
@@ -1272,7 +1231,7 @@
   },
   {
    "team": "478.l.39751.t.8",
-   "value": 0.2,
+   "value": 0.8,
    "played": 2,
    "with_game": 2,
    "bench_value": 0,
@@ -1284,7 +1243,7 @@
   },
   {
    "team": "478.l.39751.t.10",
-   "value": -1.5,
+   "value": -1.2,
    "played": 4,
    "with_game": 4,
    "bench_value": 0,
@@ -1309,7 +1268,7 @@
   },
   {
    "team": "478.l.39751.t.4",
-   "value": -2.9,
+   "value": -2.5,
    "played": 6,
    "with_game": 6,
    "bench_value": 0,
@@ -1335,7 +1294,7 @@
   },
   {
    "team": "478.l.39751.t.3",
-   "value": -9.0,
+   "value": -9.7,
    "played": 5,
    "with_game": 5,
    "bench_value": 0,
@@ -1361,7 +1320,7 @@
   },
   {
    "team": "478.l.39751.t.1",
-   "value": -18.9,
+   "value": -18.8,
    "played": 6,
    "with_game": 6,
    "bench_value": 0,
@@ -1374,25 +1333,25 @@
   },
   {
    "team": "478.l.39751.t.9",
-   "value": -27.8,
+   "value": -25.9,
    "played": 6,
    "with_game": 6,
    "bench_value": 0,
    "top": [
     "Jaden McDaniels",
     "Jeremiah Fears",
-    "Gui Santos"
+    "LaMelo Ball"
    ],
    "rank": 12
   }
  ],
- "headline": "Gopher Gold Bullying Thug Life Tonight",
+ "headline": "LeParth James Pickups Are Doing the Heavy Lifting",
  "notes": [
-  "Gopher Gold took Turnovers from Thug Life in the last update and now leads 9-2, with Pritchard, Poeltl and Mobley all cooking.",
-  "Devin Booker dropped 32 points on 12-19 shooting for LeParth James, and theInfamous still stole Offensive Rebounds back while Christian Braun posted four points.",
-  "Payton Pritchard has 28 points and seven threes for Gopher Gold, the best line of the night, and it's not close.",
-  "BrookynDynasty grabbed 3-point percentage from Nova Knicks while Paul George went 20, 8 and 6, and Jokic's 3-9 night barely mattered.",
-  "MONSTARS sit at 1-9 against White Mambas, and Cameron Johnson's 0-for-5 is the most honest summary of that matchup."
+  "No lead has flipped since the last update, so every team that is losing right now is losing on its own merits.",
+  "Payton Pritchard has 28 points and seven threes for Gopher Gold, who lead Thug Life 9-2 and are mailing it in.",
+  "Thug Life sits dead last tonight with six players on the board and nothing to show, while Julian Strawther is 0-for-2.",
+  "theInfamous has six players with a stat line tonight and still ranks 11th, with Christian Braun at 4 points on 2-5 shooting.",
+  "Nikola Joki\u0107 is 4-for-12 for 10 points, and BrookynDynasty is only up 8-2 because Paul George showed up with four threes."
  ],
  "gauntlet": {
   "week": 10,
@@ -1400,13 +1359,13 @@
   "through": "2026-12-28",
   "lines": {
    "478.l.39751.t.1": {
-    "5": 0.404,
+    "5": 0.396,
     "8": 0.733,
     "10": 5.0,
     "11": 0.278,
     "12": 54.0,
     "13": 5.0,
-    "14": 20.0,
+    "14": 21.0,
     "16": 16.0,
     "17": 4.0,
     "18": 2.0,
@@ -1444,7 +1403,7 @@
     "10": 0.0,
     "11": 0.0,
     "12": 17.0,
-    "13": 8.0,
+    "13": 9.0,
     "14": 13.0,
     "16": 5.0,
     "17": 3.0,
@@ -1452,17 +1411,17 @@
     "19": 2.0
    },
    "478.l.39751.t.3": {
-    "5": 0.463,
+    "5": 0.455,
     "8": 0.333,
     "10": 7.0,
     "11": 0.438,
-    "12": 49.0,
+    "12": 51.0,
     "13": 10.0,
     "14": 13.0,
     "16": 11.0,
     "17": 8.0,
     "18": 1.0,
-    "19": 4.0
+    "19": 5.0
    },
    "478.l.39751.t.7": {
     "5": 0.5,
@@ -1484,20 +1443,20 @@
     "11": 0.407,
     "12": 100.0,
     "13": 12.0,
-    "14": 16.0,
+    "14": 17.0,
     "16": 21.0,
     "17": 5.0,
     "18": 1.0,
     "19": 15.0
    },
    "478.l.39751.t.9": {
-    "5": 0.444,
-    "8": 0.579,
+    "5": 0.456,
+    "8": 0.619,
     "10": 2.0,
-    "11": 0.154,
-    "12": 61.0,
+    "11": 0.143,
+    "12": 67.0,
     "13": 3.0,
-    "14": 11.0,
+    "14": 12.0,
     "16": 25.0,
     "17": 2.0,
     "18": 3.0,
@@ -1524,7 +1483,7 @@
     "12": 51.0,
     "13": 6.0,
     "14": 8.0,
-    "16": 11.0,
+    "16": 12.0,
     "17": 2.0,
     "18": 2.0,
     "19": 3.0
@@ -1583,7 +1542,7 @@
     "name": "Paul George",
     "team": "478.l.39751.t.3",
     "games": 1,
-    "value": 10.51,
+    "value": 10.52,
     "line": {
      "5": [
       0.5,
@@ -1610,7 +1569,7 @@
     "name": "Jakob Poeltl",
     "team": "478.l.39751.t.4",
     "games": 1,
-    "value": 6.67,
+    "value": 6.54,
     "line": {
      "5": [
       0.909,
@@ -1637,7 +1596,7 @@
     "name": "Payton Pritchard",
     "team": "478.l.39751.t.4",
     "games": 1,
-    "value": 6.27,
+    "value": 6.19,
     "line": {
      "5": [
       0.625,
@@ -1669,7 +1628,7 @@
     "name": "Devin Booker",
     "team": "478.l.39751.t.6",
     "games": 1,
-    "value": 5.55,
+    "value": 5.46,
     "line": {
      "5": [
       0.632,
@@ -1701,7 +1660,7 @@
     "name": "Charles Bassey",
     "team": "478.l.39751.t.2",
     "games": 1,
-    "value": 5.49,
+    "value": 5.45,
     "line": {
      "5": [
       0.5,
@@ -1728,7 +1687,7 @@
     "name": "Evan Mobley",
     "team": "478.l.39751.t.4",
     "games": 1,
-    "value": 5.09,
+    "value": 4.98,
     "line": {
      "5": [
       0.5,
@@ -1750,9 +1709,9 @@
      "19": 0
     },
     "best": [
+     "19",
      "13",
-     "12",
-     "19"
+     "12"
     ]
    },
    {
@@ -1760,7 +1719,7 @@
     "name": "James Harden",
     "team": "478.l.39751.t.2",
     "games": 1,
-    "value": 4.66,
+    "value": 4.6,
     "line": {
      "5": [
       0.429,
@@ -1792,7 +1751,7 @@
     "name": "Dejounte Murray",
     "team": "478.l.39751.t.2",
     "games": 1,
-    "value": 4.45,
+    "value": 4.39,
     "line": {
      "5": [
       0.556,
@@ -1819,7 +1778,7 @@
     "name": "Neemias Queta",
     "team": "478.l.39751.t.10",
     "games": 1,
-    "value": 4.37,
+    "value": 4.25,
     "line": {
      "5": [
       0.778,
@@ -1851,7 +1810,7 @@
     "name": "Collin Murray-Boyles",
     "team": "478.l.39751.t.8",
     "games": 1,
-    "value": 4.0,
+    "value": 3.93,
     "line": {
      "5": [
       0.545,
@@ -1873,8 +1832,8 @@
      "19": 1.0
     },
     "best": [
-     "13",
      "14",
+     "13",
      "17"
     ]
    }
@@ -1908,7 +1867,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 0.64,
+    "value": 0.58,
     "line": {
      "5": [
       0.545,
@@ -1957,7 +1916,7 @@
     ],
     "flipped": false,
     "decided": false,
-    "value": 5.49,
+    "value": 5.45,
     "line": {
      "5": [
       0.5,
@@ -2001,7 +1960,7 @@
     ],
     "flipped": false,
     "decided": false,
-    "value": -1.57,
+    "value": -1.63,
     "line": {
      "5": [
       0.5,
@@ -2150,7 +2109,7 @@
      {
       "name": "Kris Dunn",
       "games": 1,
-      "desc": "1 game: 3 PTS, 1 OREB, 1 AST, 1 3PTM, 1 ST, 1-2 FG",
+      "desc": "1 game: 3 PTS, 1 OREB, 1 DREB, 1 AST, 1 3PTM, 1 ST",
       "added": "2026-12-24",
       "dropped": "Matisse Thybulle",
       "dropped_desc": "0 games"
@@ -2395,36 +2354,36 @@
   ]
  },
  "week_copy": {
-  "headline": "Saddiq Bey Is Dragging LeParth James Ahead",
-  "subhead": "One waiver pickup flipped a dead-even matchup, and theInfamous is paying for it right now.",
+  "headline": "Saddiq Bey Is Flipping LeParth's Matchup",
+  "subhead": "LeParth James leads theInfamous 6-5 because two waiver pickups are outscoring the players they replaced.",
   "zingers": [
    {
     "team": "LeParth James",
-    "line": "Saddiq Bey and Derrick Jones Jr. turn a 3-6 loss into a 5-5 tie, so the waiver wire is doing the managing."
+    "line": "Saddiq Bey's 16 points and Derrick Jones Jr.'s 3 flipped a 3-6 loss into a 6-5 lead; Brice Sensabaugh and Kris Murray have played zero games since."
    },
    {
     "team": "theInfamous",
-    "line": "theInfamous leads on offensive rebounds, but trails 6-5 right now while Saddiq Bey's 16 points are beating the guys he should have grabbed."
+    "line": "theInfamous is losing 6-5 and Christian Braun's 4 points on 2-5 shooting tonight did nothing to stop it."
    },
    {
     "team": "Gopher Gold",
-    "line": "Gopher Gold leads 9-2, has Pritchard, Poeltl and Mobley all cooking, and still has 42 starts left, so Thug Life is sleepwalking."
+    "line": "Gopher Gold leads Thug Life 9-2 with Pritchard, Poeltl and Mobley all producing, and Thug Life has no answer."
    },
    {
-    "team": "BrookynDynasty",
-    "line": "Mitchell Robinson's five offensive boards and the other three pickups pad a 7-2 lead, and Nikola Jokic's 3-9 night barely dents it."
+    "team": "Thug Life",
+    "line": "Thug Life trails 9-2, ranks last tonight, and Julian Strawther, whom they dropped, is already 0-for-2 for someone else."
    },
    {
     "team": "White Mambas",
-    "line": "White Mambas lead MONSTARS 9-1 with 42 starts left to MONSTARS' 34, which is a seven-category cushion and a hostage situation."
+    "line": "White Mambas lead MONSTARS 9-1 while Cameron Johnson's 0-for-5 night keeps MONSTARS buried."
    },
    {
-    "team": "Zero Fox Given",
-    "line": "Zero Fox Given leads 6-3 but has 30 starts left to Adam Silver Dez Nuts' 42, so the lead is borrowed."
+    "team": "MONSTARS \u2604\ufe0f",
+    "line": "MONSTARS trails 9-1 and has 34 starts left to White Mambas' 42, so the comeback math is as grim as the scoreboard."
    },
    {
-    "team": "Da Don Da Beard & Da Klaw",
-    "line": "Da Don Da Beard & Da Klaw lead 8-3, but Suggs to be you has two more starts left, so Dejounte Murray can't coast."
+    "team": "Adam Silver Dez Nuts",
+    "line": "Adam Silver Dez Nuts trails 6-3 but has 42 starts left to Zero Fox Given's 30, which makes this a real comeback spot."
    }
   ]
  },
