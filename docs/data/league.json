@@ -1791,28 +1791,733 @@
     "adds": 5
    },
    "trash": {
-    "player": "Derrick Jones Jr.",
-    "dropped_by": "478.l.39751.t.1",
-    "now": "478.l.39751.t.6",
-    "value": -2.1,
-    "games": 1,
+    "player": "Peyton Watson",
+    "dropped_by": "478.l.39751.t.9",
+    "now": "478.l.39751.t.10",
+    "value": -1.09,
+    "games": 2,
     "line": {
      "5": [
-      0.375,
-      3,
-      8
+      0.615,
+      8,
+      13
      ],
-     "10": 1.0,
-     "12": 7.0,
+     "10": 4.0,
+     "12": 20.0,
      "13": 1.0,
-     "14": 3.0,
-     "16": 0,
-     "17": 2.0,
-     "18": 0,
-     "19": 0
+     "14": 7.0,
+     "16": 2.0,
+     "17": 1.0,
+     "18": 1.0,
+     "19": 1.0
     }
    },
    "splash": null
+  },
+  "current": {
+   "week": 10,
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "days": 1,
+   "top_players": [
+    {
+     "pk": "478.p.4725",
+     "name": "Paul George",
+     "team": "478.l.39751.t.3",
+     "games": 1,
+     "value": 8.58,
+     "line": {
+      "5": [
+       0.5,
+       8,
+       16
+      ],
+      "10": 4.0,
+      "12": 20.0,
+      "13": 0,
+      "14": 8.0,
+      "16": 6.0,
+      "17": 5.0,
+      "18": 1.0,
+      "19": 2.0
+     },
+     "best": [
+      "17",
+      "14",
+      "10"
+     ]
+    },
+    {
+     "pk": "478.p.5197",
+     "name": "Rudy Gobert",
+     "team": "478.l.39751.t.8",
+     "games": 1,
+     "value": 6.54,
+     "line": {
+      "5": [
+       0.714,
+       5,
+       7
+      ],
+      "8": [
+       0.636,
+       7,
+       11
+      ],
+      "10": 0,
+      "12": 17.0,
+      "13": 6.0,
+      "14": 14.0,
+      "16": 6.0,
+      "17": 1.0,
+      "18": 0,
+      "19": 2.0
+     },
+     "best": [
+      "14",
+      "13",
+      "5"
+     ]
+    },
+    {
+     "pk": "478.p.6418",
+     "name": "Payton Pritchard",
+     "team": "478.l.39751.t.4",
+     "games": 1,
+     "value": 5.18,
+     "line": {
+      "5": [
+       0.625,
+       10,
+       16
+      ],
+      "8": [
+       1.0,
+       1,
+       1
+      ],
+      "10": 7.0,
+      "12": 28.0,
+      "13": 1.0,
+      "14": 2.0,
+      "16": 5.0,
+      "17": 1.0,
+      "18": 0,
+      "19": 3.0
+     },
+     "best": [
+      "10",
+      "12",
+      "5"
+     ]
+    },
+    {
+     "pk": "478.p.5638",
+     "name": "Jamal Murray",
+     "team": "478.l.39751.t.10",
+     "games": 1,
+     "value": 4.93,
+     "line": {
+      "5": [
+       0.333,
+       7,
+       21
+      ],
+      "8": [
+       1.0,
+       4,
+       4
+      ],
+      "10": 1.0,
+      "12": 19.0,
+      "13": 1.0,
+      "14": 3.0,
+      "16": 9.0,
+      "17": 2.0,
+      "18": 2.0,
+      "19": 1.0
+     },
+     "best": [
+      "16",
+      "18",
+      "8"
+     ]
+    },
+    {
+     "pk": "478.p.5640",
+     "name": "Jakob Poeltl",
+     "team": "478.l.39751.t.4",
+     "games": 1,
+     "value": 4.69,
+     "line": {
+      "5": [
+       0.909,
+       10,
+       11
+      ],
+      "10": 0,
+      "12": 20.0,
+      "13": 5.0,
+      "14": 4.0,
+      "16": 4.0,
+      "17": 0,
+      "18": 1.0,
+      "19": 2.0
+     },
+     "best": [
+      "5",
+      "13",
+      "18"
+     ]
+    },
+    {
+     "pk": "478.p.5473",
+     "name": "Devin Booker",
+     "team": "478.l.39751.t.6",
+     "games": 1,
+     "value": 4.55,
+     "line": {
+      "5": [
+       0.632,
+       12,
+       19
+      ],
+      "8": [
+       0.75,
+       3,
+       4
+      ],
+      "10": 5.0,
+      "12": 32.0,
+      "13": 0,
+      "14": 1.0,
+      "16": 4.0,
+      "17": 1.0,
+      "18": 0,
+      "19": 1.0
+     },
+     "best": [
+      "10",
+      "12",
+      "5"
+     ]
+    },
+    {
+     "pk": "478.p.6580",
+     "name": "Ayo Dosunmu",
+     "team": "478.l.39751.t.1",
+     "games": 1,
+     "value": 4.28,
+     "line": {
+      "5": [
+       0.4,
+       6,
+       15
+      ],
+      "8": [
+       1.0,
+       2,
+       2
+      ],
+      "10": 2.0,
+      "12": 16.0,
+      "13": 2.0,
+      "14": 7.0,
+      "16": 4.0,
+      "17": 1.0,
+      "18": 3.0,
+      "19": 4.0
+     },
+     "best": [
+      "18",
+      "14",
+      "8"
+     ]
+    },
+    {
+     "pk": "478.p.6711",
+     "name": "Christian Braun",
+     "team": "478.l.39751.t.1",
+     "games": 1,
+     "value": 4.0,
+     "line": {
+      "5": [
+       0.5,
+       6,
+       12
+      ],
+      "10": 4.0,
+      "12": 16.0,
+      "13": 2.0,
+      "14": 2.0,
+      "16": 3.0,
+      "17": 1.0,
+      "18": 2.0,
+      "19": 1.0
+     },
+     "best": [
+      "18",
+      "10",
+      "19"
+     ]
+    },
+    {
+     "pk": "478.p.6514",
+     "name": "Evan Mobley",
+     "team": "478.l.39751.t.4",
+     "games": 1,
+     "value": 3.86,
+     "line": {
+      "5": [
+       0.5,
+       6,
+       12
+      ],
+      "8": [
+       0.7,
+       7,
+       10
+      ],
+      "10": 2.0,
+      "12": 21.0,
+      "13": 3.0,
+      "14": 5.0,
+      "16": 5.0,
+      "17": 1.0,
+      "18": 0,
+      "19": 0
+     },
+     "best": [
+      "19",
+      "13",
+      "12"
+     ]
+    },
+    {
+     "pk": "478.p.5660",
+     "name": "Dejounte Murray",
+     "team": "478.l.39751.t.2",
+     "games": 1,
+     "value": 3.5,
+     "line": {
+      "5": [
+       0.556,
+       10,
+       18
+      ],
+      "10": 3.0,
+      "12": 23.0,
+      "13": 0,
+      "14": 2.0,
+      "16": 6.0,
+      "17": 3.0,
+      "18": 0,
+      "19": 2.0
+     },
+     "best": [
+      "17",
+      "12",
+      "16"
+     ]
+    }
+   ],
+   "top_plays": [
+    {
+     "pk": "478.p.6751",
+     "name": "Collin Gillespie",
+     "team": "478.l.39751.t.1",
+     "opp": "478.l.39751.t.6",
+     "games": 1,
+     "net": 2,
+     "acquired": {
+      "date": "2026-12-26",
+      "source": "freeagents",
+      "faab": null
+     },
+     "swung": [
+      "10",
+      "12"
+     ],
+     "score": [
+      8,
+      2,
+      1
+     ],
+     "without": [
+      6,
+      4,
+      1
+     ],
+     "flipped": false,
+     "decided": false,
+     "value": -2.67,
+     "line": {
+      "5": [
+       0.4,
+       4,
+       10
+      ],
+      "8": [
+       1.0,
+       1,
+       1
+      ],
+      "10": 2.0,
+      "12": 11.0,
+      "13": 0,
+      "14": 0,
+      "16": 2.0,
+      "17": 1.0,
+      "18": 0,
+      "19": 0
+     }
+    },
+    {
+     "pk": "478.p.5636",
+     "name": "Kris Dunn",
+     "team": "478.l.39751.t.4",
+     "opp": "478.l.39751.t.9",
+     "games": 1,
+     "net": 1,
+     "acquired": {
+      "date": "2026-12-24",
+      "source": "freeagents",
+      "faab": null
+     },
+     "swung": [
+      "14"
+     ],
+     "score": [
+      8,
+      2,
+      1
+     ],
+     "without": [
+      7,
+      2,
+      2
+     ],
+     "flipped": false,
+     "decided": false,
+     "value": -0.51,
+     "line": {
+      "5": [
+       0.375,
+       3,
+       8
+      ],
+      "10": 1.0,
+      "12": 7.0,
+      "13": 2.0,
+      "14": 2.0,
+      "16": 3.0,
+      "17": 3.0,
+      "18": 0,
+      "19": 1.0
+     }
+    },
+    {
+     "pk": "478.p.10115",
+     "name": "Brandin Podziemski",
+     "team": "478.l.39751.t.7",
+     "opp": "478.l.39751.t.3",
+     "games": 1,
+     "net": 1,
+     "acquired": {
+      "date": "2026-11-20",
+      "source": "waivers",
+      "faab": null
+     },
+     "swung": [
+      "5"
+     ],
+     "score": [
+      2,
+      7,
+      2
+     ],
+     "without": [
+      1,
+      7,
+      3
+     ],
+     "flipped": false,
+     "decided": false,
+     "value": -2.26,
+     "line": {
+      "5": [
+       0.5,
+       6,
+       12
+      ],
+      "10": 3.0,
+      "12": 15.0,
+      "13": 0,
+      "14": 0,
+      "16": 1.0,
+      "17": 1.0,
+      "18": 0,
+      "19": 1.0
+     }
+    }
+   ],
+   "pickups": [
+    {
+     "team": "478.l.39751.t.1",
+     "opp": "478.l.39751.t.6",
+     "score": [
+      8,
+      2,
+      1
+     ],
+     "without": [
+      6,
+      4,
+      1
+     ],
+     "carried": false,
+     "net": 2,
+     "swung": [
+      "10",
+      "12"
+     ],
+     "pickups": [
+      {
+       "name": "Collin Gillespie",
+       "games": 1,
+       "desc": "1 game: 11 PTS, 2 AST, 2 3PTM, 1 ST, 4-10 FG",
+       "added": "2026-12-26",
+       "dropped": null,
+       "dropped_desc": null
+      }
+     ]
+    },
+    {
+     "team": "478.l.39751.t.4",
+     "opp": "478.l.39751.t.9",
+     "score": [
+      8,
+      2,
+      1
+     ],
+     "without": [
+      7,
+      2,
+      2
+     ],
+     "carried": false,
+     "net": 1,
+     "swung": [
+      "14"
+     ],
+     "pickups": [
+      {
+       "name": "Kris Dunn",
+       "games": 1,
+       "desc": "1 game: 7 PTS, 2 OREB, 2 DREB, 3 AST, 1 3PTM, 3 ST",
+       "added": "2026-12-24",
+       "dropped": "Matisse Thybulle",
+       "dropped_desc": "0 games"
+      }
+     ]
+    },
+    {
+     "team": "478.l.39751.t.9",
+     "opp": "478.l.39751.t.4",
+     "score": [
+      2,
+      8,
+      1
+     ],
+     "without": [
+      1,
+      9,
+      1
+     ],
+     "carried": false,
+     "net": 1,
+     "swung": [
+      "16"
+     ],
+     "pickups": [
+      {
+       "name": "Julian Strawther",
+       "games": 1,
+       "desc": "1 game: 9 PTS, 1 DREB, 3 AST, 2 3PTM, 1 ST, 1 BLK",
+       "added": "2026-12-28",
+       "dropped": "Precious Achiuwa",
+       "dropped_desc": "0 games"
+      },
+      {
+       "name": "Gui Santos",
+       "games": 1,
+       "desc": "1 game: 5 PTS, 1 OREB, 2 DREB, 8 AST, 1 BLK, 2-7 FG",
+       "added": "2026-12-28",
+       "dropped": "Terrence Shannon Jr.",
+       "dropped_desc": "0 games"
+      }
+     ]
+    },
+    {
+     "team": "478.l.39751.t.6",
+     "opp": "478.l.39751.t.1",
+     "score": [
+      2,
+      8,
+      1
+     ],
+     "without": [
+      2,
+      8,
+      1
+     ],
+     "carried": false,
+     "net": 0,
+     "swung": [],
+     "pickups": [
+      {
+       "name": "Saddiq Bey",
+       "games": 1,
+       "desc": "1 game: 16 PTS, 3 DREB, 2 AST, 2 3PTM, 1 ST, 6-11 FG",
+       "added": "2026-12-27",
+       "dropped": "Brice Sensabaugh",
+       "dropped_desc": "0 games"
+      },
+      {
+       "name": "Derrick Jones Jr.",
+       "games": 1,
+       "desc": "1 game: 3 PTS, 3 DREB, 1-1 FG",
+       "added": "2026-12-27",
+       "dropped": "Kris Murray",
+       "dropped_desc": "0 games"
+      }
+     ]
+    },
+    {
+     "team": "478.l.39751.t.3",
+     "opp": "478.l.39751.t.7",
+     "score": [
+      7,
+      2,
+      2
+     ],
+     "without": [
+      7,
+      2,
+      2
+     ],
+     "carried": false,
+     "net": 0,
+     "swung": [],
+     "pickups": [
+      {
+       "name": "Baylor Scheierman",
+       "games": 1,
+       "desc": "1 game: 7 PTS, 3 OREB, 1 DREB, 4 AST, 1 3PTM, 1 ST",
+       "added": "2026-12-28",
+       "dropped": "Egor D\u00ebmin",
+       "dropped_desc": "0 games"
+      },
+      {
+       "name": "Mitchell Robinson",
+       "games": 1,
+       "desc": "1 game: 10 PTS, 5 OREB, 1 DREB, 2 ST, 3-4 FG",
+       "added": "2026-12-16",
+       "dropped": "Santi Aldama",
+       "dropped_desc": "0 games"
+      },
+      {
+       "name": "Oso Ighodaro",
+       "games": 1,
+       "desc": "1 game: 4 PTS, 2 OREB, 1 DREB, 1 AST, 2-5 FG",
+       "added": "2026-12-28",
+       "dropped": "Julian Strawther",
+       "dropped_desc": "1 game: 9 PTS, 1 DREB, 3 AST, 2 3PTM, 1 ST, 1 BLK"
+      }
+     ]
+    },
+    {
+     "team": "478.l.39751.t.5",
+     "opp": "478.l.39751.t.10",
+     "score": [
+      0,
+      8,
+      3
+     ],
+     "without": [
+      1,
+      8,
+      2
+     ],
+     "carried": false,
+     "net": -1,
+     "swung": [],
+     "pickups": [
+      {
+       "name": "Cameron Johnson",
+       "games": 1,
+       "desc": "1 game: 1 DREB, 1 AST, 0-9 FG",
+       "added": "2026-12-21",
+       "dropped": "Isaiah Jackson",
+       "dropped_desc": "0 games"
+      }
+     ]
+    },
+    {
+     "team": "478.l.39751.t.10",
+     "opp": "478.l.39751.t.5",
+     "score": [
+      8,
+      0,
+      3
+     ],
+     "without": [
+      9,
+      0,
+      2
+     ],
+     "carried": false,
+     "net": -1,
+     "swung": [],
+     "pickups": [
+      {
+       "name": "Peyton Watson",
+       "games": 1,
+       "desc": "1 game: 17 PTS, 1 OREB, 4 DREB, 2 AST, 3 3PTM, 7-10 FG",
+       "added": "2026-12-27",
+       "dropped": "Keegan Murray",
+       "dropped_desc": "0 games"
+      }
+     ]
+    }
+   ],
+   "regrets": [
+    {
+     "team": "478.l.39751.t.9",
+     "date": "2026-12-23",
+     "dropped": "Peyton Watson",
+     "now_on": "478.l.39751.t.10",
+     "dropped_value": 4.8,
+     "dropped_desc": "2 games: 20 PTS, 1 OREB, 7 DREB, 2 AST, 4 3PTM, 1 ST",
+     "added": [],
+     "gap": 4.8
+    }
+   ],
+   "bench_cost": [],
+   "games_left": {
+    "478.l.39751.t.7": 38,
+    "478.l.39751.t.1": 42,
+    "478.l.39751.t.6": 38,
+    "478.l.39751.t.10": 42,
+    "478.l.39751.t.12": 42,
+    "478.l.39751.t.9": 37,
+    "478.l.39751.t.4": 42,
+    "478.l.39751.t.3": 38,
+    "478.l.39751.t.8": 42,
+    "478.l.39751.t.2": 40,
+    "478.l.39751.t.5": 34,
+    "478.l.39751.t.11": 30
+   }
   }
  },
  "race": {
@@ -1825,10 +2530,10 @@
     "t": 1,
     "back": 0.0,
     "vs_line": -10.0,
-    "playoff_odds": 0.982,
-    "top_seed_odds": 0.405,
+    "playoff_odds": 0.98,
+    "top_seed_odds": 0.379,
     "proj_w": 114,
-    "odds_move": 0.022
+    "odds_move": -0.002
    },
    {
     "team": "478.l.39751.t.1",
@@ -1838,10 +2543,10 @@
     "t": 0,
     "back": 1.5,
     "vs_line": -8.5,
-    "playoff_odds": 0.943,
-    "top_seed_odds": 0.244,
+    "playoff_odds": 0.949,
+    "top_seed_odds": 0.273,
     "proj_w": 113,
-    "odds_move": 0.027
+    "odds_move": 0.006
    },
    {
     "team": "478.l.39751.t.6",
@@ -1851,10 +2556,10 @@
     "t": 2,
     "back": 1.5,
     "vs_line": -8.5,
-    "playoff_odds": 0.877,
-    "top_seed_odds": 0.106,
+    "playoff_odds": 0.863,
+    "top_seed_odds": 0.098,
     "proj_w": 109,
-    "odds_move": -0.065
+    "odds_move": -0.014
    },
    {
     "team": "478.l.39751.t.10",
@@ -1864,10 +2569,10 @@
     "t": 1,
     "back": 7.0,
     "vs_line": -3.0,
-    "playoff_odds": 0.911,
-    "top_seed_odds": 0.115,
+    "playoff_odds": 0.923,
+    "top_seed_odds": 0.135,
     "proj_w": 110,
-    "odds_move": 0.04
+    "odds_move": 0.012
    },
    {
     "team": "478.l.39751.t.12",
@@ -1877,10 +2582,10 @@
     "t": 2,
     "back": 9.5,
     "vs_line": -0.5,
-    "playoff_odds": 0.751,
-    "top_seed_odds": 0.049,
-    "proj_w": 107,
-    "odds_move": 0.031
+    "playoff_odds": 0.711,
+    "top_seed_odds": 0.044,
+    "proj_w": 106,
+    "odds_move": -0.04
    },
    {
     "team": "478.l.39751.t.9",
@@ -1890,10 +2595,10 @@
     "t": 1,
     "back": 10.0,
     "vs_line": 0.0,
-    "playoff_odds": 0.869,
-    "top_seed_odds": 0.073,
-    "proj_w": 109,
-    "odds_move": 0.056
+    "playoff_odds": 0.834,
+    "top_seed_odds": 0.062,
+    "proj_w": 108,
+    "odds_move": -0.035
    },
    {
     "team": "478.l.39751.t.4",
@@ -1903,10 +2608,10 @@
     "t": 3,
     "back": 11.0,
     "vs_line": 1.0,
-    "playoff_odds": 0.476,
-    "top_seed_odds": 0.008,
+    "playoff_odds": 0.529,
+    "top_seed_odds": 0.01,
     "proj_w": 103,
-    "odds_move": -0.08
+    "odds_move": 0.053
    },
    {
     "team": "478.l.39751.t.3",
@@ -1916,10 +2621,10 @@
     "t": 0,
     "back": 11.5,
     "vs_line": 1.5,
-    "playoff_odds": 0.153,
+    "playoff_odds": 0.174,
     "top_seed_odds": 0.0,
     "proj_w": 100,
-    "odds_move": -0.034
+    "odds_move": 0.021
    },
    {
     "team": "478.l.39751.t.8",
@@ -1929,10 +2634,10 @@
     "t": 1,
     "back": 13.0,
     "vs_line": 3.0,
-    "playoff_odds": 0.036,
+    "playoff_odds": 0.035,
     "top_seed_odds": 0.0,
     "proj_w": 96,
-    "odds_move": 0.015
+    "odds_move": -0.001
    },
    {
     "team": "478.l.39751.t.2",
@@ -1944,8 +2649,8 @@
     "vs_line": 5.5,
     "playoff_odds": 0.003,
     "top_seed_odds": 0.0,
-    "proj_w": 91,
-    "odds_move": -0.013
+    "proj_w": 92,
+    "odds_move": -0.001
    },
    {
     "team": "478.l.39751.t.5",
@@ -1957,7 +2662,7 @@
     "vs_line": 21.5,
     "playoff_odds": 0.0,
     "top_seed_odds": 0.0,
-    "proj_w": 64,
+    "proj_w": 63,
     "odds_move": 0.0
    },
    {
@@ -1970,7 +2675,7 @@
     "vs_line": 22.0,
     "playoff_odds": 0.0,
     "top_seed_odds": 0.0,
-    "proj_w": 65,
+    "proj_w": 66,
     "odds_move": 0.0
    }
   ],
@@ -2065,7 +2770,7 @@
   "upset": {
    "winner": "478.l.39751.t.8",
    "loser": "478.l.39751.t.9",
-   "gap": 7,
+   "gap": 6,
    "score": [
     6,
     5,
@@ -2509,7 +3214,7 @@
   "is_finished": false,
   "renew": "466_40764"
  },
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "sample": false,
  "cats": [
   {
@@ -2625,7 +3330,7 @@
    "manager": "Arnav B",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/55340185564_eec1a0.jpg",
    "guid": "--hidden--",
-   "moves": 37,
+   "moves": 39,
    "trades": 0
   },
   "478.l.39751.t.4": {
@@ -2641,7 +3346,7 @@
    "manager": "Adarsh",
    "logo": "https://s.yimg.com/cv/apiv2/default/nba/nba_6.png",
    "guid": "--hidden--",
-   "moves": 43,
+   "moves": 45,
    "trades": 0
   },
   "478.l.39751.t.8": {
@@ -2766,21 +3471,21 @@
  "power": [
   {
    "team": "478.l.39751.t.10",
-   "score": 4.72,
-   "season_z": 4.27,
+   "score": 4.86,
+   "season_z": 4.47,
    "recent_z": 5.78,
    "cat_z": {
-    "5": -0.78,
-    "8": -0.3,
-    "10": 2.0,
-    "11": 1.75,
-    "12": 0.77,
+    "5": -0.7,
+    "8": -0.2,
+    "10": 1.97,
+    "11": 1.78,
+    "12": 0.76,
     "13": -0.16,
-    "14": 1.6,
-    "16": 0.9,
-    "17": 0.18,
-    "18": -0.12,
-    "19": -1.58
+    "14": 1.57,
+    "16": 0.88,
+    "17": 0.13,
+    "18": -0.09,
+    "19": -1.48
    },
    "rank": 1,
    "move": 0,
@@ -2792,26 +3497,51 @@
    ]
   },
   {
-   "team": "478.l.39751.t.9",
-   "score": 4.7,
-   "season_z": 4.15,
-   "recent_z": 5.99,
+   "team": "478.l.39751.t.1",
+   "score": 4.68,
+   "season_z": 5.04,
+   "recent_z": 3.85,
    "cat_z": {
-    "5": 0.22,
-    "8": -1.45,
-    "10": 0.71,
-    "11": 0.22,
-    "12": 0.54,
-    "13": 1.73,
-    "14": 1.15,
-    "16": -0.67,
-    "17": -0.0,
-    "18": 1.71,
-    "19": -0.0
+    "5": -0.33,
+    "8": 1.02,
+    "10": 0.74,
+    "11": 1.07,
+    "12": 0.19,
+    "13": 0.01,
+    "14": 0.18,
+    "16": 1.41,
+    "17": 0.44,
+    "18": 1.03,
+    "19": -0.72
    },
    "rank": 2,
-   "move": 3,
-   "best_cat": "13",
+   "move": 1,
+   "best_cat": "16",
+   "worst_cat": "19",
+   "luck": 0.033,
+   "punts": []
+  },
+  {
+   "team": "478.l.39751.t.9",
+   "score": 4.55,
+   "season_z": 3.93,
+   "recent_z": 5.99,
+   "cat_z": {
+    "5": 0.21,
+    "8": -1.56,
+    "10": 0.7,
+    "11": 0.12,
+    "12": 0.61,
+    "13": 1.69,
+    "14": 1.15,
+    "16": -0.49,
+    "17": -0.02,
+    "18": 1.74,
+    "19": -0.23
+   },
+   "rank": 3,
+   "move": -1,
+   "best_cat": "18",
    "worst_cat": "8",
    "luck": -0.085,
    "punts": [
@@ -2819,74 +3549,74 @@
    ]
   },
   {
-   "team": "478.l.39751.t.1",
-   "score": 4.65,
-   "season_z": 5.0,
-   "recent_z": 3.85,
-   "cat_z": {
-    "5": -0.23,
-    "8": 1.04,
-    "10": 0.71,
-    "11": 1.11,
-    "12": 0.15,
-    "13": -0.0,
-    "14": 0.13,
-    "16": 1.38,
-    "17": 0.41,
-    "18": 0.95,
-    "19": -0.63
-   },
-   "rank": 3,
-   "move": 0,
-   "best_cat": "16",
-   "worst_cat": "19",
-   "luck": 0.033,
-   "punts": []
-  },
-  {
    "team": "478.l.39751.t.12",
-   "score": 3.58,
-   "season_z": 4.42,
+   "score": 3.36,
+   "season_z": 4.11,
    "recent_z": 1.62,
    "cat_z": {
-    "5": -0.32,
-    "8": 0.99,
-    "10": 0.28,
-    "11": 0.14,
-    "12": -0.1,
-    "13": 0.57,
-    "14": 0.73,
-    "16": 0.92,
-    "17": 0.39,
-    "18": -0.37,
-    "19": 1.19
+    "5": -0.33,
+    "8": 0.93,
+    "10": 0.25,
+    "11": 0.2,
+    "12": -0.16,
+    "13": 0.52,
+    "14": 0.68,
+    "16": 0.86,
+    "17": 0.33,
+    "18": -0.4,
+    "19": 1.23
    },
    "rank": 4,
-   "move": -2,
+   "move": 0,
    "best_cat": "19",
    "worst_cat": "18",
    "luck": -0.047,
    "punts": []
   },
   {
-   "team": "478.l.39751.t.7",
-   "score": 2.71,
-   "season_z": 2.33,
-   "recent_z": 3.59,
+   "team": "478.l.39751.t.4",
+   "score": 2.81,
+   "season_z": 3.29,
+   "recent_z": 1.68,
    "cat_z": {
-    "5": 1.67,
-    "8": -0.9,
-    "10": -0.84,
-    "11": -0.34,
-    "12": -0.34,
-    "13": 0.42,
-    "14": 0.08,
-    "16": -1.07,
-    "17": 1.19,
-    "18": 1.35,
-    "19": 1.11
+    "5": 2.21,
+    "8": -1.2,
+    "10": -0.97,
+    "11": 0.12,
+    "12": 0.6,
+    "13": 1.28,
+    "14": 0.26,
+    "16": 0.5,
+    "17": 0.31,
+    "18": 0.04,
+    "19": 0.14
    },
    "rank": 5,
+   "move": 1,
+   "best_cat": "5",
+   "worst_cat": "8",
+   "luck": -0.031,
+   "punts": []
+  },
+  {
+   "team": "478.l.39751.t.7",
+   "score": 2.55,
+   "season_z": 2.1,
+   "recent_z": 3.59,
+   "cat_z": {
+    "5": 1.66,
+    "8": -0.83,
+    "10": -0.86,
+    "11": -0.27,
+    "12": -0.42,
+    "13": 0.36,
+    "14": 0.02,
+    "16": -1.14,
+    "17": 1.09,
+    "18": 1.29,
+    "19": 1.18
+   },
+   "rank": 6,
    "move": -1,
    "best_cat": "5",
    "worst_cat": "16",
@@ -2894,50 +3624,25 @@
    "punts": []
   },
   {
-   "team": "478.l.39751.t.4",
-   "score": 2.58,
-   "season_z": 2.96,
-   "recent_z": 1.68,
-   "cat_z": {
-    "5": 2.12,
-    "8": -1.22,
-    "10": -1.05,
-    "11": 0.14,
-    "12": 0.51,
-    "13": 1.22,
-    "14": 0.24,
-    "16": 0.43,
-    "17": 0.23,
-    "18": 0.06,
-    "19": 0.28
-   },
-   "rank": 6,
-   "move": 3,
-   "best_cat": "5",
-   "worst_cat": "8",
-   "luck": -0.031,
-   "punts": []
-  },
-  {
    "team": "478.l.39751.t.3",
-   "score": 1.25,
-   "season_z": 1.74,
+   "score": 1.35,
+   "season_z": 1.89,
    "recent_z": 0.1,
    "cat_z": {
-    "5": 0.22,
-    "8": 0.07,
-    "10": 1.04,
-    "11": 0.22,
-    "12": 1.52,
-    "13": -0.57,
-    "14": -0.14,
-    "16": 1.01,
-    "17": 1.37,
+    "5": 0.21,
+    "8": -0.06,
+    "10": 1.06,
+    "11": 0.28,
+    "12": 1.5,
+    "13": -0.51,
+    "14": -0.12,
+    "16": 0.97,
+    "17": 1.5,
     "18": -1.42,
-    "19": -1.58
+    "19": -1.52
    },
    "rank": 7,
-   "move": -1,
+   "move": 0,
    "best_cat": "12",
    "worst_cat": "19",
    "luck": -0.006,
@@ -2948,24 +3653,24 @@
   },
   {
    "team": "478.l.39751.t.6",
-   "score": -0.47,
-   "season_z": 0.99,
+   "score": -0.34,
+   "season_z": 1.17,
    "recent_z": -3.87,
    "cat_z": {
-    "5": -0.96,
-    "8": 0.44,
-    "10": 0.17,
-    "11": -0.42,
-    "12": 0.97,
-    "13": 0.18,
-    "14": 0.66,
-    "16": 0.11,
-    "17": 0.05,
-    "18": 0.41,
-    "19": -0.62
+    "5": -0.88,
+    "8": 0.43,
+    "10": 0.2,
+    "11": -0.35,
+    "12": 0.96,
+    "13": 0.16,
+    "14": 0.67,
+    "16": 0.14,
+    "17": 0.01,
+    "18": 0.39,
+    "19": -0.57
    },
    "rank": 8,
-   "move": -1,
+   "move": 0,
    "best_cat": "12",
    "worst_cat": "5",
    "luck": 0.085,
@@ -2973,24 +3678,24 @@
   },
   {
    "team": "478.l.39751.t.8",
-   "score": -0.57,
-   "season_z": -3.4,
+   "score": -0.55,
+   "season_z": -3.37,
    "recent_z": 6.04,
    "cat_z": {
-    "5": -0.87,
-    "8": 0.12,
-    "10": -1.24,
-    "11": -2.52,
-    "12": -0.21,
-    "13": 0.62,
-    "14": -0.14,
-    "16": 0.45,
-    "17": 0.49,
-    "18": 0.03,
-    "19": -0.13
+    "5": -0.79,
+    "8": 0.07,
+    "10": -1.28,
+    "11": -2.47,
+    "12": -0.25,
+    "13": 0.67,
+    "14": -0.09,
+    "16": 0.39,
+    "17": 0.46,
+    "18": -0.01,
+    "19": -0.06
    },
    "rank": 9,
-   "move": 1,
+   "move": 0,
    "best_cat": "13",
    "worst_cat": "11",
    "luck": 0.022,
@@ -3000,24 +3705,24 @@
   },
   {
    "team": "478.l.39751.t.2",
-   "score": -3.66,
-   "season_z": -2.48,
+   "score": -3.53,
+   "season_z": -2.29,
    "recent_z": -6.41,
    "cat_z": {
-    "5": -1.32,
-    "8": 1.77,
+    "5": -1.33,
+    "8": 1.79,
     "10": 0.25,
-    "11": 0.46,
+    "11": 0.52,
     "12": -0.08,
-    "13": -0.57,
-    "14": -1.07,
+    "13": -0.58,
+    "14": -1.04,
     "16": -0.19,
-    "17": -0.34,
-    "18": -0.91,
-    "19": -0.48
+    "17": -0.32,
+    "18": -0.84,
+    "19": -0.46
    },
    "rank": 10,
-   "move": -2,
+   "move": 0,
    "best_cat": "8",
    "worst_cat": "5",
    "luck": 0.031,
@@ -3025,21 +3730,21 @@
   },
   {
    "team": "478.l.39751.t.11",
-   "score": -8.51,
-   "season_z": -9.43,
+   "score": -8.57,
+   "season_z": -9.52,
    "recent_z": -6.34,
    "cat_z": {
-    "5": 0.58,
-    "8": -1.27,
+    "5": 0.48,
+    "8": -1.2,
     "10": -1.44,
-    "11": -0.83,
-    "12": -2.31,
-    "13": -1.51,
-    "14": -1.04,
-    "16": -1.55,
-    "17": -1.77,
-    "18": 0.08,
-    "19": 1.62
+    "11": -0.98,
+    "12": -2.25,
+    "13": -1.5,
+    "14": -1.06,
+    "16": -1.56,
+    "17": -1.74,
+    "18": 0.06,
+    "19": 1.64
    },
    "rank": 11,
    "move": 0,
@@ -3053,21 +3758,21 @@
   },
   {
    "team": "478.l.39751.t.5",
-   "score": -10.99,
-   "season_z": -10.55,
+   "score": -11.18,
+   "season_z": -10.81,
    "recent_z": -12.02,
    "cat_z": {
-    "5": -0.32,
-    "8": 0.71,
-    "10": -0.58,
-    "11": 0.06,
-    "12": -1.43,
-    "13": -1.91,
-    "14": -2.2,
-    "16": -1.73,
+    "5": -0.42,
+    "8": 0.8,
+    "10": -0.62,
+    "11": -0.03,
+    "12": -1.47,
+    "13": -1.94,
+    "14": -2.23,
+    "16": -1.78,
     "17": -2.19,
-    "18": -1.78,
-    "19": 0.81
+    "18": -1.79,
+    "19": 0.86
    },
    "rank": 12,
    "move": 0,
@@ -3197,627 +3902,605 @@
  ],
  "matchups": [
   {
-   "a": "478.l.39751.t.1",
-   "b": "478.l.39751.t.6",
+   "a": "478.l.39751.t.11",
+   "b": "478.l.39751.t.12",
    "score": [
-    0,
-    0,
-    11
+    6,
+    3,
+    2
    ],
    "cats": [
     {
      "cat": "5",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.4,
+     "b": 0.533,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.778,
+     "b": 0.5,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "10",
-     "a": null,
-     "b": null,
+     "a": 3.0,
+     "b": 3.0,
      "lead": "tie",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "11",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.188,
+     "b": 0.375,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 45.0,
+     "b": 23.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "13",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 5.0,
+     "b": 1.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "14",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 6.0,
+     "b": 3.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "16",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 7.0,
+     "b": 10.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "17",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
+     "a": 3.0,
+     "b": 2.0,
+     "lead": "a",
+     "swing": true
     },
     {
      "cat": "18",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
+     "a": 1.0,
+     "b": 0.0,
+     "lead": "a",
+     "swing": true
     },
     {
      "cat": "19",
-     "a": null,
-     "b": null,
+     "a": 3.0,
+     "b": 3.0,
      "lead": "tie",
-     "swing": false
+     "swing": true
     }
    ],
-   "swings": 0
-  },
-  {
-   "a": "478.l.39751.t.2",
-   "b": "478.l.39751.t.8",
-   "score": [
-    0,
-    0,
-    11
-   ],
-   "cats": [
-    {
-     "cat": "5",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "8",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "10",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "11",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "12",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "13",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "14",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "16",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "17",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "18",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "19",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    }
-   ],
-   "swings": 0
-  },
-  {
-   "a": "478.l.39751.t.3",
-   "b": "478.l.39751.t.7",
-   "score": [
-    0,
-    0,
-    11
-   ],
-   "cats": [
-    {
-     "cat": "5",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "8",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "10",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "11",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "12",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "13",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "14",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "16",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "17",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "18",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "19",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    }
-   ],
-   "swings": 0
-  },
-  {
-   "a": "478.l.39751.t.4",
-   "b": "478.l.39751.t.9",
-   "score": [
-    0,
-    0,
-    11
-   ],
-   "cats": [
-    {
-     "cat": "5",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "8",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "10",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "11",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "12",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "13",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "14",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "16",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "17",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "18",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    },
-    {
-     "cat": "19",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
-    }
-   ],
-   "swings": 0
+   "swings": 4
   },
   {
    "a": "478.l.39751.t.5",
    "b": "478.l.39751.t.10",
    "score": [
     0,
-    0,
-    11
+    9,
+    2
    ],
    "cats": [
     {
      "cat": "5",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.222,
+     "b": 0.543,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": null,
-     "b": null,
+     "a": 1.0,
+     "b": 1.0,
      "lead": "tie",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "10",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 1.0,
+     "b": 6.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "11",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.111,
+     "b": 0.462,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 14.0,
+     "b": 62.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "13",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.0,
+     "b": 6.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "14",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 2.0,
+     "b": 10.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "16",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 2.0,
+     "b": 14.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "17",
-     "a": null,
-     "b": null,
-     "lead": "tie",
-     "swing": false
+     "a": 1.0,
+     "b": 2.0,
+     "lead": "b",
+     "swing": true
     },
     {
      "cat": "18",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.0,
+     "b": 3.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "19",
-     "a": null,
-     "b": null,
+     "a": 3.0,
+     "b": 3.0,
      "lead": "tie",
-     "swing": false
+     "swing": true
     }
    ],
-   "swings": 0
+   "swings": 3
   },
   {
-   "a": "478.l.39751.t.11",
-   "b": "478.l.39751.t.12",
+   "a": "478.l.39751.t.1",
+   "b": "478.l.39751.t.6",
    "score": [
-    0,
-    0,
-    11
+    8,
+    3,
+    0
    ],
    "cats": [
     {
      "cat": "5",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.429,
+     "b": 0.51,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": null,
+     "a": 0.765,
+     "b": 0.667,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "10",
+     "a": 10.0,
+     "b": 9.0,
+     "lead": "a",
+     "swing": true
+    },
+    {
+     "cat": "11",
+     "a": 0.4,
+     "b": 0.45,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "12",
+     "a": 77.0,
+     "b": 69.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "13",
+     "a": 7.0,
+     "b": 4.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "14",
+     "a": 25.0,
+     "b": 15.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "16",
+     "a": 22.0,
+     "b": 18.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "17",
+     "a": 5.0,
+     "b": 2.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "18",
+     "a": 6.0,
+     "b": 1.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "19",
+     "a": 14.0,
+     "b": 5.0,
+     "lead": "b",
+     "swing": false
+    }
+   ],
+   "swings": 1
+  },
+  {
+   "a": "478.l.39751.t.2",
+   "b": "478.l.39751.t.8",
+   "score": [
+    7,
+    4,
+    0
+   ],
+   "cats": [
+    {
+     "cat": "5",
+     "a": 0.488,
+     "b": 0.611,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "8",
+     "a": 0.9,
+     "b": 0.6,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "10",
+     "a": 6.0,
+     "b": 0.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "11",
+     "a": 0.429,
+     "b": 0.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "12",
+     "a": 55.0,
+     "b": 31.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "13",
+     "a": 4.0,
+     "b": 11.0,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "14",
+     "a": 17.0,
+     "b": 22.0,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "16",
+     "a": 13.0,
+     "b": 8.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "17",
+     "a": 4.0,
+     "b": 3.0,
+     "lead": "a",
+     "swing": true
+    },
+    {
+     "cat": "18",
+     "a": 4.0,
+     "b": 0.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "19",
+     "a": 7.0,
+     "b": 3.0,
+     "lead": "b",
+     "swing": false
+    }
+   ],
+   "swings": 1
+  },
+  {
+   "a": "478.l.39751.t.3",
+   "b": "478.l.39751.t.7",
+   "score": [
+    8,
+    2,
+    1
+   ],
+   "cats": [
+    {
+     "cat": "5",
+     "a": 0.483,
+     "b": 0.5,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "8",
+     "a": 0.471,
      "b": null,
      "lead": "tie",
      "swing": false
     },
     {
      "cat": "10",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 9.0,
+     "b": 3.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "11",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 0.45,
+     "b": 0.429,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "12",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 73.0,
+     "b": 15.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "13",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 11.0,
+     "b": 0.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "14",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 17.0,
+     "b": 0.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "16",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 13.0,
+     "b": 1.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "17",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 10.0,
+     "b": 1.0,
+     "lead": "a",
      "swing": false
     },
     {
      "cat": "18",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 1.0,
+     "b": 0.0,
+     "lead": "a",
+     "swing": true
+    },
+    {
+     "cat": "19",
+     "a": 6.0,
+     "b": 1.0,
+     "lead": "b",
+     "swing": false
+    }
+   ],
+   "swings": 1
+  },
+  {
+   "a": "478.l.39751.t.4",
+   "b": "478.l.39751.t.9",
+   "score": [
+    9,
+    2,
+    0
+   ],
+   "cats": [
+    {
+     "cat": "5",
+     "a": 0.548,
+     "b": 0.457,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "8",
+     "a": 0.722,
+     "b": 0.583,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "10",
+     "a": 11.0,
+     "b": 6.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "11",
+     "a": 0.393,
+     "b": 0.231,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "12",
+     "a": 104.0,
+     "b": 94.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "13",
+     "a": 13.0,
+     "b": 3.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "14",
+     "a": 18.0,
+     "b": 16.0,
+     "lead": "a",
+     "swing": true
+    },
+    {
+     "cat": "16",
+     "a": 23.0,
+     "b": 33.0,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "17",
+     "a": 7.0,
+     "b": 3.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "18",
+     "a": 1.0,
+     "b": 4.0,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "19",
-     "a": null,
-     "b": null,
-     "lead": "tie",
+     "a": 16.0,
+     "b": 22.0,
+     "lead": "a",
      "swing": false
     }
    ],
-   "swings": 0
+   "swings": 1
   }
  ],
  "daily": {
-  "best": "478.l.39751.t.1",
-  "worst": "478.l.39751.t.2",
+  "best": "478.l.39751.t.4",
+  "worst": "478.l.39751.t.5",
   "z": {
-   "478.l.39751.t.7": 2.23,
-   "478.l.39751.t.1": 9.79,
-   "478.l.39751.t.6": -5.21,
-   "478.l.39751.t.10": -5.89,
-   "478.l.39751.t.12": 3.36,
-   "478.l.39751.t.9": 4.03,
-   "478.l.39751.t.4": 8.02,
-   "478.l.39751.t.3": -2.16,
-   "478.l.39751.t.8": 3.45,
-   "478.l.39751.t.2": -6.79,
-   "478.l.39751.t.5": -6.5,
-   "478.l.39751.t.11": -4.33
+   "478.l.39751.t.7": -6.48,
+   "478.l.39751.t.1": 6.82,
+   "478.l.39751.t.6": 2.1,
+   "478.l.39751.t.10": 4.07,
+   "478.l.39751.t.12": -5.78,
+   "478.l.39751.t.9": 0.43,
+   "478.l.39751.t.4": 7.55,
+   "478.l.39751.t.3": 5.2,
+   "478.l.39751.t.8": -2.53,
+   "478.l.39751.t.2": 3.42,
+   "478.l.39751.t.5": -10.59,
+   "478.l.39751.t.11": -4.21
   },
   "leaders": {
    "5": {
-    "team": "478.l.39751.t.11",
-    "value": 0.565
+    "team": "478.l.39751.t.8",
+    "value": 0.611
    },
    "8": {
-    "team": "478.l.39751.t.5",
-    "value": 0.958
+    "team": "478.l.39751.t.10",
+    "value": 1.0
    },
    "10": {
+    "team": "478.l.39751.t.4",
+    "value": 11.0
+   },
+   "11": {
+    "team": "478.l.39751.t.10",
+    "value": 0.462
+   },
+   "12": {
+    "team": "478.l.39751.t.4",
+    "value": 104.0
+   },
+   "13": {
+    "team": "478.l.39751.t.4",
+    "value": 13.0
+   },
+   "14": {
     "team": "478.l.39751.t.1",
     "value": 25.0
    },
-   "11": {
-    "team": "478.l.39751.t.11",
-    "value": 0.467
-   },
-   "12": {
-    "team": "478.l.39751.t.1",
-    "value": 165.0
-   },
-   "13": {
-    "team": "478.l.39751.t.12",
-    "value": 21.0
-   },
-   "14": {
-    "team": "478.l.39751.t.9",
-    "value": 55.0
-   },
    "16": {
-    "team": "478.l.39751.t.1",
-    "value": 47.0
+    "team": "478.l.39751.t.9",
+    "value": 33.0
    },
    "17": {
-    "team": "478.l.39751.t.1",
-    "value": 14.0
+    "team": "478.l.39751.t.3",
+    "value": 10.0
    },
    "18": {
     "team": "478.l.39751.t.1",
-    "value": 12.0
+    "value": 6.0
    },
    "19": {
-    "team": "478.l.39751.t.11",
-    "value": 8.0
+    "team": "478.l.39751.t.7",
+    "value": 1.0
    }
   }
  },
- "bench": [
-  {
-   "team": "478.l.39751.t.1",
-   "players": 1,
-   "wasted_pts": 37.0,
-   "top_player": "Darius Acuff Jr.",
-   "top_pts": 37.0
-  },
-  {
-   "team": "478.l.39751.t.9",
-   "players": 1,
-   "wasted_pts": 16.0,
-   "top_player": "Kel'el Ware",
-   "top_pts": 16.0
-  },
-  {
-   "team": "478.l.39751.t.12",
-   "players": 1,
-   "wasted_pts": 11.0,
-   "top_player": "Max Strus",
-   "top_pts": 11.0
-  }
- ],
+ "bench": [],
  "weeks_played": 9,
  "gauntlet": {
   "weeks": [
@@ -5404,6 +6087,183 @@
      "478.l.39751.t.8": "478.l.39751.t.9",
      "478.l.39751.t.9": "478.l.39751.t.8"
     }
+   },
+   {
+    "week": 10,
+    "live": true,
+    "through": "2026-12-28",
+    "lines": {
+     "478.l.39751.t.1": {
+      "5": 0.429,
+      "8": 0.765,
+      "10": 10.0,
+      "11": 0.4,
+      "12": 77.0,
+      "13": 7.0,
+      "14": 25.0,
+      "16": 22.0,
+      "17": 5.0,
+      "18": 6.0,
+      "19": 14.0
+     },
+     "478.l.39751.t.6": {
+      "5": 0.51,
+      "8": 0.667,
+      "10": 9.0,
+      "11": 0.45,
+      "12": 69.0,
+      "13": 4.0,
+      "14": 15.0,
+      "16": 18.0,
+      "17": 2.0,
+      "18": 1.0,
+      "19": 5.0
+     },
+     "478.l.39751.t.2": {
+      "5": 0.488,
+      "8": 0.9,
+      "10": 6.0,
+      "11": 0.429,
+      "12": 55.0,
+      "13": 4.0,
+      "14": 17.0,
+      "16": 13.0,
+      "17": 4.0,
+      "18": 4.0,
+      "19": 7.0
+     },
+     "478.l.39751.t.8": {
+      "5": 0.611,
+      "8": 0.6,
+      "10": 0.0,
+      "11": 0.0,
+      "12": 31.0,
+      "13": 11.0,
+      "14": 22.0,
+      "16": 8.0,
+      "17": 3.0,
+      "18": 0.0,
+      "19": 3.0
+     },
+     "478.l.39751.t.3": {
+      "5": 0.483,
+      "8": 0.471,
+      "10": 9.0,
+      "11": 0.45,
+      "12": 73.0,
+      "13": 11.0,
+      "14": 17.0,
+      "16": 13.0,
+      "17": 10.0,
+      "18": 1.0,
+      "19": 6.0
+     },
+     "478.l.39751.t.7": {
+      "5": 0.5,
+      "8": null,
+      "10": 3.0,
+      "11": 0.429,
+      "12": 15.0,
+      "13": 0.0,
+      "14": 0.0,
+      "16": 1.0,
+      "17": 1.0,
+      "18": 0.0,
+      "19": 1.0
+     },
+     "478.l.39751.t.4": {
+      "5": 0.548,
+      "8": 0.722,
+      "10": 11.0,
+      "11": 0.393,
+      "12": 104.0,
+      "13": 13.0,
+      "14": 18.0,
+      "16": 23.0,
+      "17": 7.0,
+      "18": 1.0,
+      "19": 16.0
+     },
+     "478.l.39751.t.9": {
+      "5": 0.457,
+      "8": 0.583,
+      "10": 6.0,
+      "11": 0.231,
+      "12": 94.0,
+      "13": 3.0,
+      "14": 16.0,
+      "16": 33.0,
+      "17": 3.0,
+      "18": 4.0,
+      "19": 22.0
+     },
+     "478.l.39751.t.5": {
+      "5": 0.222,
+      "8": 1.0,
+      "10": 1.0,
+      "11": 0.111,
+      "12": 14.0,
+      "13": 0.0,
+      "14": 2.0,
+      "16": 2.0,
+      "17": 1.0,
+      "18": 0.0,
+      "19": 3.0
+     },
+     "478.l.39751.t.10": {
+      "5": 0.543,
+      "8": 1.0,
+      "10": 6.0,
+      "11": 0.462,
+      "12": 62.0,
+      "13": 6.0,
+      "14": 10.0,
+      "16": 14.0,
+      "17": 2.0,
+      "18": 3.0,
+      "19": 3.0
+     },
+     "478.l.39751.t.11": {
+      "5": 0.4,
+      "8": 0.778,
+      "10": 3.0,
+      "11": 0.188,
+      "12": 45.0,
+      "13": 5.0,
+      "14": 6.0,
+      "16": 7.0,
+      "17": 3.0,
+      "18": 1.0,
+      "19": 3.0
+     },
+     "478.l.39751.t.12": {
+      "5": 0.533,
+      "8": 0.5,
+      "10": 3.0,
+      "11": 0.375,
+      "12": 23.0,
+      "13": 1.0,
+      "14": 3.0,
+      "16": 10.0,
+      "17": 2.0,
+      "18": 0.0,
+      "19": 3.0
+     }
+    },
+    "opp": {
+     "478.l.39751.t.1": "478.l.39751.t.6",
+     "478.l.39751.t.6": "478.l.39751.t.1",
+     "478.l.39751.t.2": "478.l.39751.t.8",
+     "478.l.39751.t.8": "478.l.39751.t.2",
+     "478.l.39751.t.3": "478.l.39751.t.7",
+     "478.l.39751.t.7": "478.l.39751.t.3",
+     "478.l.39751.t.4": "478.l.39751.t.9",
+     "478.l.39751.t.9": "478.l.39751.t.4",
+     "478.l.39751.t.5": "478.l.39751.t.10",
+     "478.l.39751.t.10": "478.l.39751.t.5",
+     "478.l.39751.t.11": "478.l.39751.t.12",
+     "478.l.39751.t.12": "478.l.39751.t.11"
+    }
    }
   ]
  },
@@ -5894,50 +6754,46 @@
   "num_playoff_teams": 6,
   "reg_end": 18
  },
- "night_week": 9,
+ "night_week": 10,
  "picks": null,
  "recap": {
-  "headline": "Suggs To Be You Waived Into Glory",
-  "subhead": "Week 9 closed with Suggs to be you stealing a win from Thug Life on pickups, while theInfamous left 37 points on the bench and still ran MONSTARS out of the building.",
+  "headline": "MONSTARS Shut Out By Mambas",
+  "subhead": "MONSTARS \u2604\ufe0f are 0-9 on the week while Thug Life let a free Peyton Watson walk and then got buried by Gopher Gold.",
   "body": [],
   "zingers": [
    {
-    "team": "Suggs to be you",
-    "line": "Suggs to be you beat Thug Life 6-5 on the back of Tristan da Silva and Brook Lopez, two waiver pickups that swung the whole matchup."
+    "team": "MONSTARS \u2604\ufe0f",
+    "line": "MONSTARS \u2604\ufe0f are 0-9 against White Mambas and punting DREB and ST doesn't explain a shutout, it confesses to one."
    },
    {
     "team": "Thug Life",
-    "line": "Thug Life lost by one category to Suggs to be you, the unluckiest team in the league, and left Kel'el Ware's 16 points on the bench."
-   },
-   {
-    "team": "theInfamous",
-    "line": "theInfamous benched Darius Acuff Jr. for 37 points and 4 threes, then won 9-2 anyway, which is the only reason nobody is laughing."
-   },
-   {
-    "team": "Adam Silver Dez Nuts",
-    "line": "Adam Silver Dez Nuts parked Max Strus on the bench for 11 points, 9 boards and 4 steals while getting flattened 8-2 by Gopher Gold."
+    "line": "Thug Life cut Peyton Watson for nobody, and he has dropped 20 points and four threes for White Mambas since."
    },
    {
     "team": "Gopher Gold",
-    "line": "Gopher Gold beat Adam Silver Dez Nuts 8-2 behind Tyrese Maxey's 39 points and seven threes, then wins the privilege of facing Thug Life."
+    "line": "Gopher Gold lead Thug Life 9-2 because Payton Pritchard hit seven threes and Jakob Poeltl shot 10-of-11, no pickup required."
    },
    {
     "team": "Zero Fox Given",
-    "line": "Zero Fox Given got 27 points and 3 threes from Giannis and still dropped to LeParth James, who face-planted through a 4-12 Deni Avdija night."
+    "line": "Zero Fox Given lead Adam Silver Dez Nuts 6-3 with 30 starts left against 42, so that lead is on a short leash."
    },
    {
-    "team": "MONSTARS \u2604\ufe0f",
-    "line": "MONSTARS \u2604\ufe0f punted DREB and steals, took a 9-2 loss from theInfamous, and now sits at the bottom of the power rankings."
+    "team": "Suggs to be you",
+    "line": "Suggs to be you went 4-6-1 against Da Don Da Beard & Da Klaw, and Rudy Gobert's 20 boards still couldn't save it."
+   },
+   {
+    "team": "LeParth James",
+    "line": "LeParth James are the luckiest team in the league and still trail theInfamous 8-3 with four fewer starts left."
    }
   ],
   "night": [
-   "Tyrese Maxey, Gopher Gold: 39 PTS, 8 AST, 7 3PTM, 3 STL. Best line of the night, and it came attached to an 8-2 beating of Adam Silver Dez Nuts.",
-   "Andrew Nembhard, Suggs to be you: 2 PTS, 7 AST on 0-7 shooting. Seven misses with no makes, and his team still beat Thug Life on the night.",
-   "Darius Acuff Jr. sat on theInfamous's bench and went 37 PTS, 4 3PTM on 13-24 FG. That is 37 points left on the bench.",
-   "Kevin Porter Jr. posted 27 PTS, 8 REB, 4 3PTM on 10-15 FG and is still on the wire. Twelve managers looked at that and shrugged.",
-   "Gopher Gold had the best night at 8-2-1 against Adam Silver Dez Nuts. LeParth James had the worst, going 6-4-1 over Zero Fox Given with an Avdija brick."
+   "Payton Pritchard went 28 points, seven threes, 10-16 FG for Gopher Gold, the best line of the night and the reason Thug Life got buried.",
+   "Yaxel Lendeborg shot 7-for-20 for 16 points for Gopher Gold, the ugliest brick of a night they still won 8-2-1.",
+   "Nobody left a star on the bench last night, so nobody has a lineup excuse. Everyone saw those numbers coming.",
+   "Brandon Williams dropped 34 points on 9-15 FG and is still on the wire. Herbert Jones (5 STL, 3 BLK) and Sam Merrill (five threes) too. Twelve managers slept on it.",
+   "Suggs to be you had the best night at 4-6-1 against Da Don Da Beard & Da Klaw. Thug Life had the worst, losing 2-8-1 to Gopher Gold."
   ],
   "by": "claude"
  },
- "generated_at": "2026-12-28T05:05-05:00"
+ "generated_at": "2026-12-29T05:05-05:00"
 }
