@@ -1,97 +1,97 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "week": 10,
  "sample": false,
- "generated_at": "2026-12-30T18:55-05:00",
+ "generated_at": "2026-12-31T18:55-05:00",
  "matchups": [
   {
    "a": "478.l.39751.t.1",
    "b": "478.l.39751.t.6",
    "score": [
-    4,
     7,
+    4,
     0
    ],
    "cats": [
     {
      "cat": "5",
-     "a": 0.393,
-     "b": 0.5,
+     "a": 0.466,
+     "b": 0.488,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": 0.774,
-     "b": 0.86,
+     "a": 0.761,
+     "b": 0.836,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "10",
-     "a": 21.0,
-     "b": 24.0,
-     "lead": "b",
-     "swing": false
+     "a": 38.0,
+     "b": 37.0,
+     "lead": "a",
+     "swing": true
     },
     {
      "cat": "11",
-     "a": 0.457,
-     "b": 0.462,
+     "a": 0.409,
+     "b": 0.42,
      "lead": "b",
      "swing": true
     },
     {
      "cat": "12",
-     "a": 133.0,
-     "b": 189.0,
-     "lead": "b",
-     "swing": false
+     "a": 314.0,
+     "b": 298.0,
+     "lead": "a",
+     "swing": true
     },
     {
      "cat": "13",
-     "a": 17.0,
-     "b": 12.0,
+     "a": 29.0,
+     "b": 24.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "14",
-     "a": 46.0,
-     "b": 47.0,
-     "lead": "b",
-     "swing": true
-    },
-    {
-     "cat": "16",
-     "a": 47.0,
-     "b": 43.0,
+     "a": 93.0,
+     "b": 68.0,
      "lead": "a",
      "swing": false
     },
     {
+     "cat": "16",
+     "a": 80.0,
+     "b": 77.0,
+     "lead": "a",
+     "swing": true
+    },
+    {
      "cat": "17",
-     "a": 10.0,
-     "b": 7.0,
+     "a": 24.0,
+     "b": 18.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "18",
-     "a": 9.0,
-     "b": 7.0,
+     "a": 17.0,
+     "b": 9.0,
      "lead": "a",
-     "swing": true
+     "swing": false
     },
     {
      "cat": "19",
-     "a": 26.0,
-     "b": 15.0,
+     "a": 46.0,
+     "b": 31.0,
      "lead": "b",
      "swing": false
     }
    ],
-   "swings": 3
+   "swings": 4
   },
   {
    "a": "478.l.39751.t.2",
@@ -105,82 +105,82 @@
     {
      "cat": "5",
      "a": 0.445,
-     "b": 0.45,
+     "b": 0.448,
      "lead": "b",
      "swing": true
     },
     {
      "cat": "8",
-     "a": 0.805,
-     "b": 0.762,
+     "a": 0.881,
+     "b": 0.805,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "10",
-     "a": 27.0,
-     "b": 12.0,
+     "a": 47.0,
+     "b": 21.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "11",
-     "a": 0.409,
-     "b": 0.261,
+     "a": 0.443,
+     "b": 0.256,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "12",
-     "a": 190.0,
-     "b": 178.0,
+     "a": 332.0,
+     "b": 317.0,
      "lead": "a",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "13",
-     "a": 7.0,
-     "b": 28.0,
+     "a": 16.0,
+     "b": 46.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "14",
-     "a": 36.0,
-     "b": 59.0,
+     "a": 65.0,
+     "b": 105.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "16",
-     "a": 43.0,
-     "b": 51.0,
+     "a": 85.0,
+     "b": 90.0,
      "lead": "b",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "17",
-     "a": 13.0,
-     "b": 11.0,
+     "a": 19.0,
+     "b": 18.0,
      "lead": "a",
      "swing": true
     },
     {
      "cat": "18",
-     "a": 9.0,
-     "b": 12.0,
+     "a": 14.0,
+     "b": 21.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "19",
-     "a": 15.0,
-     "b": 19.0,
+     "a": 28.0,
+     "b": 38.0,
      "lead": "a",
      "swing": false
     }
    ],
-   "swings": 2
+   "swings": 4
   },
   {
    "a": "478.l.39751.t.3",
@@ -193,172 +193,83 @@
    "cats": [
     {
      "cat": "5",
-     "a": 0.468,
-     "b": 0.445,
+     "a": 0.466,
+     "b": 0.441,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "8",
-     "a": 0.657,
-     "b": 0.75,
+     "a": 0.708,
+     "b": 0.711,
      "lead": "b",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "10",
-     "a": 23.0,
-     "b": 12.0,
+     "a": 34.0,
+     "b": 30.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "11",
-     "a": 0.442,
-     "b": 0.3,
+     "a": 0.41,
+     "b": 0.306,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "12",
-     "a": 176.0,
-     "b": 125.0,
+     "a": 305.0,
+     "b": 270.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "13",
-     "a": 14.0,
-     "b": 10.0,
-     "lead": "a",
-     "swing": false
+     "a": 25.0,
+     "b": 25.0,
+     "lead": "tie",
+     "swing": true
     },
     {
      "cat": "14",
-     "a": 40.0,
-     "b": 45.0,
+     "a": 77.0,
+     "b": 94.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "16",
-     "a": 38.0,
-     "b": 38.0,
-     "lead": "tie",
+     "a": 62.0,
+     "b": 63.0,
+     "lead": "b",
      "swing": true
     },
     {
      "cat": "17",
-     "a": 19.0,
-     "b": 10.0,
+     "a": 29.0,
+     "b": 24.0,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "18",
      "a": 4.0,
-     "b": 10.0,
+     "b": 19.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "19",
-     "a": 16.0,
-     "b": 12.0,
-     "lead": "b",
-     "swing": false
-    }
-   ],
-   "swings": 1
-  },
-  {
-   "a": "478.l.39751.t.4",
-   "b": "478.l.39751.t.9",
-   "score": [
-    9,
-    2,
-    0
-   ],
-   "cats": [
-    {
-     "cat": "5",
-     "a": 0.504,
-     "b": 0.464,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "8",
-     "a": 0.649,
-     "b": 0.69,
-     "lead": "b",
-     "swing": false
-    },
-    {
-     "cat": "10",
-     "a": 19.0,
-     "b": 8.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "11",
-     "a": 0.373,
-     "b": 0.2,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "12",
-     "a": 175.0,
-     "b": 153.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "13",
-     "a": 24.0,
-     "b": 18.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "14",
-     "a": 51.0,
-     "b": 48.0,
-     "lead": "a",
-     "swing": true
-    },
-    {
-     "cat": "16",
-     "a": 56.0,
-     "b": 46.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "17",
-     "a": 13.0,
-     "b": 6.0,
-     "lead": "a",
-     "swing": false
-    },
-    {
-     "cat": "18",
-     "a": 7.0,
-     "b": 10.0,
-     "lead": "b",
-     "swing": false
-    },
-    {
-     "cat": "19",
-     "a": 24.0,
+     "a": 30.0,
      "b": 31.0,
      "lead": "a",
-     "swing": false
+     "swing": true
     }
    ],
-   "swings": 1
+   "swings": 4
   },
   {
    "a": "478.l.39751.t.11",
@@ -371,78 +282,78 @@
    "cats": [
     {
      "cat": "5",
-     "a": 0.429,
-     "b": 0.511,
+     "a": 0.485,
+     "b": 0.5,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": 0.756,
-     "b": 0.696,
+     "a": 0.788,
+     "b": 0.734,
      "lead": "a",
      "swing": false
     },
     {
      "cat": "10",
-     "a": 13.0,
-     "b": 16.0,
+     "a": 23.0,
+     "b": 24.0,
      "lead": "b",
-     "swing": false
+     "swing": true
     },
     {
      "cat": "11",
-     "a": 0.317,
-     "b": 0.364,
+     "a": 0.359,
+     "b": 0.381,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
-     "a": 137.0,
-     "b": 188.0,
+     "a": 233.0,
+     "b": 279.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "13",
-     "a": 15.0,
-     "b": 13.0,
+     "a": 29.0,
+     "b": 26.0,
      "lead": "a",
-     "swing": true
+     "swing": false
     },
     {
      "cat": "14",
-     "a": 29.0,
-     "b": 43.0,
+     "a": 43.0,
+     "b": 76.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "16",
-     "a": 29.0,
-     "b": 39.0,
+     "a": 50.0,
+     "b": 76.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "17",
-     "a": 9.0,
-     "b": 18.0,
+     "a": 12.0,
+     "b": 21.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "18",
      "a": 3.0,
-     "b": 6.0,
+     "b": 11.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "19",
-     "a": 15.0,
-     "b": 22.0,
+     "a": 23.0,
+     "b": 33.0,
      "lead": "a",
      "swing": false
     }
@@ -450,88 +361,177 @@
    "swings": 1
   },
   {
-   "a": "478.l.39751.t.5",
-   "b": "478.l.39751.t.10",
+   "a": "478.l.39751.t.4",
+   "b": "478.l.39751.t.9",
    "score": [
-    2,
-    9,
+    10,
+    1,
     0
    ],
    "cats": [
     {
      "cat": "5",
-     "a": 0.384,
-     "b": 0.5,
+     "a": 0.546,
+     "b": 0.473,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "8",
+     "a": 0.648,
+     "b": 0.734,
+     "lead": "b",
+     "swing": false
+    },
+    {
+     "cat": "10",
+     "a": 34.0,
+     "b": 28.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "11",
+     "a": 0.37,
+     "b": 0.298,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "12",
+     "a": 389.0,
+     "b": 355.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "13",
+     "a": 38.0,
+     "b": 26.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "14",
+     "a": 108.0,
+     "b": 96.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "16",
+     "a": 93.0,
+     "b": 85.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "17",
+     "a": 32.0,
+     "b": 17.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "18",
+     "a": 18.0,
+     "b": 14.0,
+     "lead": "a",
+     "swing": false
+    },
+    {
+     "cat": "19",
+     "a": 44.0,
+     "b": 53.0,
+     "lead": "a",
+     "swing": false
+    }
+   ],
+   "swings": 0
+  },
+  {
+   "a": "478.l.39751.t.5",
+   "b": "478.l.39751.t.10",
+   "score": [
+    1,
+    10,
+    0
+   ],
+   "cats": [
+    {
+     "cat": "5",
+     "a": 0.424,
+     "b": 0.476,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "8",
-     "a": 0.923,
-     "b": 0.882,
-     "lead": "a",
+     "a": 0.848,
+     "b": 0.891,
+     "lead": "b",
      "swing": false
     },
     {
      "cat": "10",
-     "a": 10.0,
-     "b": 20.0,
+     "a": 25.0,
+     "b": 38.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "11",
-     "a": 0.294,
-     "b": 0.426,
+     "a": 0.329,
+     "b": 0.392,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "12",
-     "a": 78.0,
-     "b": 167.0,
+     "a": 208.0,
+     "b": 321.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "13",
-     "a": 4.0,
-     "b": 15.0,
+     "a": 11.0,
+     "b": 24.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "14",
-     "a": 23.0,
-     "b": 53.0,
+     "a": 52.0,
+     "b": 78.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "16",
-     "a": 14.0,
-     "b": 46.0,
+     "a": 37.0,
+     "b": 88.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "17",
-     "a": 1.0,
-     "b": 14.0,
+     "a": 6.0,
+     "b": 18.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "18",
-     "a": 0.0,
-     "b": 8.0,
+     "a": 3.0,
+     "b": 13.0,
      "lead": "b",
      "swing": false
     },
     {
      "cat": "19",
-     "a": 12.0,
-     "b": 26.0,
+     "a": 19.0,
+     "b": 49.0,
      "lead": "a",
      "swing": false
     }
@@ -542,7 +542,12 @@
  "lineups": {
   "478.l.39751.t.7": {
    "benched_with_game": [],
-   "starting_out": [],
+   "starting_out": [
+    {
+     "player": "OG Anunoby",
+     "status": "O"
+    }
+   ],
    "empty_slots": 0,
    "schedule_known": true
   },
@@ -554,40 +559,30 @@
   },
   "478.l.39751.t.6": {
    "benched_with_game": [],
-   "starting_out": [
-    {
-     "player": "Saddiq Bey",
-     "status": "O"
-    }
-   ],
+   "starting_out": [],
    "empty_slots": 0,
    "schedule_known": true
   },
   "478.l.39751.t.10": {
    "benched_with_game": [],
-   "starting_out": [
-    {
-     "player": "Michael Porter Jr.",
-     "status": "O"
-    }
-   ],
+   "starting_out": [],
    "empty_slots": 0,
    "schedule_known": true
   },
   "478.l.39751.t.12": {
    "benched_with_game": [],
-   "starting_out": [
-    {
-     "player": "Immanuel Quickley",
-     "status": "O"
-    }
-   ],
+   "starting_out": [],
    "empty_slots": 1,
    "schedule_known": true
   },
   "478.l.39751.t.9": {
    "benched_with_game": [],
-   "starting_out": [],
+   "starting_out": [
+    {
+     "player": "Walker Kessler",
+     "status": "O"
+    }
+   ],
    "empty_slots": 0,
    "schedule_known": true
   },
@@ -595,7 +590,7 @@
    "benched_with_game": [],
    "starting_out": [
     {
-     "player": "LeBron James",
+     "player": "Zion Williamson",
      "status": "O"
     }
    ],
@@ -605,23 +600,23 @@
   "478.l.39751.t.3": {
    "benched_with_game": [],
    "starting_out": [],
-   "empty_slots": 1,
+   "empty_slots": 0,
    "schedule_known": true
   },
   "478.l.39751.t.8": {
    "benched_with_game": [],
-   "starting_out": [
-    {
-     "player": "Kevin Durant",
-     "status": "O"
-    }
-   ],
+   "starting_out": [],
    "empty_slots": 0,
    "schedule_known": true
   },
   "478.l.39751.t.2": {
    "benched_with_game": [],
-   "starting_out": [],
+   "starting_out": [
+    {
+     "player": "Joan Beringer",
+     "status": "O"
+    }
+   ],
    "empty_slots": 0,
    "schedule_known": true
   },
@@ -629,11 +624,7 @@
    "benched_with_game": [],
    "starting_out": [
     {
-     "player": "Darius Garland",
-     "status": "O"
-    },
-    {
-     "player": "Scottie Barnes",
+     "player": "De'Andre Hunter",
      "status": "O"
     },
     {
@@ -648,12 +639,12 @@
    "benched_with_game": [],
    "starting_out": [
     {
-     "player": "Kyrie Irving",
+     "player": "Kyshawn George",
      "status": "O"
     },
     {
-     "player": "Kyshawn George",
-     "status": "O"
+     "player": "DeMar DeRozan",
+     "status": "NA"
     },
     {
      "player": "Draymond Green",
@@ -666,73 +657,103 @@
  },
  "moves_today": [
   {
-   "id": "478.l.39751.tr.403",
-   "ts": 1798662940,
-   "kind": "add",
-   "team": "478.l.39751.t.6",
-   "source": "freeagents",
-   "faab": null,
-   "pk": "478.p.10292",
-   "player": "Ryan Dunn"
-  },
-  {
-   "id": "478.l.39751.tr.402",
-   "ts": 1798636570,
+   "id": "478.l.39751.tr.409",
+   "ts": 1798721950,
    "kind": "add",
    "team": "478.l.39751.t.10",
    "source": "freeagents",
+   "faab": null,
+   "pk": "478.p.6754",
+   "player": "Julian Champagnie"
+  },
+  {
+   "id": "478.l.39751.tr.409",
+   "ts": 1798721950,
+   "kind": "drop",
+   "team": "478.l.39751.t.10",
+   "source": "team",
    "faab": null,
    "pk": "478.p.6791",
    "player": "Dominick Barlow"
   },
   {
-   "id": "478.l.39751.tr.402",
-   "ts": 1798636570,
-   "kind": "drop",
-   "team": "478.l.39751.t.10",
-   "source": "team",
-   "faab": null,
-   "pk": "478.p.10312",
-   "player": "Pelle Larsson"
-  },
-  {
-   "id": "478.l.39751.tr.401",
-   "ts": 1798630816,
+   "id": "478.l.39751.tr.408",
+   "ts": 1798717083,
    "kind": "add",
-   "team": "478.l.39751.t.1",
+   "team": "478.l.39751.t.2",
    "source": "freeagents",
    "faab": null,
-   "pk": "478.p.6030",
-   "player": "Kevin Huerter"
+   "pk": "478.p.10460",
+   "player": "Joan Beringer"
   },
   {
-   "id": "478.l.39751.tr.401",
-   "ts": 1798630816,
+   "id": "478.l.39751.tr.407",
+   "ts": 1798705110,
+   "kind": "add",
+   "team": "478.l.39751.t.12",
+   "source": "freeagents",
+   "faab": null,
+   "pk": "478.p.6412",
+   "player": "Precious Achiuwa"
+  },
+  {
+   "id": "478.l.39751.tr.407",
+   "ts": 1798705110,
    "kind": "drop",
-   "team": "478.l.39751.t.1",
+   "team": "478.l.39751.t.12",
    "source": "team",
    "faab": null,
-   "pk": "478.p.5754",
-   "player": "Alex Caruso"
+   "pk": "478.p.5958",
+   "player": "Deandre Ayton"
+  },
+  {
+   "id": "478.l.39751.tr.406",
+   "ts": 1798704397,
+   "kind": "drop",
+   "team": "478.l.39751.t.2",
+   "source": "team",
+   "faab": null,
+   "pk": "478.p.4896",
+   "player": "Kawhi Leonard"
+  },
+  {
+   "id": "478.l.39751.tr.405",
+   "ts": 1798704172,
+   "kind": "add",
+   "team": "478.l.39751.t.2",
+   "source": "freeagents",
+   "faab": null,
+   "pk": "478.p.6694",
+   "player": "Keegan Murray"
+  },
+  {
+   "id": "478.l.39751.tr.405",
+   "ts": 1798704172,
+   "kind": "drop",
+   "team": "478.l.39751.t.2",
+   "source": "team",
+   "faab": null,
+   "pk": "478.p.10289",
+   "player": "Yves Missi"
   }
  ],
- "headline": "Zero Fox Starts Three Ghosts",
+ "headline": "Zero Fox Given Starts Three Ghosts",
  "zingers": [
   {
    "team": "Zero Fox Given",
-   "line": "Kyrie Irving, Kyshawn George and Draymond Green are all out and all starting, so Zero Fox is playing OREB with three ghosts."
+   "line": "Kyshawn George is out, Draymond Green is out, DeMar DeRozan is not active, and all three sit in the lineup while Zero Fox trails 3-8."
+  },
+  {
+   "team": "Da Don Da Beard & Da Klaw",
+   "line": "Cut Kawhi Leonard, grabbed Joan Beringer, and started him while he's listed out, all while clinging to a 6-5 lead."
   },
   {
    "team": "MONSTARS \u2604\ufe0f",
-   "line": "Darius Garland, Scottie Barnes and Jalen Smith are all out tonight, and MONSTARS started them anyway, down 9-2 to White Mambas."
+   "line": "De'Andre Hunter and Jalen Smith are both out and both starting, which is how you get swept 1-10 without a fight."
   },
   {
    "team": "Gopher Gold",
-   "line": "Gopher Gold leads Thug Life 9-2 and still started an out LeBron James, which is how you make a blowout interesting."
-  },
-  {
-   "team": "Suggs to be you",
-   "line": "Suggs to be you clings to a 5-6 deficit in FG% with Kevin Durant listed out and still locked in the lineup."
+   "line": "Gopher Gold leads Thug Life 10-1 and still starts an out Zion Williamson. That's called flexing on your own roster."
   }
  ],
  "by": "claude"
