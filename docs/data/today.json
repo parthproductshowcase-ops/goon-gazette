@@ -2,11 +2,11 @@
  "date": "2026-12-31",
  "week": 10,
  "sample": false,
- "generated_at": "2026-12-31T23:35-05:00",
- "as_of": "11:35pm",
- "update": 12,
+ "generated_at": "2027-01-01T00:05-05:00",
+ "as_of": "12:05am",
+ "update": 13,
  "updates": 15,
- "final": false,
+ "final": true,
  "cats": [
   {
    "id": "5",
@@ -208,7 +208,7 @@
     {
      "cat": "19",
      "a": 53.0,
-     "b": 36.0,
+     "b": 37.0,
      "lead": "b",
      "swing": false
     }
@@ -370,8 +370,7 @@
      "a": 113.0,
      "b": 116.0,
      "lead": "b",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     },
     {
      "cat": "16",
@@ -405,8 +404,8 @@
    "swings": 3,
    "prev_score": [
     7,
-    3,
-    1
+    4,
+    0
    ]
   },
   {
@@ -531,8 +530,7 @@
      "a": 29.0,
      "b": 28.0,
      "lead": "a",
-     "swing": true,
-     "flip": "tie"
+     "swing": true
     },
     {
      "cat": "11",
@@ -571,7 +569,7 @@
     },
     {
      "cat": "17",
-     "a": 17.0,
+     "a": 16.0,
      "b": 25.0,
      "lead": "b",
      "swing": false
@@ -593,9 +591,9 @@
    ],
    "swings": 2,
    "prev_score": [
-    2,
+    3,
     8,
-    1
+    0
    ]
   },
   {
@@ -693,26 +691,7 @@
    ]
   }
  ],
- "flips": [
-  {
-   "a": "478.l.39751.t.4",
-   "b": "478.l.39751.t.9",
-   "cat": "14",
-   "was": "tie",
-   "now": "b",
-   "a_val": 113.0,
-   "b_val": 116.0
-  },
-  {
-   "a": "478.l.39751.t.11",
-   "b": "478.l.39751.t.12",
-   "cat": "10",
-   "was": "tie",
-   "now": "a",
-   "a_val": 29.0,
-   "b_val": 28.0
-  }
- ],
+ "flips": [],
  "games": [
   {
    "teams": [
@@ -808,7 +787,7 @@
     111
    ],
    "state": "post",
-   "clock": "12:00",
+   "clock": "0.0",
    "period": 4,
    "detail": "Final"
   },
@@ -832,13 +811,13 @@
     "PHX"
    ],
    "score": [
-    100,
-    120
+    102,
+    121
    ],
-   "state": "in",
-   "clock": "2:12",
+   "state": "post",
+   "clock": "0.0",
    "period": 4,
-   "detail": "2:12 - 4th"
+   "detail": "Final"
   }
  ],
  "lines": [
@@ -848,7 +827,7 @@
    "slot": "C",
    "nba": "MIL",
    "benched": false,
-   "value": 9.44,
+   "value": 9.45,
    "z": {
     "5": 2.06,
     "8": -0.0,
@@ -1211,7 +1190,7 @@
    "slot": "SF",
    "nba": "DEN",
    "benched": false,
-   "value": 6.41,
+   "value": 6.42,
    "z": {
     "5": 1.11,
     "8": 0.77,
@@ -1341,7 +1320,7 @@
   },
   {
    "team": "478.l.39751.t.6",
-   "value": 6.7,
+   "value": 6.1,
    "played": 8,
    "with_game": 8,
    "bench_value": 0,
@@ -1366,19 +1345,6 @@
    "rank": 5
   },
   {
-   "team": "478.l.39751.t.11",
-   "value": 2.8,
-   "played": 5,
-   "with_game": 7,
-   "bench_value": -4.4,
-   "top": [
-    "Donovan Mitchell",
-    "Danny Wolf",
-    "Giannis Antetokounmpo"
-   ],
-   "rank": 6
-  },
-  {
    "team": "478.l.39751.t.5",
    "value": 2.5,
    "played": 6,
@@ -1388,6 +1354,19 @@
     "Cameron Johnson",
     "Zach LaVine",
     "Darius Garland"
+   ],
+   "rank": 6
+  },
+  {
+   "team": "478.l.39751.t.11",
+   "value": 1.9,
+   "played": 5,
+   "with_game": 7,
+   "bench_value": -4.4,
+   "top": [
+    "Donovan Mitchell",
+    "Danny Wolf",
+    "Giannis Antetokounmpo"
    ],
    "rank": 7
   },
@@ -1457,13 +1436,13 @@
    "rank": 12
   }
  ],
- "headline": "Thug Life's Bigs Bully Gopher Gold",
+ "headline": "Thug Life Feasting While Everyone Else Watches",
  "notes": [
-  "DREB flipped to Thug Life as Kel'el Ware dropped 29 and 13 with five threes, while Gopher Gold still leads 7-4 so far.",
-  "Donovan Mitchell's 42 points on 16-26 shooting flipped 3PTM to Zero Fox Given, yet Adam Silver Dez Nuts still lead 8-3 right now.",
-  "Kel'el Ware and Karl-Anthony Towns give Thug Life 53 points and 33 boards between them, and they're still trailing Gopher Gold.",
-  "Brandon Ingram shot 4-12 for Zero Fox Given while Mitchell went nuclear. Someone on that roster is dragging the whole operation down.",
-  "Suggs to be you got 20 and 16 with 4 blocks from Rudy Gobert and still sit down 8-3 so far."
+  "Thug Life owns the night's top two lines: Kel'el Ware's 29 points and five threes, plus Karl-Anthony Towns' 24 and 20 boards.",
+  "Donovan Mitchell dropped 42 points on 16-of-26 shooting for Zero Fox Given, who still trail Adam Silver Dez Nuts 3-8 right now.",
+  "Nova Knicks started Ryan Kalkbrenner for an 0-for-1 and Donte DiVincenzo for 3 points on 1-of-5. Wembanyama's 31 can't carry that alone.",
+  "Nickeil Alexander-Walker's 32 points and six threes keep Da Don Da Beard & Da Klaw up 8-3 on Suggs to be you, Gobert's 20 and 16 notwithstanding.",
+  "No leads flipped and the bench is clean tonight, so MONSTARS trailing White Mambas 1-10 is a lineup problem nobody can blame on luck."
  ],
  "gauntlet": {
   "week": 10,
@@ -1494,7 +1473,7 @@
     "16": 89.0,
     "17": 21.0,
     "18": 11.0,
-    "19": 36.0
+    "19": 37.0
    },
    "478.l.39751.t.2": {
     "5": 0.453,
@@ -1609,7 +1588,7 @@
     "13": 34.0,
     "14": 59.0,
     "16": 65.0,
-    "17": 17.0,
+    "17": 16.0,
     "18": 4.0,
     "19": 29.0
    },
@@ -1642,7 +1621,174 @@
    "478.l.39751.t.12": "478.l.39751.t.11"
   }
  },
- "race": null,
+ "race": {
+  "rows": [
+   {
+    "team": "478.l.39751.t.7",
+    "rank": 1,
+    "w": 61,
+    "l": 37,
+    "t": 1,
+    "back": 0.0,
+    "vs_line": -10.0,
+    "playoff_odds": 0.98,
+    "top_seed_odds": 0.377,
+    "proj_w": 114,
+    "odds_move": -0.001
+   },
+   {
+    "team": "478.l.39751.t.1",
+    "rank": 2,
+    "w": 60,
+    "l": 39,
+    "t": 0,
+    "back": 1.5,
+    "vs_line": -8.5,
+    "playoff_odds": 0.931,
+    "top_seed_odds": 0.202,
+    "proj_w": 112,
+    "odds_move": -0.012
+   },
+   {
+    "team": "478.l.39751.t.6",
+    "rank": 3,
+    "w": 59,
+    "l": 38,
+    "t": 2,
+    "back": 1.5,
+    "vs_line": -8.5,
+    "playoff_odds": 0.885,
+    "top_seed_odds": 0.129,
+    "proj_w": 109,
+    "odds_move": 0.023
+   },
+   {
+    "team": "478.l.39751.t.10",
+    "rank": 4,
+    "w": 54,
+    "l": 44,
+    "t": 1,
+    "back": 7.0,
+    "vs_line": -3.0,
+    "playoff_odds": 0.938,
+    "top_seed_odds": 0.18,
+    "proj_w": 111,
+    "odds_move": 0.005
+   },
+   {
+    "team": "478.l.39751.t.12",
+    "rank": 5,
+    "w": 51,
+    "l": 46,
+    "t": 2,
+    "back": 9.5,
+    "vs_line": -0.5,
+    "playoff_odds": 0.743,
+    "top_seed_odds": 0.054,
+    "proj_w": 107,
+    "odds_move": 0.012
+   },
+   {
+    "team": "478.l.39751.t.9",
+    "rank": 6,
+    "w": 51,
+    "l": 47,
+    "t": 1,
+    "back": 10.0,
+    "vs_line": 0.0,
+    "playoff_odds": 0.788,
+    "top_seed_odds": 0.043,
+    "proj_w": 108,
+    "odds_move": 0.035
+   },
+   {
+    "team": "478.l.39751.t.4",
+    "rank": 7,
+    "w": 49,
+    "l": 47,
+    "t": 3,
+    "back": 11.0,
+    "vs_line": 1.0,
+    "playoff_odds": 0.555,
+    "top_seed_odds": 0.015,
+    "proj_w": 104,
+    "odds_move": -0.048
+   },
+   {
+    "team": "478.l.39751.t.3",
+    "rank": 8,
+    "w": 50,
+    "l": 49,
+    "t": 0,
+    "back": 11.5,
+    "vs_line": 1.5,
+    "playoff_odds": 0.155,
+    "top_seed_odds": 0.001,
+    "proj_w": 100,
+    "odds_move": -0.004
+   },
+   {
+    "team": "478.l.39751.t.8",
+    "rank": 9,
+    "w": 48,
+    "l": 50,
+    "t": 1,
+    "back": 13.0,
+    "vs_line": 3.0,
+    "playoff_odds": 0.015,
+    "top_seed_odds": 0.0,
+    "proj_w": 95,
+    "odds_move": -0.014
+   },
+   {
+    "team": "478.l.39751.t.2",
+    "rank": 10,
+    "w": 46,
+    "l": 53,
+    "t": 0,
+    "back": 15.5,
+    "vs_line": 5.5,
+    "playoff_odds": 0.009,
+    "top_seed_odds": 0.0,
+    "proj_w": 93,
+    "odds_move": 0.005
+   },
+   {
+    "team": "478.l.39751.t.5",
+    "rank": 11,
+    "w": 28,
+    "l": 67,
+    "t": 4,
+    "back": 31.5,
+    "vs_line": 21.5,
+    "playoff_odds": 0.0,
+    "top_seed_odds": 0.0,
+    "proj_w": 62,
+    "odds_move": 0.0
+   },
+   {
+    "team": "478.l.39751.t.11",
+    "rank": 12,
+    "w": 29,
+    "l": 69,
+    "t": 1,
+    "back": 32.0,
+    "vs_line": 22.0,
+    "playoff_odds": 0.0,
+    "top_seed_odds": 0.0,
+    "proj_w": 65,
+    "odds_move": 0.0
+   }
+  ],
+  "playoff_teams": 6,
+  "weeks_left": 9,
+  "reg_end": 18,
+  "sims": 2000,
+  "week": 10,
+  "coarse": false,
+  "through": "2026-12-31",
+  "after": "final"
+ },
  "players_current": {
   "week": 10,
   "start": "2026-12-28",
@@ -1654,7 +1800,7 @@
     "name": "Karl-Anthony Towns",
     "team": "478.l.39751.t.9",
     "games": 2,
-    "value": 11.75,
+    "value": 11.77,
     "line": {
      "5": [
       0.571,
@@ -1686,7 +1832,7 @@
     "name": "Dyson Daniels",
     "team": "478.l.39751.t.7",
     "games": 2,
-    "value": 11.14,
+    "value": 11.18,
     "line": {
      "5": [
       0.519,
@@ -1713,7 +1859,7 @@
     "name": "Victor Wembanyama",
     "team": "478.l.39751.t.7",
     "games": 2,
-    "value": 11.08,
+    "value": 11.09,
     "line": {
      "5": [
       0.526,
@@ -1745,7 +1891,7 @@
     "name": "Devin Booker",
     "team": "478.l.39751.t.6",
     "games": 3,
-    "value": 11.04,
+    "value": 10.68,
     "line": {
      "5": [
       0.556,
@@ -1764,7 +1910,7 @@
      "16": 19.0,
      "17": 2.0,
      "18": 0,
-     "19": 9.0
+     "19": 10.0
     },
     "best": [
      "12",
@@ -1777,7 +1923,7 @@
     "name": "Miles Bridges",
     "team": "478.l.39751.t.11",
     "games": 3,
-    "value": 9.66,
+    "value": 9.11,
     "line": {
      "5": [
       0.489,
@@ -1794,7 +1940,7 @@
      "13": 9.0,
      "14": 10.0,
      "16": 13.0,
-     "17": 5.0,
+     "17": 4.0,
      "18": 1.0,
      "19": 4.0
     },
@@ -1841,7 +1987,7 @@
     "name": "Stephon Castle",
     "team": "478.l.39751.t.6",
     "games": 2,
-    "value": 8.26,
+    "value": 8.27,
     "line": {
      "5": [
       0.52,
@@ -1873,7 +2019,7 @@
     "name": "Paul George",
     "team": "478.l.39751.t.3",
     "games": 2,
-    "value": 7.89,
+    "value": 7.91,
     "line": {
      "5": [
       0.548,
@@ -1905,7 +2051,7 @@
     "name": "Luka Don\u010di\u0107",
     "team": "478.l.39751.t.2",
     "games": 2,
-    "value": 7.81,
+    "value": 7.82,
     "line": {
      "5": [
       0.491,
@@ -1937,7 +2083,7 @@
     "name": "Shai Gilgeous-Alexander",
     "team": "478.l.39751.t.12",
     "games": 2,
-    "value": 7.77,
+    "value": 7.79,
     "line": {
      "5": [
       0.527,
@@ -1994,7 +2140,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 3.93,
+    "value": 3.92,
     "line": {
      "5": [
       0.643,
@@ -2044,7 +2190,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 2.16,
+    "value": 2.17,
     "line": {
      "5": [
       0.647,
@@ -2095,7 +2241,7 @@
     ],
     "flipped": true,
     "decided": false,
-    "value": 4.57,
+    "value": 4.58,
     "line": {
      "5": [
       0.548,
@@ -2144,7 +2290,7 @@
     ],
     "flipped": true,
     "decided": true,
-    "value": 2.89,
+    "value": 2.9,
     "line": {
      "5": [
       0.455,
@@ -2706,36 +2852,36 @@
   ]
  },
  "week_copy": {
-  "headline": "Quentin Grimes Has theInfamous Breathing",
-  "subhead": "Two Grimes games and a Huerter cameo have flipped a losing week into a live one.",
+  "headline": "Quentin Grimes Is Hijacking theInfamous's Week",
+  "subhead": "Eight threes and 33 points in two games have turned a 3-6 hole into a 5-5 fight.",
   "zingers": [
    {
     "team": "theInfamous",
-    "line": "Quentin Grimes hit 8 threes in two games and Kevin Huerter added 12 points, turning a 3-6 deficit into 5-5 all by himself."
+    "line": "Quentin Grimes and Kevin Huerter turn a 3-6 loss into 5-5. Without those two adds, this manager is already buried."
    },
    {
     "team": "Gopher Gold",
-    "line": "Kris Dunn's 10 assists and Nikola Vu\u010devi\u0107's 14 defensive boards are why Gopher Gold lead 6-4 instead of trailing 4-6 with Hyland cut."
+    "line": "Nikola Vu\u010devi\u0107 and Kris Dunn flipped a 4-6 loss into a 6-4 lead, and Bones Hyland never played a minute."
    },
    {
     "team": "Thug Life",
-    "line": "Julian Strawther, Gui Santos and Luguentz Dort all arrived as pickups and still can't get Thug Life past Gopher Gold."
-   },
-   {
-    "team": "Zero Fox Given",
-    "line": "Donovan Mitchell dropped 42 and Zero Fox Given still trail 8-3 with 13 starts left against 21. That's a lot of waste."
-   },
-   {
-    "team": "Suggs to be you",
-    "line": "Rudy Gobert went for 20, 16 and 4 blocks and Suggs to be you still trail 8-3. The extra starts are doing nothing yet."
+    "line": "Strawther, Santos and Dort pickups are cooking, yet Thug Life still trails Gopher Gold 4-6 on the week. Somebody else is dragging."
    },
    {
     "team": "Da Don Da Beard & Da Klaw",
-    "line": "Grayson Allen's six threes and Nickeil Alexander-Walker's 32 points have Da Don Da Beard & Da Klaw up 8-3 on a team with more starts."
+    "line": "Grayson Allen's 29 points and six threes since replacing Ja'Kobe Walter swung FG%, the only category his swap changed."
+   },
+   {
+    "team": "Zero Fox Given",
+    "line": "Zero Fox Given trails 3-8 with only 13 starts left against 21. Donovan Mitchell can't play every slot."
+   },
+   {
+    "team": "Suggs to be you",
+    "line": "Suggs to be you has 24 starts left to Da Don's 18, and still needs to claw back from 3-8. Start shooting."
    },
    {
     "team": "MONSTARS \u2604\ufe0f",
-    "line": "MONSTARS \u2604\ufe0f trail White Mambas 10-1 with an even 18 starts apiece left, so nobody can blame the schedule for this."
+    "line": "MONSTARS sit at 1-10 against White Mambas with no swing category left. That's not a matchup, that's a hostage situation."
    }
   ]
  },
