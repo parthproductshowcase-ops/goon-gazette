@@ -84,12 +84,49 @@ def rekey_prev(prev, d):
     return out
 
 
+def teams_beaten(weekly, cats, teams):
+    """[wins, losses, ties] for every team against all the others, one matchup per opponent per week
+    (the Gauntlet's count), plus each team's share of all those categories as the tie-break."""
+    rec, share = {t: [0, 0, 0] for t in teams}, {t: [0.0, 0] for t in teams}
+    for wk in weekly:
+        for t in teams:
+            for o in teams:
+                if o == t:
+                    continue
+                r = [cmp_cat((wk.get(t) or {}).get(c["id"]), (wk.get(o) or {}).get(c["id"]), c["hb"], c["pct"]) for c in cats]
+                m = sum(r)
+                rec[t][0 if m > 0 else 1 if m < 0 else 2] += 1
+                share[t][0] += m
+                share[t][1] += len(r)
+    key = lambda t: (-(_pct(*rec[t]) or 0), -(share[t][0] / share[t][1] if share[t][1] else 0))
+    return rec, sorted(teams, key=key)
+
+
+def rank_power(rows, weekly, cats):
+    """Power rank = season record if every team played every team each completed week (Parth, Jan 2).
+    Moves are against the same ranking one week earlier. rows keep "score", the old z-score blend,
+    because the projections read it as season strength. Before week 1 ends, rank on that score."""
+    teams = [r["team"] for r in rows]
+    rows.sort(key=lambda r: -r["score"])
+    was = {}
+    if weekly:
+        rec, order = teams_beaten(weekly, cats, teams)
+        pos = {t: i for i, t in enumerate(order)}
+        rows.sort(key=lambda r: pos[r["team"]])
+        for r in rows:
+            r["beaten"] = rec[r["team"]]
+        if len(weekly) > 1:
+            was = {t: i for i, t in enumerate(teams_beaten(weekly[:-1], cats, teams)[1], 1)}
+    for i, r in enumerate(rows, 1):
+        r["rank"], r["move"] = i, was.get(r["team"], i) - i
+    return rows
+
+
 def power_rankings(d, prev):
     teams, cats = list(d["teams"]), d["cats"]
     zs = zscores(d["season"], cats, teams)
     weeks = sorted(d["weekly"])
     zr = zscores(d["weekly"][weeks[-1]], cats, teams) if weeks else zs
-    prev_rank = {p["team"]: p["rank"] for p in (prev or {}).get("power", [])}
     rows = []
     for t in teams:
         s = sum(zs[c["id"]][t] for c in cats)
@@ -99,10 +136,8 @@ def power_rankings(d, prev):
             "recent_z": round(r, 2),
             "cat_z": {c["id"]: round(zs[c["id"]][t], 2) for c in cats},
         })
-    rows.sort(key=lambda x: -x["score"])
-    for i, row in enumerate(rows, 1):
-        row["rank"] = i
-        row["move"] = (prev_rank[row["team"]] - i) if row["team"] in prev_rank else 0
+    rank_power(rows, [d["weekly"][w] for w in weeks], cats)
+    for row in rows:
         z = row["cat_z"]
         row["best_cat"] = max(z, key=z.get) if z else None
         row["worst_cat"] = min(z, key=z.get) if z else None

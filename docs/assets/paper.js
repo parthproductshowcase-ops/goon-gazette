@@ -158,9 +158,9 @@ function render(a){
         <td class="tm"><b>${nm(x.team)}</b><small>${mg(x.team)}</small><small class="st-rec num">${x.w}-${x.l}${x.t ? "-" + x.t : ""}${back ? ` · ${back}` : ""}</small></td>
         <td class="st-odds">${has ? `<div class="odds"><div class="bar"><i style="width:${Math.max(2, x.playoff_odds * 100)}%"></i></div><b class="num">${op(x.playoff_odds)}</b>${mv}</div>` : "–"}</td>
         <td class="num r wide">${has ? op(x.top_seed_odds) : "–"}</td><td class="num r wide">${x.proj_w ?? "–"}</td>
-        <td class="st-pw r"><b class="num">${p ? p.rank : "–"}</b>${pwMove(p)}</td></tr>`;
+        <td class="st-pw r"><b class="num">${p ? p.rank : "–"}</b>${pwMove(p)}${p && p.beaten ? `<small class="num">${p.beaten[0]}-${p.beaten[1]}${p.beaten[2] ? "-" + p.beaten[2] : ""}</small>` : ""}</td></tr>`;
     }).join("");
-    $("race-how").innerHTML = `<b>Playoff odds:</b> ${R ? `${R.sims.toLocaleString()} simulated seasons of the remaining schedule, each category decided by the two teams' all-play strength so far.${R.coarse ? " Rounded to the nearest 5 until week 8." : ""}` : "start after week 1."} <b>Power rank:</b> 70% season category totals, 30% last week's, across all ${a.cats.length} categories. Arrows are moves since the last paper.`;
+    $("race-how").innerHTML = `<b>Playoff odds:</b> ${R ? `${R.sims.toLocaleString()} simulated seasons of the remaining schedule, each category decided by the two teams' all-play strength so far.${R.coarse ? " Rounded to the nearest 5 until week 8." : ""}` : "start after week 1."} <b>Power rank:</b> your record if you played all ${Object.keys(T).length - 1} teams every finished week, same rules as <a href="#gauntlet">the Gauntlet</a>. Your schedule can't save you here. Arrows are moves since last week.`;
   } else $("rc").innerHTML = `<tr><td colspan="7" class="empty">The race starts after week 1.</td></tr>`;
 
   const WK = a.players?.current;

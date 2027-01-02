@@ -63,7 +63,8 @@ def _facts(a):
     f["power_top3"] = [[p["rank"], nm(p["team"]), p["move"]] for p in a["power"][:3]]
     f["power_bottom"] = [nm(p["team"]) for p in a["power"][-2:]]
     big_movers = [p for p in a["power"] if abs(p["move"]) >= 2]
-    f["power_movers"] = [[nm(p["team"]), p["move"]] for p in big_movers]
+    if (a.get("night_week") or 99) < a["league"]["current_week"]:  # ranks only move when a week ends: news that morning only
+        f["power_movers_since_last_week"] = [[nm(p["team"]), p["move"]] for p in big_movers]
     if a["luck"]:
         f["luckiest"] = [nm(a["luck"][0]["team"]), a["luck"][0]["luck"]]
         f["unluckiest"] = [nm(a["luck"][-1]["team"]), a["luck"][-1]["luck"]]
