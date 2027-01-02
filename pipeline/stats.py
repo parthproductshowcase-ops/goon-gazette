@@ -140,22 +140,6 @@ def luck(d):
     return rows
 
 
-def punts(d, zs, min_weeks=2):
-    if len(d["weekly"]) < min_weeks:
-        return []
-    teams, out = list(d["teams"]), []
-    for t in teams:
-        gave_up = []
-        for c in d["cats"]:
-            col = zs[c["id"]]
-            bottom2 = sorted(teams, key=lambda x: col[x])[:2]
-            if col[t] <= -1.4 and t in bottom2:
-                gave_up.append((col[t], c["id"]))
-        if gave_up:  # worst two at most, so it reads as a strategy, not a bad week
-            out.append({"team": t, "cats": [cid for _, cid in sorted(gave_up)[:2]]})
-    return out
-
-
 def matchup_board(d):
     out = []
     for m in d["matchups"]:
@@ -210,10 +194,8 @@ def analyze(d, prev=None):
     prev = rekey_prev(prev, d)
     power, zs = power_rankings(d, prev)
     lk = {r["team"]: r["luck"] for r in luck(d)}
-    pn = {p["team"]: p["cats"] for p in punts(d, zs)}
     for p in power:
         p["luck"] = lk.get(p["team"])
-        p["punts"] = pn.get(p["team"], [])
     from .players import weekly_report
     return {
         "players": weekly_report(d) if d.get("days") else {},
@@ -222,7 +204,7 @@ def analyze(d, prev=None):
         "trends": trends(d),
         "league": d["league"], "date": d.get("date"), "sample": d.get("sample", False),
         "cats": d["cats"], "teams": d["teams"], "standings": d["standings"],
-        "power": power, "luck": luck(d), "punts": punts(d, zs),
+        "power": power, "luck": luck(d),
         "matchups": matchup_board(d), "daily": daily_report(d), "bench": bench_report(d),
         "weeks_played": len(d["weekly"]),
         "gauntlet": gauntlet(d),

@@ -77,7 +77,7 @@ def message(n, now=None):
     if wm:
         tail += ["", wm]
     def build(ns):
-        return "\n".join([head] + ns + [f"Full damage: {LINK}"] + tail)
+        return "\n".join([head] + ns + [f"Full damage: {LINK}/night.html"] + tail)
     text = build(notes)
     while len(text) > 1000 and notes:  # GroupMe caps at 1000: drop notes before the wrap
         notes = notes[:-1]

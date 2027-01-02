@@ -122,7 +122,7 @@ function render(a){
     const [tl, tt] = tier(m), mine = isMine(m);
     const row = c => `<tr class="${c.swing?"sw":""}"><td class="v va ${c.lead==="a"?"lead":""}">${fmt(c.cat,c.a)}</td><td class="c">${esc(cat[c.cat]?.name)}</td><td class="v vb ${c.lead==="b"?"lead":""}">${fmt(c.cat,c.b)}</td></tr>`;
     const sw = m.cats.filter(c => c.swing), rest = m.cats.filter(c => !c.swing);
-    return `<article class="mu${mine ? " mine" : ""}" id="mu-${i}">
+    return `<article class="mu${mine ? " mine" : ""}" id="mu-${i}" data-f="${tid(m.a)}-${tid(m.b)}">
       <div class="mu-tier"><span class="tier t${tl}">${mine ? `Your fight <b class="dot">&bull;</b> ${tt}` : tt}</span>${shareBtn(a.live?.matchups ? null : CARDS?.matchups?.[`${tid(m.a)}-${tid(m.b)}`], "matchup", `${T[m.a]?.name} ${m.score[0]}-${m.score[1]} ${T[m.b]?.name}, week ${a.league?.current_week}. goongazette.com`)}</div>
       <div class="mu-top"><div class="mu-team">${nm(m.a)}<small>${mg(m.a)}</small></div>
       <div class="mu-score">${m.score[0]}–${m.score[1]}${m.score[2]?`<span class="t">–${m.score[2]}</span>`:""}</div>
@@ -135,6 +135,8 @@ function render(a){
   }).join("") : `<p class="empty">No matchups yet.</p>`;
 
     $("cw-title").innerHTML = `The Fights <b class="dot">&bull;</b> Week ${a.league?.current_week ?? ""}${a.live?.matchups ? ` <b class="dot">&bull;</b> <span class="live-tag">${a.live.final ? "Tonight final" : "Live " + esc(a.live.as_of)}</span>` : ""}`;
+    const jump = location.hash.match(/^#fight-(\d+)-(\d+)$/);  // a fight tapped on Tonight
+    if (jump) setTimeout(() => document.querySelector(`[data-f="${jump[1]}-${jump[2]}"],[data-f="${jump[2]}-${jump[1]}"]`)?.scrollIntoView({block: "start"}), 60);
     $("cw-plays").innerHTML = playRows(a.players?.current?.top_plays, true);
   }
 
@@ -394,9 +396,9 @@ function blockCard(){
   })).catch(() => {});
 }
 
-// Players tab: The Fifty (season), this week's top 10 and who is punting what. Data: top50.json.
+// Players tab: The Fifty (season), and this week's top 10. Data: top50.json.
 function fifty(){
-  const VIEWS = ["season", "week", "punts"];
+  const VIEWS = ["season", "week"];
   const view = v => { VIEWS.forEach(x => $("pv-" + x).hidden = x !== v); document.querySelectorAll("#pv .chip").forEach(c => c.classList.toggle("on", c.dataset.v === v)); };
   $("pv").addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (b) { view(b.dataset.v); gc.once("players/" + b.dataset.v); } });
   let T, CAT = {}, WHO = "all", DISP = {};
@@ -412,10 +414,7 @@ function fifty(){
   function draw(){
     T.cats.forEach(c => CAT[c.id] = c);
     const thru = new Date(T.date + "T12:00:00").toLocaleDateString("en-US", {weekday: "short", month: "short", day: "numeric"});
-    $("tp-sub").textContent = `Season value through ${thru}, 0 to 100, counting only the categories his manager is still trying to win.`;
-    $("tp-rule").textContent = `Season totals through ${thru}: ${T.rule}.`;
-    const S = Object.entries(T.strategies).sort((a, b) => mine(b[0]) - mine(a[0]) || b[1].punts.length - a[1].punts.length);
-    $("strat").innerHTML = S.map(([tk, s]) => `<div class="st-punt${mine(tk) ? " me" : ""}"><span><b>${nm(tk)}</b><small>${mgr(tk)}</small></span><span class="st-pc">${s.punts.length ? s.punts.map(c => `<i>${cn(c)}</i>`).join("") : `<small>Fighting for everything</small>`}</span></div>`).join("");
+    $("tp-sub").textContent = `Season value through ${thru} across every category, 0 to 100.`;
     const teams = Object.keys(T.team_names).sort((a, b) => mine(b) - mine(a) || (T.team_names[a].name || "").localeCompare(T.team_names[b].name || ""));
     $("who").innerHTML = `<option value="all">The Fifty: whole league</option>` + teams.map(tk => `<option value="${tk}">${nm(tk)} (${mgr(tk)})</option>`).join("");
     rows();
@@ -423,13 +422,11 @@ function fifty(){
   function rows(){
     const own = WHO !== "all", list = own ? T.players.concat(T.rest || []).filter(r => r.team === WHO) : T.players;
     $("rows").innerHTML = list.map(r => {
-      const gain = r.gain >= 1 ? `<small class="tp-gain up">+${r.gain} from punt</small>` : r.gain <= -1 ? `<small class="tp-gain dn">${r.gain} from punt</small>` : "";
       const best = r.best.map(c => `<span class="chip g">${cn(c)}</span>`).join("");
       return `<tr class="${mine(r.team) ? "me" : ""}"><td class="rk num">${r.rank ?? "–"}</td>
         <td class="tm"><mark>${esc(r.name)}</mark><small>${own ? "" : `<b>${nm(r.team)}</b> · `}${esc(r.nba || "")} · ${r.games} gp</small><span class="tp-cats">${best}</span></td>
-        <td class="tp-v"><div class="odds"><div class="bar"><i class="${tone(r.score)}" style="width:${Math.max(2, r.score)}%"></i></div><b class="num">${r.score.toFixed(0)}</b></div>${gain}</td>
-        <td class="num r muted wide">${r.full.toFixed(0)}</td></tr>`;
-    }).join("") || `<tr><td colspan="4" class="empty">No lines yet.</td></tr>`;
+        <td class="tp-v"><div class="odds"><div class="bar"><i class="${tone(r.score)}" style="width:${Math.max(2, r.score)}%"></i></div><b class="num">${r.score.toFixed(0)}</b></div></td></tr>`;
+    }).join("") || `<tr><td colspan="3" class="empty">No lines yet.</td></tr>`;
     $("tp-foot").textContent = `${own ? `${list.length} players, ranked among ${T.pool} rostered league-wide.` : `Top 50 of ${T.pool} rostered players.`} Games count only while he sat on a league roster; under ${T.min_games} is unranked. 3PT% is left out: Yahoo's daily lines don't carry 3-point attempts.`;
   }
   $("who").addEventListener("change", e => { WHO = e.target.value; gc.once("top/manager"); rows(); });

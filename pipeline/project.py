@@ -66,7 +66,8 @@ class World:
     def __init__(self, root, today):
         w = Path(root) / "cache" / "wire"
         self.today = today
-        self.sched = (load(w / "schedule.json", {}) or {}).get("games", {})
+        sch = load(w / "schedule.json", {}) or {}
+        self.sched, self.tips = sch.get("games", {}), sch.get("tips") or {}
         self.rosters = (load(w / "rosters.json", {}) or {}).get("teams", {})
         lg = load(w / "league.json", {}) or {}
         self.weeks = lg.get("weeks") or {}
@@ -370,6 +371,12 @@ def all_play(matchups, cats):
                 "real": (margin(t, opp[t]) > 0) - (margin(t, opp[t]) < 0)} for t in L}
 
 
+def slate(W, day):
+    """What the pregame Tonight page needs: tonight's NBA games and the first tip."""
+    games = W.sched.get(day)
+    return None if games is None else {"date": day, "games": games, "tip": W.tips.get(day)}
+
+
 OUT = ROOT / "docs" / "data" / "proj.json"
 LOG = ROOT / "cache" / "proj" / "calls.json"
 
@@ -401,7 +408,7 @@ def main():
     start, end = window(W, a)
     board = [sides(m) for m in board]
     rows = project(W, a, board, start, end)
-    save(rows, wk, start, end, now, {"through": through, "live": False, "all_play": all_play(board, a["cats"]),
+    save(rows, wk, start, end, now, {"through": through, "live": False, "tonight": slate(W, today.isoformat()), "all_play": all_play(board, a["cats"]),
                                      "record": record(LOG, wk, rows, a, now.isoformat(timespec="minutes"),
                                                       (today - date.fromisoformat(start)).days <= 1)})
 

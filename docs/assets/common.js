@@ -7,7 +7,7 @@ const fmtLuck = v => v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v * 1
 const ordinal = n => n + (["th","st","nd","rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : (n % 10 < 4 ? n % 10 : 0)]);
 const getJSON = url => fetch(url, {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); });
 
-// Site-wide nav. Primary row: Last Night, This Week, Sunday Paper (plus a yellow Picks pill while a poll is open).
+// Site-wide nav. Primary row: Tonight, This Week, Stats, Sunday Paper (plus a yellow Picks pill while a poll is open).
 // Everything else (Picks after lock, Trade Block, past seasons, League history) sits behind "More" on phones
 // and shows as plain links on the right on desktop. One accent color: the active page is red, the rest black.
 function siteNav(active) {
@@ -20,10 +20,10 @@ function siteNav(active) {
     const paper = siteNav.locked
       ? `<a href="index.html#current" class="locked"${cur("paper")} aria-label="Current Season, locked until tip-off">${LOCK_SVG}<span>Current Season</span><em>Unlocks tonight</em><i class="chain c1" aria-hidden="true"></i><i class="chain c2" aria-hidden="true"></i></a>`
       : link("index.html#current", "This Week", "paper");
-    // while tonight's page is live, "Tonight" takes Last Night's slot and Last Night moves to the footer row
-    const tn = tonight && !siteNav.locked ? `<a href="today.html" class="tonight"${cur("today")}>Tonight${tonight.final ? "" : "<i aria-hidden=\"true\"></i>"}</a>` : "";
+    // Tonight is the landing page and always the first button (a red pip while games are live); Last Night sits in the footer row
+    const tn = siteNav.locked ? "" : `<a href="today.html" class="tonight"${cur("today")}>Tonight${tonight && !tonight.final ? "<i aria-hidden=\"true\"></i>" : ""}</a>`;
     const ln = siteNav.locked ? "" : link("night.html", "Last Night", "night");
-    const main = (tn || ln) + paper + (siteNav.locked ? "" : link("stats.html", "Stats", "stats") + link("wrap.html", "Sunday Paper", "wrap"));
+    const main = tn + paper + (siteNav.locked ? "" : link("stats.html", "Stats", "stats") + link("wrap.html", "Sunday Paper", "wrap"));
     const pkOpen = picks && picks.open ? `<a href="predict.html" class="picks open"${cur("picks")}>File Your Picks<em>Locks ${esc(picks.day)}</em></a>` : "";
     el.innerHTML = `<div class="nav1">${main}${pkOpen}</div>`;
     // everything that isn't a daily read lives in one quiet row at the foot of every page
@@ -31,7 +31,7 @@ function siteNav(active) {
     const footer = document.querySelector("footer");
     if (!foot && footer) { foot = document.createElement("nav"); foot.id = "footnav"; foot.className = "foot"; foot.setAttribute("aria-label", "More pages"); footer.before(foot); }
     if (foot) foot.innerHTML = [
-      tn ? ln : "",
+      ln,
       link("block.html", "Trade Block", "block"),
       picks && !picks.open ? link("predict.html", "Picks", "picks") : "",
       link("history.html", "League history", "history"),

@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/gazette.css?v=ea175ef3">
-<link rel="stylesheet" href="themes/fight.css?v=3d5e0d3c">
+<link rel="stylesheet" href="themes/fight.css?v=83cb69d9">
 
 <div class="wrap">
   <header class="mast">
@@ -34,14 +34,6 @@
 
   <div class="banner" id="banner" hidden></div>
 
-  <section class="list-card pj-card" id="pj" hidden>
-    <h3>Projected Finish <b class="dot">&bull;</b> <span id="pj-wk"></span></h3>
-    <p class="note" id="pj-note"></p>
-    <div id="pj-rows"></div>
-    <a class="st-go" href="index.html#current">See every fight &rarr;</a>
-  </section>
-  <a class="gt-tease" id="gt-tease" href="stats.html#gauntlet" hidden></a>
-
   <div class="sec-head"><h2>The Best Lines <b class="dot">&bull;</b> <span id="nt-n"></span></h2><p>Ranked by value: z-scores across all 11 categories against every rostered player-game of the last two weeks, summed. +10 is a huge night, 0 is average. Rostered players only.</p></div>
   <div class="nt-stars" id="stars"></div>
 
@@ -64,47 +56,13 @@
   <footer><span id="gen"></span><span>Values are z-scores across the 11 categories against every player-game so far. Bench and IL lines don't count toward matchups.</span><a class="yattr" href="https://basketball.fantasysports.yahoo.com/" target="_blank" rel="noopener">Fantasy data provided by Yahoo Fantasy</a></footer>
 </div>
 
-<script src="assets/common.js?v=b7edf327"></script>
+<script src="assets/common.js?v=ed2d36b2"></script>
 <script>
 siteNav("night");
 tonightLive().then(t => { if (t) $("live").innerHTML = `<a class="live-card" href="today.html"><span><b>${t.final ? "Tonight is final" : "Tonight is live"}: ${esc(t.headline || "see the damage so far")}</b><small>As of ${esc(t.as_of)}, update ${t.update} of ${t.updates}.</small></span><span class="go">Open Tonight</span></a>`; });
 
 const SHOW = ["5", "8", "10", "11", "12", "13", "14", "16", "17", "18", "19"];
 let N, CAT = {}, MY = null, NCARD = null;  // NCARD: the share PNG for this night, if one exists
-
-// This week at a glance, on the latest night only: how every matchup is projected to end, then a door to the Gauntlet
-function weekAhead() {
-  $("pj").hidden = $("gt-tease").hidden = true;
-  if (location.hash.length > 1) return;
-  projections(null, N.date).then(P => {
-    if (!P) return;
-    const me = MY && Object.keys(N.team_names).find(k => N.team_names[k].name === MY);  // MY is a team name
-    const mine = m => m.a === me || m.b === me;
-    const rows = P.matchups.filter(m => !m.done).sort((x, y) => mine(y) - mine(x) || Math.max(...x.win) - Math.max(...y.win));
-    $("pj").hidden = !rows.length;
-    $("pj-wk").textContent = `Week ${P.week}`;
-    const end = new Date(P.end + "T12:00:00").toLocaleDateString("en-US", {weekday: "long"});
-    $("pj-note").textContent = `How each matchup ends ${end}, from every game left to play.${P.record ? ` Opening calls so far: ${P.record.right} of ${P.record.of} right.` : ""}`;
-    $("pj-rows").innerHTML = rows.map(m => {
-      const f = m.win[0] >= .5 ? 0 : 1, w = f ? m.b : m.a, l = f ? m.a : m.b;
-      return `<a class="pj-row${mine(m) ? " me" : ""}" href="index.html#current"><span class="pj-t"><b>${nm(w)}</b><small>over ${nm(l)}</small></span>
-        <span class="pj-s num">${m.proj[f]}–${m.proj[1 - f]}<small>now ${m.now[f]}–${m.now[1 - f]}</small></span><i class="pj-odds${m.win[f] < .6 ? " toss" : ""}">${projOdds(m.win[f])}</i></a>`;
-    }).join("");
-    gc.once("view/projections");
-    // the Gauntlet: the reader's own team if we know it, else the week's biggest injustice
-    const G = P.all_play, k = G && (G[me] ? me : Object.keys(G).sort((x, y) => wrong(G[y]) - wrong(G[x]))[0]), g = k && G[k];
-    const line = !g ? "Your schedule is luck. See who you would really beat."
-      : g.real < 0 && g.beats > g.of / 2 ? `<b>${nm(k)}</b> is losing to ${nm(g.opp)} but would beat ${g.beats} of ${g.of} teams.`
-      : g.real > 0 && g.beats < g.of / 2 ? `<b>${nm(k)}</b> is beating ${nm(g.opp)} but would lose to most of the league.`
-      : `<b>${nm(k)}</b> would beat ${g.beats} of ${g.of} teams this week.`;
-    const tag = !g ? "The Gauntlet" : g.real < 0 && g.beats > g.of / 2 ? "Robbed" : g.real > 0 && g.beats < g.of / 2 ? "Gift" : "The Gauntlet";
-    $("gt-tease").hidden = false;
-    $("gt-tease").innerHTML = `<span><span class="label">${tag}</span><span class="gt-tl">${line}</span></span><em>Run the Gauntlet &rarr;</em>`;
-  });
-}
-const wrong = g => g.real < 0 ? g.beats - g.of / 2 : g.real > 0 ? g.of / 2 - g.beats : -9;
-$("gt-tease").addEventListener("click", () => gc.event("night/gauntlet"));
-$("pj").addEventListener("click", e => { if (e.target.closest("a")) gc.event("night/projections"); });
 
 function load(date) {
   const url = date ? `data/nights/${date}.json` : "data/night.json";
@@ -139,7 +97,6 @@ const fmtDay = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", {weekd
 
 function render() {
   N.cats.forEach(c => CAT[c.id] = c);
-  weekAhead();
   const names = Object.values(N.team_names).map(t => t.name);
   $("dl2").textContent = new Date(N.date + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric"});
   $("nt-date").textContent = fmtDay(N.date);

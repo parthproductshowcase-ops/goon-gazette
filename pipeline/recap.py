@@ -67,7 +67,6 @@ def _facts(a):
     if a["luck"]:
         f["luckiest"] = [nm(a["luck"][0]["team"]), a["luck"][0]["luck"]]
         f["unluckiest"] = [nm(a["luck"][-1]["team"]), a["luck"][-1]["luck"]]
-    f["punting"] = {nm(p["team"]): [cat[c] for c in p["cats"]] for p in a["punts"]}
     f["matchups"] = [{
         "teams": [nm(m["a"]), nm(m["b"])], "score": m["score"][:2],
         "swing_cats": [{"cat": cat[r["cat"]], "leader": nm(m["a"] if r["lead"] == "a" else m["b"])}

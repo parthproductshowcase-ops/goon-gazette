@@ -157,7 +157,7 @@ def _main():
     if preseason:
         a = {"league": d["league"], "date": d["date"], "preseason": True,
              "cats": d["cats"], "teams": d["teams"], "standings": d["standings"],
-             "power": [], "luck": [], "punts": [], "matchups": [], "daily": None,
+             "power": [], "luck": [], "matchups": [], "daily": None,
              "bench": [], "weeks_played": 0,
              "recap": {"headline": "TIP-OFF IS COMING",
                        "subhead": "The presses roll once the draft is done.",

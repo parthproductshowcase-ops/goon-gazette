@@ -1145,17 +1145,29 @@ nav.foot{position:static;background:transparent;border-bottom:0;padding-bottom:0
 .pj-line b{flex:1;min-width:0;text-align:right}
 .pj-odds{flex:none;font:800 12px/1 var(--body);font-style:normal;background:var(--ink);color:var(--card);padding:6px 8px;border-radius:2px;min-width:44px;text-align:center}
 .pj-odds.toss{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--rule);font-weight:700}
-.pj-card{margin-top:12px}
-.pj-card h3 .dot{color:var(--accent)}
-.pj-row{display:grid;grid-template-columns:minmax(0,1fr) auto 64px;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none}
-.pj-row b{display:block;font-size:15px;line-height:1.2}
-.pj-row small{display:block;font:400 12px/1.2 var(--body);color:var(--muted);margin-top:3px}
-.pj-s{font:800 20px/1 var(--display);text-align:right;white-space:nowrap}
-.pj-row.me{box-shadow:inset 4px 0 0 var(--accent);padding-left:12px}
-@media (min-width:760px){#pj-rows{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}}
 .gt-tease{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:12px;background:var(--bar);color:#fff;border-left:6px solid var(--accent);border-radius:2px;padding:14px 16px;text-decoration:none}
 .gt-tease[hidden]{display:none}
 .gt-tease .label{display:block;color:#ffe66d;margin-bottom:6px}
 .gt-tl{font-size:15px;line-height:1.35}
 .gt-tease em{flex:none;font:700 13px/1.2 var(--body);font-style:normal;background:#fff;color:#121212;padding:10px 12px;border-radius:3px}
-@media (max-width:560px){.gt-tease{flex-direction:column;align-items:flex-start;gap:10px}}
+@media (max-width:560px){.gt-tease{padding:12px;gap:10px}.gt-tl{font-size:14px;line-height:1.3}.gt-tease em{padding:10px}}
+/* Tonight: one row per fight, and the way back to Last Night before tip-off */
+.ln-card{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:12px;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:2px;padding:14px 16px;text-decoration:none}
+.ln-card[hidden]{display:none}
+.ln-card .label{display:block;margin-bottom:6px}.ln-card .dot{color:var(--accent)}
+.ln-card em{flex:none;font:700 13px/1.2 var(--body);font-style:normal;color:var(--accent)}
+@media (max-width:560px){.ln-card{padding:12px;flex-direction:column;align-items:flex-start;gap:8px}}
+.tf-card{margin-top:12px}
+.tf{display:grid;gap:5px;padding:13px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;align-content:start}
+.tf.me{box-shadow:inset 4px 0 0 var(--accent);padding-left:12px}
+.tf-t{display:flex;align-items:baseline;gap:8px;font-size:16px;line-height:1.25;color:var(--muted)}
+.tf-t b{min-width:0;font-weight:600}.tf-t.up,.tf-t.up b{color:var(--ink);font-weight:800}
+.tf-t small{flex:none;font-size:12px;font-weight:400;color:var(--muted)}
+.tf-t em{margin-left:auto;font:800 20px/1 var(--display);font-style:normal}
+.tf-p{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:3px}
+.tf-p b{color:var(--ink)}
+.tf-f{font-size:12.5px;line-height:1.35;color:var(--muted)}.tf-f b{color:var(--accent)}
+@media (min-width:760px){.tf-card #mu{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}}
+
+.td-flips[hidden]{display:none}
+#notes-wrap{margin-top:12px}#notes-wrap .nt-notes{border:0;padding:0;margin:0}#notes-wrap ul{margin-top:10px;padding-left:20px}

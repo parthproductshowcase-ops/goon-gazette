@@ -58,7 +58,7 @@ def scoreboard(date):
 
 
 def schedule_ahead(today):
-    out, pairs = {}, {}
+    out, pairs, tips = {}, {}, {}
     for i in range(AHEAD):
         d = (today + timedelta(days=i)).isoformat()
         try:
@@ -74,9 +74,10 @@ def schedule_ahead(today):
                     if t.get("displayName"):
                         TEAMNAME[t["displayName"]] = norm(t.get("abbreviation"))
             out[d] = sorted(teams); pairs[d] = games
+            tips[d] = min((ev["date"] for ev in scoreboard(d) if ev.get("date")), default=None) if i < 2 else None
         except Exception as e:
             print("schedule lookup failed for", d, e)
-    return out, pairs
+    return out, pairs, tips
 
 
 def _line(labels, vals):
@@ -238,8 +239,8 @@ def main():
     report.append("evening" if now.hour >= 12 else "morning")
 
     try:
-        sched, pairs = schedule_ahead(today)
-        json.dump({"generated_at": now.isoformat(timespec="minutes"), "dates": sched, "games": pairs}, open(OUT / "schedule.json", "w"))
+        sched, pairs, tips = schedule_ahead(today)
+        json.dump({"generated_at": now.isoformat(timespec="minutes"), "dates": sched, "games": pairs, "tips": tips}, open(OUT / "schedule.json", "w"))
         report.append(f"schedule {len(sched)} days")
     except Exception as e:
         report.append(f"schedule FAILED {e}")
