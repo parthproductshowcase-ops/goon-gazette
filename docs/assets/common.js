@@ -65,6 +65,22 @@ function myTeamId(c) {
   try { const R = c.rosters && c.rosters.teams[localStorage.getItem("gg_who")]; return R ? R.team_id : null; } catch (e) { return null; }
 }
 
+// Projected finishes (data/proj.json, pipeline/project.py). Resolves to null unless they cover this week
+// and are at least as fresh as the numbers on the page.
+function projections(week, date) {
+  if (!projections.p) projections.p = getJSON("data/proj.json").catch(() => null);
+  return projections.p.then(p => p && p.matchups && (week == null || p.week === week) && (!date || p.through >= date) ? p : null);
+}
+// odds to the nearest 5; anything under 60 is a coin flip and says so
+const projOdds = v => v < .6 ? "Toss-up" : v >= .975 ? ">95%" : Math.round(v * 20) * 5 + "%";
+// the one-line call under a fight: a and b are the sides as that card prints them
+function projLine(P, a, b, nm) {
+  const m = P && P.matchups.find(x => (x.a === a && x.b === b) || (x.a === b && x.b === a));
+  if (!m || m.done) return "";
+  const f = m.win[0] >= .5 ? 0 : 1, hi = m.proj[f], lo = m.proj[1 - f];
+  return `<div class="pj-line"><span class="label">Projected finish</span><b>${nm(f ? m.b : m.a)} ${hi}–${lo}</b><i class="pj-odds${m.win[f] < .6 ? " toss" : ""}">${projOdds(m.win[f])}</i></div>`;
+}
+
 // Share cards: PNGs drawn by pipeline/cards.py into docs/cards/ (docs/cards/index.json lists them).
 // On a phone the share sheet opens with the image (GroupMe is one tap away); elsewhere the image opens in a new tab.
 const SHARE_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l4 4h-3v8h-2V7H8zM5 12h2v7h10v-7h2v9H5z"/></svg>`;

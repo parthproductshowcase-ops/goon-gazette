@@ -127,6 +127,7 @@ function render(a){
       <div class="mu-top"><div class="mu-team">${nm(m.a)}<small>${mg(m.a)}</small></div>
       <div class="mu-score">${m.score[0]}–${m.score[1]}${m.score[2]?`<span class="t">–${m.score[2]}</span>`:""}</div>
       <div class="mu-team b">${nm(m.b)}<small>${mg(m.b)}</small></div></div>
+      ${projLine(a.proj, m.a, m.b, nm)}
       <div class="hp" aria-hidden="true"><i class="a" style="flex:${m.score[0]||0.2}"></i><i class="t" style="flex:${m.score[2]||0.0001}"></i><i class="b" style="flex:${m.score[1]||0.2}"></i></div>
       <table class="cats">${sw.map(row).join("")}</table>
       <details><summary><span class="c-all">All ${m.cats.length} categories</span><span class="c-sw">Clutch categories</span></summary><table class="cats">${rest.map(row).join("")}</table></details>
@@ -338,7 +339,7 @@ Promise.all([
       a.matchups = t.matchups || a.matchups;
     }
     liveOverlay(a, td);
-    render(a);
+    return projections(a.league?.current_week, a.live?.date || a.date).then(p => { if (!a.sample) a.proj = p; render(a); });
   })
   .catch(e => { ($("zings") || $("race-strip")).innerHTML = `<div class="zing"><b>Presses jammed</b><span>Couldn't load today's data. The morning build may have failed; check the GitHub Actions log.</span></div>`; console.error(e); });
 

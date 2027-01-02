@@ -196,7 +196,12 @@ def yahoo_league(y, lk):
         slots[rp.get("position")] = int(rp.get("count") or 0)
     keep = {k: s.get(k) for k in ("max_games_played", "max_weekly_adds", "max_adds", "weekly_deadline",
                                   "trade_end_date", "uses_playoff", "playoff_start_week", "scoring_type")}
-    return {"slots": slots, "settings": keep}
+    weeks = {}
+    try:  # real matchup weeks: not always seven days (Week 7 ran two weeks for the NBA Cup)
+        weeks = {str(k): {"start": v["start"], "end": v["end"]} for k, v in y.game_weeks(lk.split(".")[0]).items()}
+    except Exception as e:
+        print("game weeks skipped:", e)
+    return {"slots": slots, "settings": keep, "weeks": weeks}
 
 
 def yahoo_rosters(y, lk, date, n_teams=12):

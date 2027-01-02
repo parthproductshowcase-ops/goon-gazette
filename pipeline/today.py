@@ -343,6 +343,12 @@ def main():
            "players_current": wk, "sched_left": sched,
            "week_copy": copy.get("week"), "by": copy.get("by")}
     OUT.write_text(json.dumps(out, indent=1))
+    if not is_sample:
+        try:  # projected finishes with tonight's games part played; never blocks Tonight
+            from . import project
+            project.live(d, games)
+        except Exception as e:
+            print(f"::warning::live projections skipped: {type(e).__name__}: {e}")
     print("wrote", OUT, "update", slot, "final" if final else "live", len(rows), "lines", len(flips), "flips")
 
 
