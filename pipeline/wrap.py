@@ -39,6 +39,25 @@ def theme_for(week):
     return (t.get("weeks") or {}).get(str(week)) or t.get("default") or "western"
 
 
+def brief_for(x):
+    """Everything the Monday copy job must follow for this week's theme, read fresh from config/wrap_themes.json."""
+    t = _load(THEMES, {}) or {}
+    briefs, n = t.get("briefs") or {}, int(x["week"])
+    b = {"how_to_use": "Follow this brief to the letter; where it is more specific than your general instructions, it wins. "
+                       "If next_week is null, say in your final message to Parth that the theme lineup has run out.",
+         **(briefs.get(x.get("theme")) or {})}
+    note = (t.get("week_notes") or {}).get(str(n)) or {}
+    if note.get("brief"):
+        b["this_week_only"] = note["brief"]
+    if note.get("edition"):
+        b["edition"] = note["edition"]
+    if briefs.get("all"):
+        b["every_week"] = briefs["all"]["brief"]
+    nxt = (t.get("weeks") or {}).get(str(n + 1))
+    b["next_week"] = {"week": n + 1, "tease": (t.get("tease") or {}).get(nxt, "")} if nxt else None
+    return b
+
+
 def score(sa, sb, cats):
     w = l = t = 0
     for c in cats:
@@ -312,13 +331,11 @@ def main():
         x = _load(DATA / "wraps" / f"week-{week}.json")
         if x:
             x.pop("copy", None)
-            # the copy writer's brief for this week's theme (config/wrap_themes.json briefs): follow it to the letter
-            briefs = (_load(THEMES, {}) or {}).get("briefs") or {}
-            b = dict(briefs.get(x.get("theme")) or {})
-            if briefs.get("all"):
-                b["every_week"] = briefs["all"]["brief"]
-            if b:
-                x["theme_brief"] = b
+            # the copy writer's orders for this week (config/wrap_themes.json), and a tease for the next one
+            x["theme_brief"] = brief_for(x)
+            for o in x.get("outlook", []):  # preseason Yahoo projections, frozen on Oct 26: not for print
+                for k in ("proj_rank", "strength", "prev_strength", "strong", "weak"):
+                    o.pop(k, None)
         print(json.dumps(x, indent=1, ensure_ascii=False))
 
 
