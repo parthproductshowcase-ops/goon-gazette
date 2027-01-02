@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-page="stats"><meta charset="utf-8">
+<title>The Goon Gazette Stats</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/gazette.css?v=ea175ef3">
+<link rel="stylesheet" href="themes/fight.css?v=f4690f33">
+
+<div class="wrap">
+  <header class="mast">
+    <div class="nameplate"><h1>The Goon Gazette</h1></div>
+    <div class="dateline"><span class="label" id="dl1">Loading</span><span class="big" id="dl2">…</span></div>
+  </header>
+  <nav class="site" id="sitenav" aria-label="Site"></nav>
+  <nav class="tabs" aria-label="Stats sections">
+    <a href="#standings" data-tab="standings" aria-current="true">Standings</a><a href="#gauntlet" data-tab="gauntlet">The Gauntlet</a><a href="#players" data-tab="players">Players</a><a href="#waivers" data-tab="waivers">Waivers</a>
+  </nav>
+
+  <div class="banner" id="banner" hidden></div>
+  <section id="standings" class="panel">
+    <div class="sec-head"><h2 id="race-title">Victory Road</h2><p id="race-sub">Who is in, who is praying, who is already planning next year.</p></div>
+    <div id="race-strip"></div>
+    <div class="table-wrap"><table class="pr race st-tbl"><thead><tr><th>#</th><th>Team</th><th>Playoff odds</th><th class="r wide">No. 1 seed</th><th class="r wide">Proj. wins</th><th class="r">Power</th></tr></thead><tbody id="rc"></tbody></table></div>
+    <p class="how" id="race-how"></p>
+  </section>
+
+  <section id="gauntlet" class="panel" hidden>
+    <div class="sec-head"><h2 id="gt-title">The Gauntlet</h2><p id="gt-sub">Your schedule is luck. This is every team against every team, category by category.</p></div>
+    <div class="gt-bar"><div class="chips gt-weeks" id="gt-weeks"></div></div>
+    <div class="gt-pick"><span class="label">Pick a team</span><div class="chips" id="gt-teams"></div></div>
+    <div class="gt-hero" id="gt-hero"></div>
+    <p class="how"><b>How it works:</b> your week's category totals played against every other team's, same rules as a real matchup. <b>Legit</b> = winning and beating half the league or more. <b>Gift</b> = winning but beating fewer than half. <b>Robbed</b> = losing but beating more than half. <b>Exposed</b> = losing and beating half or fewer.</p>
+    <div class="list-card gt-card"><h3 id="gt-board-h">Vs everyone</h3><p class="note">Every opponent, every category. Tap a row for the full head to head.</p><div class="gt-scroll"><table class="gt-tbl" id="gt-board"></table></div></div>
+    <div class="gt-two">
+      <div class="list-card gt-card gt-h2h" id="gt-h2h-card"><h3>Head to head <b class="dot">&bull;</b> Any two teams</h3>
+        <div class="gt-sel"><select id="gt-a" aria-label="Team"></select><span>vs</span><select id="gt-b" aria-label="Opponent"></select></div>
+        <div id="gt-h2h"></div></div>
+      <div class="list-card gt-card"><h3>All-play standings</h3><p class="note">Record if you played all 11 teams this week. Gift: winning your real matchup but losing to most of the league. Robbed: the opposite.</p><div class="gt-scroll"><table class="gt-st" id="gt-stand"></table></div></div>
+    </div>
+  </section>
+
+  <section id="players" class="panel" hidden>
+    <div class="chips st-views" id="pv"><button class="chip on" data-v="season">The Fifty</button><button class="chip" data-v="week">This week</button><button class="chip" data-v="punts">Punting</button></div>
+    <div id="pv-season">
+      <div class="sec-head"><h2>The Fifty</h2><p id="tp-sub">The top 50 players this season, valued the way this league plays.</p></div>
+      <div class="gt-sel st-who"><select id="who" aria-label="Show a roster"></select></div>
+      <div class="table-wrap"><table class="pr tp-tbl st-tbl"><thead><tr><th>#</th><th>Player</th><th>Value</th><th class="r wide">All cats</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <p class="note tp-foot" id="tp-foot"></p>
+    </div>
+    <div id="pv-week" hidden><div class="list-card"><h3>Players Carrying Lazy Rosters</h3><p class="note">Top 10 this week by category value: z-scores against every rostered player, summed. +10 is a monster week, 0 is average.</p><div id="cw-players"></div></div></div>
+    <div id="pv-punts" hidden><div class="list-card"><h3>Who Is Punting What</h3><p class="note" id="tp-rule"></p><div id="strat"></div></div></div>
+  </section>
+
+  <section id="waivers" class="panel" hidden>
+    <div class="sec-head"><h2 id="ww-title">Waiver Wire Review</h2><p>Every add and drop from last week, graded on what the pickup actually did. The grades are not kind.</p></div>
+    <div class="awards" id="ww-awards"></div>
+    <p class="how"><b>How grades work:</b> the pickup's per-game value across all 11 categories since he was added, measured against every rostered player this week. A+ is +4 or better a game, B is break-even, F is below -3. Games played shown beside each add.</p>
+    <div class="table-wrap" style="margin-top:14px"><table class="pr st-tbl"><thead><tr><th class="wide">Date</th><th>Team</th><th>Added</th><th class="c">Grade</th><th class="wide">Dropped</th></tr></thead><tbody id="ww-moves"></tbody></table></div>
+  </section>
+
+  <footer><span id="gen"></span><span>Morning edition by 6am ET. Lineup Card 6:55pm ET. Tonight updates every 30 minutes, 7pm to 1:30am ET.</span><a class="yattr" href="https://basketball.fantasysports.yahoo.com/" target="_blank" rel="noopener">Fantasy data provided by Yahoo Fantasy</a></footer>
+</div>
+
+<script src="assets/common.js?v=580196fc"></script>
+<script src="assets/paper.js?v=e2cd1202"></script>

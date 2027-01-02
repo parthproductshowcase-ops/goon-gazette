@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/gazette.css?v=ea175ef3">
-<link rel="stylesheet" href="themes/fight.css?v=ecaa68de">
+<link rel="stylesheet" href="themes/fight.css?v=f4690f33">
 
 <div class="wrap">
   <header class="mast">
@@ -39,6 +39,11 @@
 
   <div class="td-flips" id="flips-wrap" hidden><span class="label">Flipped since the last update</span><div class="td-fl" id="flips"></div></div>
 
+  <section class="card lineup" id="lineup" hidden>
+    <div class="lu-head"><h3 id="lu-title">The Lineup Card</h3><span class="lu-time" id="lu-time"></span></div>
+    <div class="lu-body"><div class="zingers" id="lu-zings"></div><div class="lu-flags" id="lu-flags"></div></div>
+  </section>
+
   <div class="list-card td-tn"><h3>Every Team's Night So Far</h3><p class="note">Starters' value tonight and who is doing it. Full box scores land on Last Night in the morning.</p><div id="tn"></div></div>
 
   <div class="sec-head"><h2>The Best Lines So Far</h2><p>Ranked by value across all 11 categories. Benched lines flagged.</p></div>
@@ -47,7 +52,7 @@
   <footer><span id="gen"></span><span>Rebuilt every 30 minutes from 7pm ET until the last game ends (1:30am at the latest). The morning paper lands by 6am.</span><a class="yattr" href="https://basketball.fantasysports.yahoo.com/" target="_blank" rel="noopener">Fantasy data provided by Yahoo Fantasy</a></footer>
 </div>
 
-<script src="assets/common.js?v=0d4a5522"></script>
+<script src="assets/common.js?v=580196fc"></script>
 <script>
 siteNav("today");
 let T, CAT = {}, MYID = null;
@@ -133,6 +138,26 @@ function render() {
 
   $("gen").textContent = `Updated ${new Date(T.generated_at).toLocaleString("en-US", {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"})}.`;
   gc.once("view/tonight");
+  getJSON("data/tonight.json").then(lineupCard).catch(() => {});
+}
+// The Lineup Card (6:55pm edition): who benched a live player, started a dead one or left a slot empty tonight.
+function lineupCard(L) {
+  if (!L || !L.generated_at || (L.sample && !PREVIEW)) return;
+  if (!L.sample && new Date(L.generated_at).toLocaleDateString("en-CA", {timeZone: "America/New_York"}) !== T.date) return;  // an older night's card
+  $("lineup").hidden = false;
+  gc.once("view/lineup-card");
+  $("lu-title").innerHTML = `The Lineup Card${L.headline ? ` <b class="dot">&bull;</b> ${esc(L.headline)}` : ""}`;
+  $("lu-time").textContent = `Lineups as of ${new Date(L.generated_at).toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit"})}`;
+  $("lu-zings").innerHTML = (L.zingers || []).map(z => `<div class="zing"><b>${esc(z.team)}</b><span>${esc(z.line)}</span></div>`).join("") || `<p class="empty">Everyone set a clean lineup. Suspicious.</p>`;
+  const mineFirst = ([a], [b]) => MYID == null ? 0 : b.endsWith(".t." + MYID) - a.endsWith(".t." + MYID);
+  $("lu-flags").innerHTML = Object.entries(L.lineups || {}).sort(mineFirst).map(([tk, v]) => {
+    const bits = [];
+    v.benched_with_game.forEach(p => bits.push(`<span class="chip r">Benched: ${esc(p)}</span>`));
+    v.starting_out.forEach(p => bits.push(`<span class="chip r">Starting ${esc(p.status)}: ${esc(p.player)}</span>`));
+    if (v.empty_slots) bits.push(`<span class="chip r">${v.empty_slots} empty slot${v.empty_slots > 1 ? "s" : ""}</span>`);
+    (L.moves_today || []).filter(m => m.team === tk && m.kind === "add").forEach(m => bits.push(`<span class="chip g">Added ${esc(m.player)}</span>`));
+    return bits.length ? `<div class="lu-row"><b>${nm(tk)}</b><div>${bits.join("")}</div></div>` : "";
+  }).join("") || `<p class="empty">No lineup crimes detected tonight.</p>`;
 }
 function nextSlot(iso) {
   // runs are dispatched at :05 and :35 ET; the next one after this update

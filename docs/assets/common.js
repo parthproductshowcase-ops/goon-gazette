@@ -20,25 +20,24 @@ function siteNav(active) {
     const paper = siteNav.locked
       ? `<a href="index.html#current" class="locked"${cur("paper")} aria-label="Current Season, locked until tip-off">${LOCK_SVG}<span>Current Season</span><em>Unlocks tonight</em><i class="chain c1" aria-hidden="true"></i><i class="chain c2" aria-hidden="true"></i></a>`
       : link("index.html#current", "This Week", "paper");
-    // while tonight's page is live, "Tonight" takes Last Night's slot and Last Night moves under More
+    // while tonight's page is live, "Tonight" takes Last Night's slot and Last Night moves to the footer row
     const tn = tonight && !siteNav.locked ? `<a href="today.html" class="tonight"${cur("today")}>Tonight${tonight.final ? "" : "<i aria-hidden=\"true\"></i>"}</a>` : "";
     const ln = siteNav.locked ? "" : link("night.html", "Last Night", "night");
-    const main = (tn || ln) + paper + (siteNav.locked ? "" : link("wrap.html", "Sunday Paper", "wrap"));
+    const main = (tn || ln) + paper + (siteNav.locked ? "" : link("stats.html", "Stats", "stats") + link("wrap.html", "Sunday Paper", "wrap"));
     const pkOpen = picks && picks.open ? `<a href="predict.html" class="picks open"${cur("picks")}>File Your Picks<em>Locks ${esc(picks.day)}</em></a>` : "";
-    const more = [
+    el.innerHTML = `<div class="nav1">${main}${pkOpen}</div>`;
+    // everything that isn't a daily read lives in one quiet row at the foot of every page
+    let foot = document.getElementById("footnav");
+    const footer = document.querySelector("footer");
+    if (!foot && footer) { foot = document.createElement("nav"); foot.id = "footnav"; foot.className = "foot"; foot.setAttribute("aria-label", "More pages"); footer.before(foot); }
+    if (foot) foot.innerHTML = [
       tn ? ln : "",
       link("block.html", "Trade Block", "block"),
-      link("top.html", "The Fifty", "top"),
       picks && !picks.open ? link("predict.html", "Picks", "picks") : "",
       link("history.html", "League history", "history"),
-      ...seasons.map(s => link(`season.html#${s.season}`, esc(s.label), "s" + s.season, "sub")),
+      ...seasons.map(x => link(`season.html#${x.season}`, esc(x.label), "s" + x.season)),
       link("about.html", "About", "about")
     ].join("");
-    const open = el.classList.contains("open");
-    el.innerHTML = `<div class="nav1">${main}${pkOpen}<button type="button" class="more" aria-expanded="${open}" aria-controls="nav2">More</button></div><div class="nav2" id="nav2">${more}</div>`;
-    const btn = el.querySelector(".more"), setOpen = v => { el.classList.toggle("open", v); btn.setAttribute("aria-expanded", v); };
-    btn.addEventListener("click", e => { e.stopPropagation(); setOpen(!el.classList.contains("open")); });
-    if (!siteNav.closer) { siteNav.closer = true; document.addEventListener("click", e => { if (!el.contains(e.target)) setOpen(false); }); document.addEventListener("keydown", e => { if (e.key === "Escape") setOpen(false); }); }
   };
   draw();
   getJSON("data/history.json").then(h => { seasons = h.seasons || []; draw(); if (h.sample) siteNav.sample = true; }).catch(() => {});

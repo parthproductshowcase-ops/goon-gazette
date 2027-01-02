@@ -1059,3 +1059,83 @@ nav.site a.tonight:not([aria-current="page"]) i{background:var(--accent)}
 .td-tn small.td-one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (min-width:760px){.td-tn #tn{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.td-tn #tn .nt-row:nth-last-child(2){border-bottom:0}}
 .live-tag{color:var(--accent);font-size:.8em;font-weight:800;text-transform:uppercase;letter-spacing:.03em}
+
+/* ---------- Jan 2 reorg: four nav buttons, Stats (stats.html), foot links ---------- */
+nav.foot{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:28px;padding-top:14px;border-top:1px solid var(--rule)}
+nav.foot a{font:600 13px/1 var(--body);color:var(--ink);text-decoration:none;padding:10px 0}
+nav.foot a:hover,nav.foot a:focus-visible,nav.foot a[aria-current="page"]{color:var(--accent)}
+nav.foot + footer{border-top:0;margin-top:0;padding-top:4px}
+@media (max-width:560px){
+  nav.site .nav1{gap:6px;flex-wrap:wrap}
+  nav.site .nav1 a{flex:1 1 auto;text-align:center;padding:11px 7px}
+  nav.site .nav1 a.picks.open{flex-basis:100%;justify-content:center}
+}
+@media (max-width:350px){nav.site .nav1{gap:4px}nav.site .nav1 a{padding:10px 4px;font-size:12px}}
+
+/* This Week without the board: zingers and pickups pair up on wide screens */
+@media (min-width:900px){
+  .front.solo .zingers{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;align-content:start}
+  #cw-plays{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  #cw-plays .play{margin-top:0}
+}
+.standouts{display:grid;gap:12px;margin-top:16px}
+.standouts>*{min-width:0}
+.tb-card[hidden]{display:none}
+.tb-row{display:grid;gap:4px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px;justify-items:start}
+.tb-row mark{background:#ffe66d;color:#1a1a1a;padding:0 4px;font-weight:700}
+.st-go{display:inline-block;margin-top:12px;font:700 13px/1 var(--body);color:var(--accent);text-decoration:none}
+.st-links{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.st-links .label{grid-column:1/-1}
+.st-links a{background:var(--card);border:1px solid var(--rule);border-radius:2px;padding:14px;font:700 14px/1 var(--body);color:var(--ink);text-decoration:none}
+.st-links a:hover,.st-links a:focus-visible{border-color:var(--ink)}
+@media (max-width:560px){.st-links{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){#current>.st-links{order:7}}
+
+/* Stats tables: no sideways scroll on a phone */
+table.pr.st-tbl{min-width:0}
+.st-tbl .odds{display:flex;align-items:center;gap:8px}
+.st-tbl .odds .bar{flex:1;min-width:44px;height:8px;background:var(--rule);border-radius:4px;overflow:hidden}
+.st-tbl .odds .bar i{display:block;height:100%}
+.st-tbl .odds b{font:800 15px/1 var(--display);min-width:34px;text-align:right}
+.st-tbl .mv{font-size:11px;font-weight:700;margin-left:4px;white-space:nowrap}
+.st-tbl .mv.up{color:var(--good)}.st-tbl .mv.dn{color:var(--bad)}
+.st-tbl td.tm b,.st-tbl td.tm small{display:block}
+.st-tbl td.tm small b{display:inline}
+.st-tbl .st-rec{margin-top:2px;white-space:nowrap}
+.st-tbl .st-pw{white-space:nowrap}.st-tbl .st-pw b{font:800 15px/1 var(--display)}
+.st-tbl tr.me td{background:color-mix(in srgb,var(--accent) 7%,var(--card))}
+.st-views{margin:2px 0 12px}
+.st-views .chip,.st-who select{min-height:38px}
+.st-views .chip{padding:9px 12px;font-size:13px}
+.st-who{grid-template-columns:minmax(0,360px)}
+.tp-tbl .tp-cats{display:block;margin-top:5px}
+.st-punt{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.st-punt:last-child{border-bottom:0}
+.st-punt small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.st-pc{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.st-pc i{font:700 11px/1 var(--body);font-style:normal;text-transform:uppercase;letter-spacing:.03em;color:var(--accent);background:var(--accent-soft);padding:5px 7px;border-radius:2px}
+@media (max-width:560px){
+  .st-tbl .wide{display:none}
+  .st-tbl th,.st-tbl td{padding-inline:7px}
+  .st-who{grid-template-columns:1fr}
+  .st-tbl .odds .bar{min-width:36px}
+  nav.tabs{padding-inline:16px;justify-content:space-between}
+}
+.gt-weeks{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.gt-weeks .chip{flex:none}
+.st-tbl .slim{display:none}
+@media (max-width:560px){.st-tbl small.slim{display:block;font-size:12px;margin-top:3px}}
+.st-tbl .st-odds{width:40%}
+.st-tbl .odds{min-width:0}
+.st-odds .bar i{background:var(--ink)}
+.st-tbl .out .st-odds .bar i{background:var(--muted)}
+nav.foot a{border:0;border-radius:0;background:transparent;text-transform:none;letter-spacing:0}
+/* chips that are labels, not buttons */
+span.chip{min-height:0;padding:5px 8px;cursor:default}
+.td-flips{margin-inline:16px}
+@media (max-width:560px){.wx-weeks{flex-wrap:wrap}.st-tbl .st-odds .mv{margin-left:0}.st-tbl .st-odds .odds{gap:5px}.st-tbl .st-odds .bar{min-width:24px}}
+nav.foot{position:static;background:transparent;border-bottom:0;padding-bottom:0;overflow:visible}
+.tp-gain{white-space:nowrap}
+.front.solo .zing{align-content:start}
+@media (min-width:900px){.front.solo .zing:last-child:nth-child(odd){grid-column:1/-1}}
+@media (max-width:375px){.st-tbl th,.st-tbl td{padding-inline:5px}.st-tbl .st-odds .bar{min-width:14px}.st-tbl .st-odds b{min-width:30px;font-size:14px}}

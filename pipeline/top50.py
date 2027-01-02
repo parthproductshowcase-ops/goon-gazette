@@ -18,30 +18,53 @@ import json
 from pathlib import Path
 from statistics import mean, pstdev
 
+from .stats import zscores
 from .players import Scorer, _add_line, _empty, _line, pct_map
 
 ROOT = Path(__file__).resolve().parent.parent
+CACHE = ROOT / "cache" / "days"
 OUT = ROOT / "docs" / "data" / "top50.json"
 PUNT_Z = -0.9      # a team this far below the league in a category is giving it up
 PUNT_BOTTOM = 3    # and must be in the bottom three teams in it
 PUNT_MAX = 3       # at most three punted categories per manager
-MIN_GAMES = 2      # players with fewer games are listed but not ranked
+MIN_GAMES = 5      # players with fewer games are listed but not ranked
+
+
+def season_days(d):
+    """Every cached day of the season (cache/days) plus whatever the build loaded.
+    d["days"] alone is only last week and this week, which made "season" values an 11-day sample."""
+    days = {}
+    if not d.get("sample"):
+        for f in sorted(CACHE.glob("20??-??-??.json")):
+            if f.stem <= d["date"]:
+                try:
+                    days[f.stem] = json.loads(f.read_text())
+                except ValueError as e:
+                    print("top50: unreadable day", f.name, e)
+    days.update(d.get("days") or {})
+    return days
 
 
 def _agg_players(d):
-    """Season totals per (team, player) across every line in d["days"], bench included."""
+    """Season totals per player over every day he sat on a league roster, bench included.
+    He belongs to whoever has him on the latest day; players nobody has now are left out."""
     cats, pmap = d["cats"], pct_map(d["cats"], d.get("frac") or {})
-    P = {}
-    for dt in sorted(d["days"]):
-        for tk, lines in d["days"][dt].items():
+    days, P, owner = season_days(d), {}, {}
+    for dt in sorted(days):
+        today = {}
+        for tk, lines in days[dt].items():
             for ln in lines:
-                k = (tk, ln.get("pk") or ln["name"])
-                p = P.setdefault(k, {**_empty(), "name": ln["name"], "team": tk, "nba": ln.get("nba", "")})
+                k = ln.get("pk") or ln["name"]
+                today[k] = tk
+                p = P.setdefault(k, {**_empty(), "name": ln["name"], "nba": ln.get("nba", "")})
                 if _add_line(p, ln["stats"], cats, pmap):
                     p["games"] += 1
                     p["nba"] = ln.get("nba") or p["nba"]
-    # a player who changed teams this season: keep the stint with the most games as "his" team
-    return [p for p in P.values() if p["games"] > 0]
+        if today:
+            owner = today
+    for k, tk in owner.items():
+        P[k]["team"] = tk
+    return [p for k, p in P.items() if k in owner and p["games"] > 0]
 
 
 def _team_z(players, cats):
@@ -71,9 +94,13 @@ def _team_z(players, cats):
     return z
 
 
-def strategies(players, cats):
-    """Per team: punted categories (by the rule above) and the two strongest."""
-    z = _team_z(players, cats)
+def strategies(players, cats, season=None):
+    """Per team: punted categories (by the rule above) and the two strongest.
+    season = Yahoo's own team season totals (all 11 categories); player sums are the fallback."""
+    if season and all(season.get(t) for t in {p["team"] for p in players}):
+        z = zscores(season, cats, list(season))
+    else:
+        z = _team_z(players, cats)
     teams = sorted({p["team"] for p in players})
     out = {}
     for tk in teams:
@@ -98,7 +125,7 @@ def build(d):
     if not players:
         return None
     scorer = Scorer(players, cats)
-    strat = strategies(players, cats)
+    strat = strategies(players, cats, d.get("season"))
     rows = []
     for p in players:
         z = scorer.z(p)
@@ -127,6 +154,7 @@ def build(d):
     return {"date": d["date"], "week": d["league"].get("current_week"), "cats": cats,
             "team_names": {tk: {"name": v["name"], "manager": v.get("manager", "")} for tk, v in d["teams"].items()},
             "strategies": strat, "players": rows[:50], "rest": rows[50:], "pool": len(rows), "min_games": MIN_GAMES,
+            "from": min(season_days(d)), "value_cats": sorted({c for r in rows for c in r["z"]}),
             "rule": f"a category is punted when a team is {abs(PUNT_Z)} standard deviations below the league in it and in the bottom {PUNT_BOTTOM}"}
 
 
