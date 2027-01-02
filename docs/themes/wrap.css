@@ -271,3 +271,22 @@
 .wx[data-wt="sim"] .wx-sign::before{content:"> "}
 .wx[data-wt="sim"] .wx-goons{color:var(--wx-accent)}
 .wx[data-wt="sim"] .wx-hero svg{color:var(--wx-accent)}
+
+/* ---------- sands skin ("The Long Sand"): sun-baked parchment, rust and umber, carved capitals. Always light ---------- */
+.wx[data-wt="sands"]{--wx-paper:#f4dfb8;--wx-card:#faecd0;--wx-poster:#ecc98f;--wx-ink:#351505;--wx-muted:#74451f;--wx-rule:#8f431a;--wx-accent:#a33c10;
+  --wx-hi:#ffcf5e;--wx-good:#3f6b3a;--wx-bad:#a11c12;--wx-face:#e9b872;--wx-display:"Cinzel","Trajan Pro",Georgia,serif;--wx-serif:Georgia,"Times New Roman",serif;
+  --rule:#d5a566;border:1px solid #8f431a;color-scheme:light;
+  background:repeating-radial-gradient(ellipse 140% 40px at 50% -20px,rgba(163,60,16,.05) 0 2px,transparent 2px 16px),linear-gradient(#f4dfb8,#eccb94)}
+.wx[data-wt="sands"] .wx-name{font-weight:800;color:var(--wx-accent);letter-spacing:.05em}
+.wx[data-wt="sands"] .wx-head{font-weight:800}
+.wx[data-wt="sands"] .wx-h{font-weight:800;color:var(--wx-accent);border-top:2px solid var(--wx-rule)}
+.wx[data-wt="sands"] .wx-pk,.wx[data-wt="sands"] .wx-pt{font-weight:800}
+.wx[data-wt="sands"] .wx-pk{font-size:28px;letter-spacing:.1em}
+.wx[data-wt="sands"] .wx-hero{border:2px solid var(--wx-rule);background:#8a3414}
+.wx[data-wt="sands"] .wx-poster{border:2px solid var(--wx-rule);border-radius:70px 70px 2px 2px;padding-top:26px;box-shadow:0 5px 0 #8f431a}
+.wx[data-wt="sands"] .wx-poster::before,.wx[data-wt="sands"] .wx-poster::after{display:none}
+.wx[data-wt="sands"] .wx-art{padding:0;background:none}
+.wx[data-wt="sands"] .wx-stone{border-radius:3px 40px 3px 3px;border-color:var(--wx-rule)}
+.wx[data-wt="sands"] .wx-odds.mid{color:#351505}
+.wx[data-wt="sands"] .wx-art svg{max-height:none}
+.wx[data-wt="sands"] .wx-hero figcaption{color:#f4dfb8}

@@ -8,10 +8,10 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#121212">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rye&family=Racing+Sans+One&family=Barlow:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rye&family=Racing+Sans+One&family=Barlow:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&family=Cinzel:wght@600;800&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="assets/gazette.css?v=ea175ef3">
 <link rel="stylesheet" href="themes/fight.css?v=3d5e0d3c">
-<link rel="stylesheet" href="themes/wrap.css?v=fb0d0346">
+<link rel="stylesheet" href="themes/wrap.css?v=fd3186cf">
 
 <div class="wrap">
   <header class="mast">
@@ -71,6 +71,10 @@ const THEME = {
     boot: "Disconnected", roy: "Rest of Year: The Source Code", saloon: "Intercepted Transmissions",
     mvp: "The Anomaly", dud: "Corrupted File", luckiest: "Lucky Glitch", robbed: "Hacked", reward: "Bounty", posted: "Flagged", sub: "Threat level: high",
     status: {O: "Offline", INJ: "Offline", D: "Doubtful", Q: "Questionable", P: "Probable", GTD: "Game time", DTD: "Day to day", IL: "Unplugged"}},
+  sands: {edition: "The Long Sand", results: "The Ledger of Houses", late: "Swallowed by the Storm", wanted: "Carved in Stone",
+    boot: "Resting in the Shade", roy: "Rest of Year: Who Reaches Water", saloon: "Whispers in the Bazaar",
+    mvp: "Ruler of the Sands", dud: "Ran Aground", luckiest: "Tripped Over a Well", robbed: "Robbed at the Oasis", reward: "Tribute", posted: "Decree", sub: "By order of the high council",
+    status: {O: "Out", INJ: "Out", D: "Doubtful", Q: "Questionable", P: "Probable", GTD: "Game time", DTD: "Day to day", IL: "In the shade"}},
   _: {edition: "Sunday Paper", results: "The Results", late: "Late Drama", wanted: "The Awards",
     boot: "Injury Report", roy: "Rest of Year Outlook", saloon: "Every Manager",
     mvp: "MVP", dud: "Dud", luckiest: "Luckiest", robbed: "Robbed", reward: "Prize", posted: "Award", sub: "",
@@ -405,6 +409,71 @@ ART.sim = {
   }
 };
 
+
+// The Long Sand: original desert space-saga art (sail skiffs, goggled goons, a buried hoop). No names, creatures or devices from any book or film
+const CAP = (crown, flaps) => `<path d="${crown}" fill="#a86a32" stroke="currentColor" stroke-width="2"/>${flaps ? `<path d="M17 24l-3 13 5 2 1-12zM43 24l3 13-5 2-1-12z" fill="#a86a32" stroke="currentColor" stroke-width="1.6"/>` : ""}`;
+function sandGoon(i) {  // the common.js goon as a skiff pilot: leather cap or sun hat, goggles and a neck scarf, face showing
+  const sh = GOON.hats, sf = GOON.face, sp = GOON.prop;
+  const cap = CAP("M17 24c0-11 5-17 13-17s13 6 13 17c-8-3-18-3-26 0z", true), plain = CAP("M17 23c0-10 5-15 13-15s13 5 13 15c-8-3-18-3-26 0z", false);
+  const brim = `<ellipse cx="30" cy="18" rx="23" ry="5" fill="#e0ad66" stroke="currentColor" stroke-width="2"/><path d="M20 17c0-8 4-12 10-12s10 4 10 12z" fill="#e0ad66" stroke="currentColor" stroke-width="2"/><path d="M20 15h20" stroke="var(--wx-accent)" stroke-width="3"/>`;
+  const gog = `<path d="M17 27h26" stroke="currentColor" stroke-width="2.5"/><rect x="19.5" y="23.5" width="9.5" height="8" rx="3.5" fill="var(--wx-hi)" stroke="currentColor" stroke-width="2"/><rect x="31" y="23.5" width="9.5" height="8" rx="3.5" fill="var(--wx-hi)" stroke="currentColor" stroke-width="2"/>`;
+  const scarf = `<path d="M18 42c7 4 17 4 24 0l2 6c-8 4-20 4-28 0z" fill="var(--wx-accent)"/><path d="M40 46l9 8-5 3-7-8z" fill="var(--wx-accent)"/>`;
+  const grin = `<path d="M25 36c3 3 7 3 10 0" stroke="currentColor" stroke-width="1.8" fill="none"/>`;
+  GOON.hats = {cowboy: cap, tall: brim, bowler: plain, sombrero: brim, band: cap};
+  GOON.face = {bandana: gog + grin + scarf, shades: gog + sf.scowl + scarf, stache: gog + sf.stache.replace("M22 31", "M22 36") + scarf, scowl: gog + sf.scowl + scarf};
+  GOON.prop = {...sp, lasso: `<path d="M51 30v34" stroke="currentColor" stroke-width="2.5"/><path d="M51 30l8 4-8 5z" fill="var(--wx-accent)"/>`};
+  try { return goon(i); } finally { GOON.hats = sh; GOON.face = sf; GOON.prop = sp; }
+}
+const skiff = (x, y, s, crew, flip = false, rot = 0) => `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(${rot})">
+  <path d="M-4-8L-4-104" stroke="var(--wx-ink)" stroke-width="3"/>
+  <path d="M0-102C34-88 50-56 46-20L0-16z" fill="var(--wx-accent)" stroke="var(--wx-ink)" stroke-width="2"/><path d="M0-74C22-68 36-50 47-46M0-46C18-42 34-34 47-30" stroke="var(--wx-ink)" stroke-width="1.2" fill="none" opacity=".6"/>
+  <path d="M-9-96C-26-76-32-48-32-18L-9-16z" fill="#e9b872" stroke="var(--wx-ink)" stroke-width="2"/>
+  ${crew.map(([i, cx]) => `<g transform="translate(${cx} -6)">` + sandGoon(i).replace(/<svg viewBox="0 0 60 80" class="g\d">/, `<svg x="-15" y="-40" width="30" height="40" viewBox="0 0 60 80" overflow="visible">`) + `</g>`).join("")}
+  <path d="M-62-10H58L44 8H-46z" fill="var(--wx-ink)"/><path d="M-56-4H50" stroke="#e9b872" stroke-width="2"/>
+  <path d="M-58 14H52M-46 8v6M40 8v6" stroke="var(--wx-ink)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M-64 14c-14-4-20 2-32-2M-62 20c-18 0-24 4-44 0" stroke="#f3cf93" stroke-width="3" fill="none" stroke-linecap="round"/></g>`;
+const dune = (d, f, o = 1) => `<path d="${d}" fill="${f}" opacity="${o}"/>`;
+ART.sands = {
+  mvp: `<svg viewBox="0 0 200 140" aria-hidden="true"><rect width="200" height="140" fill="#e58a3c"/>
+    <g stroke="#f7c873" stroke-width="3">${Array.from({length: 13}, (_, k) => { const a = Math.PI * (k / 12); return `<path d="M${(100 - 50 * Math.cos(a)).toFixed(1)} ${(78 - 50 * Math.sin(a)).toFixed(1)}L${(100 - 92 * Math.cos(a)).toFixed(1)} ${(78 - 92 * Math.sin(a)).toFixed(1)}"/>`; }).join("")}</g>
+    <circle cx="100" cy="78" r="42" fill="#f7c873"/>
+    <path d="M70 132V74h60v58z" fill="#7a3413"/><path d="M62 132V98h76v34z" fill="#5a230b"/><path d="M78 74V60h8v8h8V60h12v8h8V60h8v14z" fill="#7a3413"/>
+    <path d="M84 56l-5-26 13 11 8-17 8 17 13-11-5 26z" fill="var(--wx-hi)" stroke="var(--wx-ink)" stroke-width="2"/>
+    ${dune("M0 122c40-16 70 2 104-4s60-12 96 2v20H0z", "#c8692a")}</svg>`,
+  dud: `<svg viewBox="0 0 200 140" aria-hidden="true"><rect width="200" height="140" fill="#dd9a55"/>${dune("M0 84c50-26 90-6 200-22v78H0z", "#c8742f")}
+    <g transform="rotate(24 100 96)"><path d="M50 78h104l-14 26H64z" fill="var(--wx-ink)"/><path d="M104 78V34" stroke="var(--wx-ink)" stroke-width="4"/><path d="M104 34l14-16" stroke="var(--wx-ink)" stroke-width="4"/>
+    <path d="M108 40c18 4 26 20 22 34l-8-8-4 8-5-10-5 8z" fill="var(--wx-accent)"/></g>
+    ${dune("M0 106c36-14 60 6 100-2s70 0 100 6v30H0z", "#8f431a")}<path d="M28 74l14 4M24 82l12 0M170 58l-12 6" stroke="var(--wx-ink)" stroke-width="3"/></svg>`,
+  luckiest: `<svg viewBox="0 0 200 140" aria-hidden="true"><rect width="200" height="140" fill="#eeb56b"/>${dune("M0 92c60-20 120-16 200 0v48H0z", "#d07c35")}
+    <path d="M48 112C52 82 46 62 40 44" stroke="var(--wx-ink)" stroke-width="6" fill="none"/><path d="M40 44c-18-8-28 0-34 12M40 44c-8-18-22-18-30-12M40 44c6-18 22-20 32-12M40 44c18-6 28 4 32 16" stroke="#3f6b3a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <ellipse cx="122" cy="106" rx="44" ry="13" fill="#5a230b"/><ellipse cx="122" cy="103" rx="36" ry="9" fill="#3b8f9c"/><path d="M96 102q10-5 20 0t22 0" stroke="#bfe9ea" stroke-width="2.5" fill="none"/>
+    <path d="M84 104V58M160 104V58M78 60h88" stroke="var(--wx-ink)" stroke-width="5"/><path d="M122 60v22" stroke="var(--wx-ink)" stroke-width="2"/><path d="M112 82h20l-3 14h-14z" fill="var(--wx-accent)" stroke="var(--wx-ink)" stroke-width="2"/></svg>`,
+  robbed: `<svg viewBox="0 0 200 140" aria-hidden="true"><rect width="200" height="140" fill="#b9551f"/><circle cx="160" cy="34" r="18" fill="#f3cf93"/>${dune("M0 104c50-16 110-8 200 0v36H0z", "#7a3413")}
+    <path d="M84 40c-24 14-34 40-24 62 8 14 56 14 64 0 10-22 0-48-24-62z" fill="#e9b872" stroke="var(--wx-ink)" stroke-width="3"/><path d="M82 26h20v14H82z" fill="var(--wx-ink)"/><path d="M78 40h28" stroke="var(--wx-accent)" stroke-width="5"/>
+    <path d="M72 62l42 26" stroke="var(--wx-ink)" stroke-width="5"/><path d="M112 92q10 10 4 18q-8 2-10-6zM100 106q6 8 2 14q-6 0-7-5z" fill="#3b8f9c"/>
+    <path d="M140 112l34-32" stroke="#f3e3c2" stroke-width="5"/><path d="M138 102l12 12M136 116l8-8" stroke="var(--wx-ink)" stroke-width="5"/></svg>`,
+  hero() {
+    const grains = (() => { const r = rnd(11); return Array.from({length: 90}, () => { const x = 560 + r() * 240, y = 20 + r() * 250; return `<path d="M${x.toFixed(0)} ${y.toFixed(0)}l-${(10 + r() * 30).toFixed(0)} ${(2 + r() * 5).toFixed(0)}"/>`; }).join(""); })();
+    return `<svg viewBox="0 0 800 320" role="img" aria-label="Sail skiffs crewed by goggled goons race across orange dunes, past a colossal basketball hoop half buried in the sand, as a sandstorm closes in under a ringed planet">
+      <defs><linearGradient id="sdsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3414"/><stop offset=".55" stop-color="#e07c33"/><stop offset="1" stop-color="#f6c778"/></linearGradient>
+      <linearGradient id="sdst" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5a230b" stop-opacity="0"/><stop offset=".45" stop-color="#5a230b" stop-opacity=".75"/><stop offset="1" stop-color="#3a1506"/></linearGradient></defs>
+      <rect width="800" height="320" fill="url(#sdsky)"/>
+      <g transform="translate(168 84) rotate(-16)"><path d="M-104 0A104 20 0 0 1 104 0" fill="none" stroke="#f6d9a2" stroke-width="5" opacity=".7"/><circle r="56" fill="#f3c27a"/><path d="M-54-14q54 16 108 0M-55 8q55 18 110 0M-46 30q46 14 92 0" stroke="#d98a45" stroke-width="5" fill="none" opacity=".7"/><path d="M-104 0A104 20 0 0 0 104 0" fill="none" stroke="#f6d9a2" stroke-width="7"/></g>
+      ${dune("M0 206c90-40 170-20 260-34s180-34 300-10 160 10 240-6v164H0z", "#d27a36")}
+      <g transform="rotate(7 430 200)"><path d="M424 250V150h12v100z" fill="#4a1c08"/><path d="M368 76h124v82H368z" fill="#f0d2a0" stroke="#4a1c08" stroke-width="5"/><path d="M406 108h48v36h-48z" fill="none" stroke="#9c3a12" stroke-width="5"/><ellipse cx="430" cy="160" rx="32" ry="7" fill="none" stroke="#9c3a12" stroke-width="6"/>
+        <path d="M400 164l8 34M414 167l4 32M430 168v32M446 167l-4 32M460 164l-8 34M403 180h54" stroke="#4a1c08" stroke-width="2"/><path d="M492 92l-16 14 10 8-14 18" stroke="#4a1c08" stroke-width="3" fill="none"/></g>
+      ${dune("M0 236c120-34 220 8 340-10s180-38 300-16 110 14 160 8v102H0z", "#b95a22")}
+      <path d="M700 320c-60-60-150-60-120-130s10-120 70-190H800v320z" fill="url(#sdst)"/>
+      <g stroke="#f3cf93" stroke-width="1.6" opacity=".55">${grains}</g>
+      ${skiff(640, 246, .72, [[5, -24], [8, 22]], true, -8)}
+      ${dune("M0 274c100-30 230 10 400-6s270-20 400 4v48H0z", "#8f431a")}
+      ${skiff(330, 274, 1, [[1, -34], [3, 24]])}
+      ${skiff(124, 292, 1.12, [[0, -34], [6, 26]])}
+      ${dune("M0 302c160-16 300 8 460 0s240-8 340 0v18H0z", "#5a230b")}
+    </svg>`;
+  }
+};
+
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const CN = {"5": "FG", "8": "FT", "10": "3PM", "11": "3P", "12": "PTS", "13": "OREB", "14": "DREB", "16": "AST", "17": "STL", "18": "BLK", "19": "TO"};
 let X, C, T;
@@ -497,7 +566,7 @@ const BLOCK = {
       const mv = o.odds_move, arrow = mv == null || Math.abs(mv) < .005 ? "" : `<i class="${mv > 0 ? "up" : "dn"}">${mv > 0 ? "▲" : "▼"} ${Math.round(Math.abs(mv) * 100)}</i>`;
       const tier = o.odds >= .75 ? "good" : o.odds <= .25 ? "bad" : "mid";
       return `<div class="wx-row"><span class="wx-rk">${i + 1}</span>
-        <div class="wx-tm"><b>${nm(o.team)}</b><small>${mg(o.team)} · ${o.w}-${o.l}${o.t ? "-" + o.t : ""} this week</small></div>
+        <div class="wx-tm"><b>${nm(o.team)}</b><small>${mg(o.team)} · ${o.w}-${o.l}${o.t ? "-" + o.t : ""}${o.w + o.l + o.t > 11 ? "" : " this week"}</small></div>
         <div class="wx-proj"><small>Yahoo projects</small><b>${ordinal(o.proj_rank)}</b></div>
         <div class="wx-od"><span class="wx-odds ${tier}">${pctOdds(o.odds)}</span>${arrow}</div></div>`;
     }).join("")}</div>`;
@@ -518,7 +587,7 @@ function load(w) {
 }
 
 function posse() {
-  const draw = (X && X.theme === "karts") ? helmetGoon : (X && X.theme === "sim") ? simGoon : goon;
+  const draw = (X && X.theme === "karts") ? helmetGoon : (X && X.theme === "sim") ? simGoon : (X && X.theme === "sands") ? sandGoon : goon;
   $("wx-goons").innerHTML = Array.from({length: 12}, (_, i) => draw(i)).join("");  // goon() lives in common.js
 }
 
